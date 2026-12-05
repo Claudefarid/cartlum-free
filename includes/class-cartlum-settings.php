@@ -149,6 +149,8 @@ class Cartlum_Settings {
 			'sms_mim_user'          => '',
 			'sms_mim_key'           => '',
 			'sms_mim_sender'        => '',
+			'sms_zend_key'          => '',
+			'sms_zend_sender'       => '',
 			'sms_twilio_sid'        => '',
 			'sms_twilio_token'      => '',
 			'sms_twilio_from'       => '',

@@ -25,6 +25,7 @@ require_once CARTLUM_DIR . 'includes/gateways/class-cartlum-sms-bulksmsbd.php';
 require_once CARTLUM_DIR . 'includes/gateways/class-cartlum-sms-sslwireless.php';
 require_once CARTLUM_DIR . 'includes/gateways/class-cartlum-sms-alpha.php';
 require_once CARTLUM_DIR . 'includes/gateways/class-cartlum-sms-mimsms.php';
+require_once CARTLUM_DIR . 'includes/gateways/class-cartlum-sms-zendsms.php';
 require_once CARTLUM_DIR . 'includes/gateways/class-cartlum-sms-twilio.php';
 require_once CARTLUM_DIR . 'includes/gateways/class-cartlum-sms-custom.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-sms.php';

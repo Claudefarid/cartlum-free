@@ -4,7 +4,7 @@ Tags: abandoned cart, fake order, cash on delivery, order sms, automation
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.43.0
+Stable tag: 0.44.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -19,7 +19,7 @@ Cartlum is for WooCommerce stores that sell cash on delivery, where customers ch
 * **Captures the cart the moment a phone number is typed** at checkout — before "Place order" — on the classic checkout, the block checkout, and CartFlows.
 * **Save-cart popup** (optional): asks shoppers with something in the cart for their number when they are about to leave or right after "Add to cart", so carts are saved even before checkout; the number can be made required.
 * **One-tap cart link** in every message: refills the cart, applies the coupon and opens checkout.
-* **SMS** through eSMS, BulkSMSBD, SSL Wireless, Alpha SMS or MiMSMS (Bangladesh), Twilio, or any HTTP SMS API — no code needed.
+* **SMS** through eSMS, BulkSMSBD, SSL Wireless, Alpha SMS, MiMSMS or Zend SMS (Bangladesh), Twilio, or any HTTP SMS API — no code needed.
 * **Phone call list** for your team: call with one tap, log how it went.
 * **WhatsApp**: opens a chat with the customer's number and a ready-written message.
 * **Designed reminder emails**: your logo, the cart's products with photos, and a "Complete your order" button in your colour — or your WooCommerce email style.
@@ -65,6 +65,7 @@ Cartlum sends messages only through services you choose and configure. Nothing i
 * **SSL Wireless (Bangladesh)** — when you choose it as your SMS gateway, the customer's phone number and the message text are sent to https://smsplus.sslwireless.com/ each time an SMS is sent. Terms and privacy: as agreed in your SSL Wireless contract, https://www.sslwireless.com/
 * **Alpha SMS (Bangladesh)** — when you choose it as your SMS gateway, the customer's phone number and the message text are sent to https://api.sms.net.bd/ each time an SMS is sent. Terms: https://sms.bd/Terms_Condition/
 * **MiMSMS (Bangladesh)** — when you choose it as your SMS gateway, the customer's phone number and the message text are sent to https://api.mimsms.com/ each time an SMS is sent. Terms: https://www.mimsms.com/terms-of-service · Privacy: https://www.mimsms.com/privacy-policy
+* **Zend SMS (Bangladesh)** — when you choose it as your SMS gateway, the customer's phone number and the message text are sent to https://api.zendsms.com/ each time an SMS is sent. Terms: https://zendsms.com/terms-and-conditions/ · Privacy: https://zendsms.com/privacy-policy/
 * **Twilio** — when you choose it as your SMS gateway, the customer's phone number and the message text are sent to https://api.twilio.com/ each time an SMS is sent. Terms: https://www.twilio.com/legal/tos · Privacy: https://www.twilio.com/legal/privacy
 * **Custom HTTP API** — when you configure it, the phone number and message are sent to the address you enter, under that provider's terms.
 * **WhatsApp** — WhatsApp buttons open https://wa.me/ in the person's own browser or app: for staff, with the customer's number and a message filled in; for shoppers (the optional product page button), with the store's number and the product they are looking at. The site itself sends nothing to WhatsApp. Terms: https://www.whatsapp.com/legal/terms-of-service · Privacy: https://www.whatsapp.com/legal/privacy-policy
@@ -115,6 +116,10 @@ It can, for stores that only used CartFlows for a shorter checkout. CartFlows' g
 6. Integrations: every connected service with its status.
 
 == Changelog ==
+
+= 0.44.0 =
+* New SMS gateway for Bangladesh: Zend SMS (Integrations → SMS). Enter your API key and an approved sender ID.
+* With phone login on, the customer's My Account pages after logging in (menu, orders, addresses, account details) now have Cartlum's look instead of the theme's bare lists. On phones the menu is a row of buttons.
 
 = 0.43.0 =
 * Offers is a group of its own in the Cartlum menu, with a line for each part: Overview, Bundles, Quantity offers, Order bump, Upsells, Recommendations (Cartlum Pro) and Popup.

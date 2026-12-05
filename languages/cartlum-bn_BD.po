@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Cartlum – Cart Recovery, Fake Order Protection & Automation for WooCommerce 0.42.1\n"
+"Project-Id-Version: Cartlum – Cart Recovery, Fake Order Protection & Automation for WooCommerce 0.44.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cartlum\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Bangla\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-26T09:30:30+00:00\n"
+"POT-Creation-Date: 2026-12-04T05:31:57+00:00\n"
 "PO-Revision-Date: 2026-10-10 12:00+0600
 "
 "X-Generator: WP-CLI 2.12.0\n"
@@ -4248,19 +4248,19 @@ msgstr "প্রোডাক্টস → রিভিউ-তে অনুম�
 msgid "We save your details so we can help if your order does not go through."
 msgstr "অর্ডার সম্পন্ন না হলে আপনাকে সাহায্য করতে আমরা আপনার তথ্য সংরক্ষণ করি।"
 
-#: includes/class-cartlum-settings.php:160
+#: includes/class-cartlum-settings.php:162
 msgid "Hi {name}, you left something in your cart at {store}. Complete your order here: {cart_link}"
 msgstr "{name}, {store}-এ আপনার কার্টে কিছু রয়ে গেছে। এখানে অর্ডার সম্পন্ন করুন: {cart_link}"
 
-#: includes/class-cartlum-settings.php:163
+#: includes/class-cartlum-settings.php:165
 msgid "Hi {name}! This is {store}. You were about to order {items}. Can we help you finish? Your cart is saved here: {cart_link}"
 msgstr "আসসালামু আলাইকুম {name}! আমরা {store} থেকে বলছি। আপনি {items} অর্ডার করতে যাচ্ছিলেন। শেষ করতে কোনো সাহায্য লাগবে? আপনার কার্ট এখানে সেভ আছে: {cart_link}"
 
-#: includes/class-cartlum-settings.php:167
+#: includes/class-cartlum-settings.php:169
 msgid "You left something behind at {store}"
 msgstr "{store}-এ আপনার কিছু রয়ে গেছে"
 
-#: includes/class-cartlum-settings.php:168
+#: includes/class-cartlum-settings.php:170
 msgid ""
 "Hi {name},\n"
 "\n"
@@ -4274,7 +4274,7 @@ msgid ""
 "{store}"
 msgstr "{name},\n\nআপনি অর্ডার করতে যাচ্ছিলেন:\n{items}\n\nআপনার কার্ট সেভ আছে — এক ক্লিকে অর্ডার শেষ করুন:\n{cart_link}\n\nধন্যবাদ,\n{store}"
 
-#: includes/class-cartlum-settings.php:180
+#: includes/class-cartlum-settings.php:182
 msgid "Hi {name}, your cart at {store} is saved. Finish your order here: {cart_link}"
 msgstr "{name}, {store}-এ আপনার কার্ট সেভ আছে। এখানে অর্ডার শেষ করুন: {cart_link}"
 
@@ -4469,13 +4469,14 @@ msgstr "সেভ করা URL-এ একটি নমুনা ফেলে �
 msgid "Test event sent. Check your Zapier, Make or Pabbly scenario for it."
 msgstr "টেস্ট ইভেন্ট পাঠানো হয়েছে। আপনার Zapier, Make বা Pabbly-তে দেখে নিন।"
 
-#: includes/class-cartlum.php:178
+#: includes/class-cartlum.php:179
 msgid "Cartlum needs WooCommerce to be installed and active."
 msgstr "Cartlum চালাতে WooCommerce ইনস্টল ও চালু থাকতে হবে।"
 
 #: includes/gateways/class-cartlum-sms-alpha.php:30
 #: includes/gateways/class-cartlum-sms-bulksmsbd.php:30
 #: includes/gateways/class-cartlum-sms-mimsms.php:35
+#: includes/gateways/class-cartlum-sms-zendsms.php:31
 msgid "API key"
 msgstr "API কী"
 
@@ -4502,6 +4503,7 @@ msgstr "আপনার BulkSMSBD প্যানেল → API থেকে। 
 #: includes/gateways/class-cartlum-sms-bulksmsbd.php:35
 #: includes/gateways/class-cartlum-sms-esms.php:34
 #: includes/gateways/class-cartlum-sms-mimsms.php:40
+#: includes/gateways/class-cartlum-sms-zendsms.php:36
 msgid "Sender ID"
 msgstr "সেন্ডার আইডি"
 
@@ -4633,6 +4635,18 @@ msgstr "+E.164 ফরম্যাটে একটি Twilio ফোন নম্�
 #: includes/gateways/class-cartlum-sms-twilio.php:50
 msgid "Twilio Account SID, auth token or From is missing."
 msgstr "Twilio Account SID, auth token বা From নেই।"
+
+#: includes/gateways/class-cartlum-sms-zendsms.php:33
+msgid "From your Zend SMS panel (app.zendsms.com). It starts with sk_."
+msgstr "আপনার Zend SMS প্যানেল (app.zendsms.com) থেকে। এটি sk_ দিয়ে শুরু হয়।"
+
+#: includes/gateways/class-cartlum-sms-zendsms.php:38
+msgid "An approved sender ID on your Zend SMS account, exactly as it shows there."
+msgstr "আপনার Zend SMS অ্যাকাউন্টের অনুমোদিত সেন্ডার আইডি, সেখানে যেভাবে দেখায় হুবহু সেভাবে।"
+
+#: includes/gateways/class-cartlum-sms-zendsms.php:46
+msgid "Zend SMS API key or sender ID is missing."
+msgstr "Zend SMS-এর API কী বা সেন্ডার আইডি দেওয়া নেই।"
 
 #: templates/checkout/form-checkout.php:22
 msgid "You must be logged in to checkout."

@@ -231,7 +231,508 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-	.clx-login * {
+	.clx-login *,
+	.clx-account .woocommerce-MyAccount-navigation a {
 		transition: none !important;
+	}
+}
+
+/* ---------- Logged-in My Account (body class clx-account) ----------
+ * WooCommerce's own markup, given the login card's look: a menu on the left (a row of pills on
+ * phones), calm tables, the store's accent on buttons and on the page that is open. */
+
+.clx-account {
+	--clx-ink: #1a1a1a;
+	--clx-muted: #5e5e5e;
+	--clx-field: #8c8c8c;
+	--clx-line: #dedede;
+	--clx-soft: #f6f6f6;
+}
+
+.clx-account .woocommerce:has(> .woocommerce-MyAccount-navigation) {
+	box-sizing: border-box;
+	max-width: 1120px;
+	margin: 0 auto;
+	padding: 32px 20px 56px;
+}
+
+.clx-account .woocommerce-MyAccount-navigation,
+.clx-account .woocommerce-MyAccount-content {
+	box-sizing: border-box;
+	color: var(--clx-ink);
+	font-size: 15px;
+	line-height: 1.6;
+}
+
+.clx-account .woocommerce-MyAccount-navigation {
+	width: 240px;
+}
+
+.clx-account .woocommerce-MyAccount-content {
+	width: calc(100% - 272px);
+}
+
+/* Themes without a global border-box (block themes) would add padding to every height. */
+.clx-account .woocommerce-MyAccount-navigation *,
+.clx-account .woocommerce-MyAccount-content * {
+	box-sizing: border-box;
+}
+
+/* Menu */
+.clx-account .woocommerce-MyAccount-navigation ul {
+	margin: 0;
+	padding: 8px;
+	border: 1px solid var(--clx-line);
+	border-radius: 8px;
+	background: #fff;
+	list-style: none;
+}
+
+.clx-account .woocommerce-MyAccount-navigation ul li.woocommerce-MyAccount-navigation-link {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.clx-account .woocommerce-MyAccount-navigation li::before,
+.clx-account .woocommerce-MyAccount-navigation li::marker {
+	content: none;
+}
+
+.clx-account .woocommerce-MyAccount-navigation ul li a {
+	display: flex;
+	align-items: center;
+	min-height: 44px;
+	padding: 8px 14px;
+	border-radius: 6px;
+	color: var(--clx-ink);
+	font-size: 15px;
+	font-weight: 500;
+	line-height: 1.4;
+	text-decoration: none;
+	transition: background-color .15s ease;
+}
+
+.clx-account .woocommerce-MyAccount-navigation ul li a:hover {
+	background: var(--clx-soft);
+	color: var(--clx-ink);
+	text-decoration: none;
+}
+
+.clx-account .woocommerce-MyAccount-navigation a:focus-visible {
+	outline: 2px solid var(--clx-accent);
+	outline-offset: 2px;
+}
+
+.clx-account .woocommerce-MyAccount-navigation ul li.is-active a,
+.clx-account .woocommerce-MyAccount-navigation ul li.is-active a:hover {
+	background: var(--clx-accent);
+	color: var(--clx-on-accent);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.clx-account .woocommerce-MyAccount-navigation ul li.woocommerce-MyAccount-navigation-link--customer-logout {
+	margin-top: 6px;
+	padding-top: 6px;
+	border-top: 1px solid var(--clx-line);
+}
+
+.clx-account .woocommerce-MyAccount-navigation ul li.woocommerce-MyAccount-navigation-link--customer-logout a {
+	color: var(--clx-muted);
+}
+
+/* Page */
+.clx-account .woocommerce-MyAccount-content > :first-child {
+	margin-top: 0;
+}
+
+.clx-account .woocommerce-MyAccount-content p {
+	margin: 0 0 14px;
+}
+
+.clx-account .woocommerce-MyAccount-content a:not(.button) {
+	color: var(--clx-ink);
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+
+.clx-account .woocommerce-MyAccount-content h2,
+.clx-account .woocommerce-MyAccount-content h3 {
+	margin: 24px 0 12px;
+	color: var(--clx-ink);
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.clx-account .woocommerce-MyAccount-content mark {
+	background: none;
+	color: var(--clx-ink);
+	font-weight: 600;
+}
+
+/* Buttons */
+.clx-account .woocommerce-MyAccount-content .button,
+.clx-account .woocommerce-MyAccount-content button[type="submit"] {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 44px;
+	margin: 0;
+	padding: 10px 18px;
+	border: 0;
+	border-radius: 6px;
+	background: var(--clx-accent);
+	box-shadow: none;
+	color: var(--clx-on-accent);
+	font-size: 15px;
+	font-weight: 600;
+	line-height: 1.3;
+	text-decoration: none;
+	text-transform: none;
+	letter-spacing: 0;
+	cursor: pointer;
+	transition: filter .15s ease;
+}
+
+.clx-account .woocommerce-MyAccount-content .button:hover,
+.clx-account .woocommerce-MyAccount-content .button:focus,
+.clx-account .woocommerce-MyAccount-content button[type="submit"]:hover,
+.clx-account .woocommerce-MyAccount-content button[type="submit"]:focus {
+	background: var(--clx-accent);
+	color: var(--clx-on-accent);
+	filter: brightness(.92);
+}
+
+.clx-account .woocommerce-MyAccount-content .button:focus-visible,
+.clx-account .woocommerce-MyAccount-content button[type="submit"]:focus-visible {
+	outline: 2px solid var(--clx-accent);
+	outline-offset: 3px;
+}
+
+/* Tables: orders, downloads, order details */
+.clx-account .woocommerce-MyAccount-content table.shop_table {
+	width: 100%;
+	margin: 0 0 24px;
+	border: 1px solid var(--clx-line);
+	border-collapse: separate;
+	border-spacing: 0;
+	border-radius: 8px;
+	background: #fff;
+	font-size: 15px;
+}
+
+.clx-account .woocommerce-MyAccount-content table.shop_table th,
+.clx-account .woocommerce-MyAccount-content table.shop_table td {
+	padding: 12px 14px;
+	border: 0;
+	border-top: 1px solid var(--clx-line);
+	background: none;
+	vertical-align: middle;
+	line-height: 1.5;
+}
+
+.clx-account .woocommerce-MyAccount-content table.shop_table thead th {
+	border-top: 0;
+	color: var(--clx-muted);
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.clx-account .woocommerce-MyAccount-content table.shop_table td .button {
+	display: inline-flex;
+	min-height: 40px;
+	margin: 2px 6px 2px 0;
+	padding: 8px 14px;
+	font-size: 14px;
+}
+
+/* Notices (no orders yet, saved) */
+.clx-account .woocommerce-MyAccount-content .woocommerce-info,
+.clx-account .woocommerce-MyAccount-content .woocommerce-message {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin: 0 0 20px;
+	padding: 16px 18px;
+	border: 1px solid var(--clx-line);
+	border-radius: 8px;
+	background: var(--clx-soft);
+	color: var(--clx-ink);
+}
+
+.clx-account .woocommerce-MyAccount-content .woocommerce-info::before,
+.clx-account .woocommerce-MyAccount-content .woocommerce-message::before,
+.clx-account .woocommerce-MyAccount-content .woocommerce-info::after,
+.clx-account .woocommerce-MyAccount-content .woocommerce-message::after {
+	content: none;
+}
+
+.clx-account .woocommerce-MyAccount-content .woocommerce-info .button,
+.clx-account .woocommerce-MyAccount-content .woocommerce-message .button {
+	float: none;
+	order: 2;
+}
+
+/* Addresses */
+.clx-account .woocommerce-Addresses {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+	margin: 0;
+}
+
+.clx-account .woocommerce-Addresses::before,
+.clx-account .woocommerce-Addresses::after {
+	content: none;
+	display: none;
+}
+
+.clx-account .woocommerce-Addresses .woocommerce-Address {
+	float: none;
+	width: auto;
+	max-width: none;
+	margin: 0;
+	padding: 18px;
+	border: 1px solid var(--clx-line);
+	border-radius: 8px;
+	background: #fff;
+}
+
+.clx-account .woocommerce-Address-title {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 8px;
+	margin: 0 0 10px;
+}
+
+.clx-account .woocommerce-Addresses .woocommerce-Address-title::before,
+.clx-account .woocommerce-Addresses .woocommerce-Address-title::after {
+	content: none;
+	display: none;
+}
+
+.clx-account .woocommerce-Address-title h2,
+.clx-account .woocommerce-Address-title h3 {
+	margin: 0;
+	font-size: 17px;
+}
+
+.clx-account .woocommerce-Address-title .edit {
+	float: none;
+	font-size: 14px;
+}
+
+.clx-account .woocommerce-Address address,
+.clx-account .woocommerce-customer-details address {
+	margin: 0;
+	color: var(--clx-ink);
+	font-style: normal;
+	line-height: 1.6;
+}
+
+.clx-account .woocommerce-MyAccount-content .woocommerce-customer-details address {
+	padding: 14px 16px;
+	border: 1px solid var(--clx-line);
+	border-radius: 8px;
+}
+
+/* Forms: address, account details */
+.clx-account .woocommerce-MyAccount-content .form-row {
+	margin: 0 0 14px;
+	padding: 0;
+}
+
+.clx-account .woocommerce-MyAccount-content .form-row label {
+	display: block;
+	margin: 0 0 6px;
+	color: var(--clx-ink);
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.clx-account .woocommerce-MyAccount-content .input-text,
+.clx-account .woocommerce-MyAccount-content select,
+.clx-account .woocommerce-MyAccount-content textarea,
+.clx-account .woocommerce-MyAccount-content form .form-row .input-text,
+.clx-account .woocommerce-MyAccount-content form .form-row select,
+.clx-account .woocommerce-MyAccount-content form .form-row textarea {
+	box-sizing: border-box;
+	width: 100%;
+	min-height: 48px;
+	margin: 0;
+	padding: 10px 12px;
+	border: 1px solid var(--clx-field);
+	border-radius: 6px;
+	background: #fff;
+	box-shadow: none;
+	color: var(--clx-ink);
+	font-size: 16px;          /* phones zoom in on anything under 16px */
+	line-height: 1.4;
+	outline: 0;
+}
+
+.clx-account .woocommerce-MyAccount-content .input-text:focus,
+.clx-account .woocommerce-MyAccount-content select:focus,
+.clx-account .woocommerce-MyAccount-content textarea:focus {
+	border-color: var(--clx-accent);
+	box-shadow: 0 0 0 1px var(--clx-accent);
+}
+
+.clx-account .woocommerce-MyAccount-content .select2-container .select2-selection--single {
+	height: 48px;
+	border: 1px solid var(--clx-field);
+	border-radius: 6px;
+}
+
+.clx-account .woocommerce-MyAccount-content form .form-row .select2-container .select2-selection--single .select2-selection__rendered {
+	padding: 0 32px 0 12px;
+	color: var(--clx-ink);
+	font-size: 16px;
+	line-height: 46px;
+}
+
+.clx-account .woocommerce-MyAccount-content .select2-container .select2-selection--single .select2-selection__arrow {
+	height: 46px;
+}
+
+.clx-account .woocommerce-MyAccount-content fieldset {
+	margin: 20px 0;
+	padding: 16px 18px 4px;
+	border: 1px solid var(--clx-line);
+	border-radius: 8px;
+}
+
+.clx-account .woocommerce-MyAccount-content legend {
+	padding: 0 6px;
+	color: var(--clx-ink);
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.clx-account .woocommerce-MyAccount-content em {
+	color: var(--clx-muted);
+	font-size: 13px;
+}
+
+/* Tablets and phones: the menu becomes a row of pills above the page. */
+@media (max-width: 768px) {
+	.clx-account .woocommerce:has(> .woocommerce-MyAccount-navigation) {
+		padding: 16px 16px 40px;
+	}
+
+	.clx-account .woocommerce-MyAccount-navigation,
+	.clx-account .woocommerce-MyAccount-content {
+		float: none;
+		width: 100%;
+	}
+
+	.clx-account .woocommerce-MyAccount-navigation {
+		margin: 0 0 20px;
+	}
+
+	.clx-account .woocommerce-MyAccount-navigation ul {
+		display: flex;
+		gap: 8px;
+		padding: 0 0 4px;
+		border: 0;
+		border-radius: 0;
+		background: none;
+		overflow-x: auto;
+		scrollbar-width: none;
+		-webkit-overflow-scrolling: touch;
+	}
+
+	.clx-account .woocommerce-MyAccount-navigation ul::-webkit-scrollbar {
+		display: none;
+	}
+
+	.clx-account .woocommerce-MyAccount-navigation ul li.woocommerce-MyAccount-navigation-link {
+		flex: none;
+	}
+
+	.clx-account .woocommerce-MyAccount-navigation ul li a {
+		padding: 8px 16px;
+		border: 1px solid var(--clx-line);
+		border-radius: 999px;
+		background: #fff;
+		white-space: nowrap;
+	}
+
+	.clx-account .woocommerce-MyAccount-navigation ul li.is-active a {
+		border-color: var(--clx-accent);
+	}
+
+	.clx-account .woocommerce-MyAccount-navigation ul li.woocommerce-MyAccount-navigation-link--customer-logout {
+		margin-top: 0;
+		padding-top: 0;
+		border-top: 0;
+	}
+
+	/* WooCommerce stacks responsive tables into label: value rows; make each row a card. */
+	.clx-account .woocommerce-MyAccount-content table.shop_table_responsive {
+		border: 0;
+		background: none;
+	}
+
+	.clx-account .woocommerce-MyAccount-content table.shop_table_responsive tr {
+		display: block;
+		margin: 0 0 12px;
+		border: 1px solid var(--clx-line);
+		border-radius: 8px;
+		background: #fff;
+	}
+
+	.clx-account .woocommerce-MyAccount-content table.shop_table_responsive tr td,
+	.clx-account .woocommerce-MyAccount-content table.shop_table_responsive tr:nth-child(2n) td {
+		border-top: 1px solid var(--clx-line);
+		background: none;
+	}
+
+	/* A row with buttons: label and buttons on one line, centred. */
+	.clx-account .woocommerce-MyAccount-content table.shop_table_responsive tr td:has(> .button) {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 12px;
+	}
+
+	/* WooCommerce hides the order number on phones; it heads the card instead. */
+	.clx-account .woocommerce-MyAccount-content table.shop_table_responsive tbody th {
+		display: block;
+		border-top: 0;
+		font-size: 16px;
+		font-weight: 600;
+	}
+
+	.clx-account .woocommerce-MyAccount-content table.shop_table_responsive tbody th::before {
+		content: none;
+	}
+
+	.clx-account .woocommerce-MyAccount-content table.shop_table_responsive tr > :first-child {
+		border-top: 0;
+	}
+
+	.clx-account .woocommerce-MyAccount-content table.shop_table_responsive td .button {
+		margin: 0 0 0 6px;
+	}
+
+	.clx-account .woocommerce-MyAccount-content table.shop_table_responsive td .button:first-of-type {
+		margin-left: auto;
+	}
+
+	.clx-account .woocommerce-MyAccount-content table.shop_table_responsive td::before {
+		color: var(--clx-muted);
+		font-weight: 600;
+	}
+
+	.clx-account .woocommerce-Addresses {
+		grid-template-columns: minmax(0, 1fr);
 	}
 }
