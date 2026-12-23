@@ -15,6 +15,7 @@ if ( ! is_array( $cartlum_settings ) || empty( $cartlum_settings['delete_on_unin
 global $wpdb;
 $wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}cartlum_events" ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
 $wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}cartlum_carts" ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+$wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}cartlum_stats" ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
 delete_option( 'cartlum_settings' );
 delete_option( 'cartlum_db_version' );
 delete_option( 'cartlum_optouts' );

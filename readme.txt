@@ -4,7 +4,7 @@ Tags: abandoned cart, fake order, cash on delivery, order sms, automation
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.46.0
+Stable tag: 0.47.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -71,10 +71,12 @@ Cartlum sends messages only through services you choose and configure. Nothing i
 * **WhatsApp** — WhatsApp buttons open https://wa.me/ in the person's own browser or app: for staff, with the customer's number and a message filled in; for shoppers (the optional product page button), with the store's number and the product they are looking at. The site itself sends nothing to WhatsApp. Terms: https://www.whatsapp.com/legal/terms-of-service · Privacy: https://www.whatsapp.com/legal/privacy-policy
 
 * **Webhooks** — when you enter a webhook URL, the cart's details (customer name, phone, email, products, total and cart link) are sent to that address for the events you tick, under the terms of the service that address belongs to.
-* **Cartlum Cloud (only if you connect)** — when you paste a connection code from your own Cartlum Cloud business under Cartlum → Cartlum Cloud, each new or changed order (order number and status, customer name, phone, address, note, products, prices, delivery charge, discount and what was paid online) your product list (names, SKUs, prices and stock), and each abandoned cart that has a phone number (cart number and status, name, phone, products, prices and total, when it was started) are sent to the Cartlum Cloud address in that code, so your team can confirm and send the orders there. Every 5 minutes the store also sends the numbers and statuses of its orders changed in the last 2 days and asks Cartlum Cloud what changed there, then writes those order statuses (with an order note), the calls your team logged on abandoned carts there (which stop that cart's automatic reminders once someone was reached) and, if you switch it on in Cartlum Cloud, the stock of linked products. Cartlum Cloud also sends the phone numbers your team blocked there for fake orders, which your checkout then refuses (only when that list changed). When Cartlum Cloud runs your products, it also sends their prices, names, descriptions, videos, pre-order dates and delivery days, and products made there are created on the store; their photos are downloaded from the Cartlum Cloud address. Nothing is sent before you connect; press Disconnect to stop. Privacy: https://cartlum.com/privacy-policy/
+* **Cartlum Cloud (only if you connect)** — when you paste a connection code from your own Cartlum Cloud business under Cartlum → Cartlum Cloud, each new or changed order (order number and status, customer name, phone, address, note, products, prices, delivery charge, discount, what was paid online and where the buyer came from, such as Facebook) your product list (names, SKUs, prices and stock), and each abandoned cart that has a phone number (cart number and status, name, phone, products, prices and total, when it was started) are sent to the Cartlum Cloud address in that code, so your team can confirm and send the orders there. Every 5 minutes the store also sends the numbers and statuses of its orders changed in the last 2 days and asks Cartlum Cloud what changed there, then writes those order statuses (with an order note), the calls your team logged on abandoned carts there (which stop that cart's automatic reminders once someone was reached) and, if you switch it on in Cartlum Cloud, the stock of linked products. With each of these the store sends its store funnel counts of the last 2 days (product views, adds to cart and checkouts started per product and source; no visitor details). Cartlum Cloud also sends the phone numbers your team blocked there for fake orders, which your checkout then refuses (only when that list changed). When Cartlum Cloud runs your products, it also sends their prices, names, descriptions, videos, pre-order dates and delivery days, and products made there are created on the store; their photos are downloaded from the Cartlum Cloud address. Nothing is sent before you connect; press Disconnect to stop. Privacy: https://cartlum.com/privacy-policy/
 * **Product videos (only if you add one)** — a product with a YouTube, Vimeo or Facebook video link shows that video in an embedded player loaded from youtube-nocookie.com, player.vimeo.com or facebook.com when a shopper opens the product page; the player is that service's own, under its terms (YouTube: https://www.youtube.com/t/terms · Vimeo: https://vimeo.com/terms · Facebook: https://www.facebook.com/terms.php). An MP4 file plays from the address you give.
 
 Cart details are stored in your own WordPress database and are deleted automatically after the period you set (90 days by default).
+
+The store funnel in Cartlum → Reports counts product views, adds to cart and checkouts in your own database, per day, product and source only. To know the source, Cartlum sets one first-party cookie, cartlum_src, holding a single word such as "facebook" or "direct" for 30 days; it holds nothing about the visitor. Counts older than about 13 months are deleted.
 
 == Installation ==
 
@@ -119,6 +121,11 @@ It can, for stores that only used CartFlows for a shorter checkout. CartFlows' g
 
 == Changelog ==
 
+= 0.47.0 =
+* Store funnel in Reports: product views, adds to cart, checkouts started, orders and sales for the last 7, 30 or 90 days, with the share that went on at each step and a daily trend. Each visitor counts once per product a day (a checkout once a day), also behind a page cache; your own team is never counted.
+* Where buyers came from: Facebook, Instagram, TikTok, Google, YouTube, WhatsApp, AI assistants, SMS, email or other websites, kept for 30 days in a cookie that holds only that word, and saved on each order.
+* Cartlum Cloud gets the store funnel counts and each order's source with the 5-minute check.
+
 = 0.46.0 =
 * Fake-order protection with Cartlum Cloud: phone numbers blocked in your Cartlum Cloud business are refused at your checkout too, even when the store's own fake-order protection is off. The customer sees your blocked-order message, or Cartlum Cloud's. The list comes with the 5-minute check, so the checkout never waits for Cartlum Cloud and keeps working when it cannot be reached.
 * Fixed: menu icons in Cartlum's admin showed only their first line (Today, Orders, Incomplete Orders, Customers and others looked broken).
@@ -140,16 +147,5 @@ It can, for stores that only used CartFlows for a shorter checkout. CartFlows' g
 * Offers is a group of its own in the Cartlum menu, with a line for each part: Overview, Bundles, Quantity offers, Order bump, Upsells, Recommendations (Cartlum Pro) and Popup.
 * The Save-cart popup moved from Incomplete Orders to Offers → Popup. Incomplete Orders still has a Save-cart popup tab that opens it there, and old links go to the new place.
 * The Save-cart popup does not open on top of another popup.
-
-= 0.42.1 =
-* Reports ask the courier before the order status. An order set to Completed whose parcel came back now counts as returned, and one whose parcel is still on the way as with the courier. In a shop that sends parcels, an order set to Completed with no parcel shows as "Completed, delivery not known" and is left out of the delivery success rate, which counts only the parcels the courier finished. A shop that never sends parcels sees Completed as delivered, as before.
-
-= 0.42.0 =
-* Incomplete Orders → Carts: filter by when the cart was started (Today, Last 7 days, Last 30 days, All time, each with its count; today is from midnight in the store's time zone) and by product (every product in the period's carts, with how many carts hold it). They work together with the status links and the search, and the CSV export keeps them.
-
-= 0.41.0 =
-* Save-cart popup: “Number required” (Incomplete Orders → Save-cart popup, off by default). After Add to cart the popup has no “No thanks” and comes back on every page while the cart has products, until the shopper gives a mobile number or removes the products. Never on the checkout.
-* Admin menu: a little wider and tighter, so the seven groups fit a laptop screen.
-* Fixed: a cart link opened in a browser that already held other details (another customer's link, or a logged-in account with its own number) showed those details at checkout and could save them over the customer's cart, so several carts ended up with one number. A link now always shows its own customer, and the cart keeps that customer's number.
 
 Older versions: see changelog.txt in the plugin folder.

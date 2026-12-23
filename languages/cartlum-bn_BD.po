@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-23T07:00:29+00:00\n"
+"POT-Creation-Date: 2026-12-23T08:07:50+00:00\n"
 "PO-Revision-Date: 2026-10-10 12:00+0600
 "
 "X-Generator: WP-CLI 2.12.0\n"
@@ -43,7 +43,7 @@ msgstr "Cartlum"
 #: includes/admin/class-cartlum-admin-actions.php:321
 #: includes/admin/class-cartlum-admin-protection.php:223
 #: includes/admin/class-cartlum-admin-settings.php:1565
-#: includes/admin/class-cartlum-admin.php:378
+#: includes/admin/class-cartlum-admin.php:389
 #: includes/admin/class-cartlum-cancel-reasons.php:289
 #: includes/class-cartlum-email.php:209
 #: includes/class-cartlum-usage.php:183
@@ -52,7 +52,7 @@ msgid "You are not allowed to do that."
 msgstr "আপনার এটি করার অনুমতি নেই।"
 
 #: includes/admin/class-cartlum-admin-actions.php:67
-#: includes/admin/class-cartlum-admin.php:631
+#: includes/admin/class-cartlum-admin.php:642
 msgid "Cart not found."
 msgstr "কার্ট পাওয়া যায়নি।"
 
@@ -167,6 +167,7 @@ msgstr "ফোন"
 #: includes/admin/class-cartlum-admin-settings.php:289
 #: includes/admin/views/cart.php:130
 #: includes/admin/views/dashboard.php:25
+#: includes/class-cartlum-analytics.php:65
 #: includes/class-cartlum-checkout.php:467
 msgid "Email"
 msgstr "ইমেইল"
@@ -212,32 +213,32 @@ msgid "Order total"
 msgstr "অর্ডারের মোট"
 
 #. translators: 1: day or week, 2: money, 3: orders
-#: includes/admin/class-cartlum-admin-charts.php:194
+#: includes/admin/class-cartlum-admin-charts.php:196
 #, php-format
 msgid "%1$s: %2$s from %3$d recovered order"
 msgid_plural "%1$s: %2$s from %3$d recovered orders"
 msgstr[0] "%1$s: %3$dটি ফিরে পাওয়া অর্ডার থেকে %2$s"
 msgstr[1] "%1$s: %3$dটি ফিরে পাওয়া অর্ডার থেকে %2$s"
 
-#: includes/admin/class-cartlum-admin-charts.php:215
+#: includes/admin/class-cartlum-admin-charts.php:217
 msgid "Show as table"
 msgstr "টেবিল হিসেবে দেখুন"
 
-#: includes/admin/class-cartlum-admin-charts.php:218
+#: includes/admin/class-cartlum-admin-charts.php:220
 msgid "Day"
 msgstr "দিন"
 
-#: includes/admin/class-cartlum-admin-charts.php:218
+#: includes/admin/class-cartlum-admin-charts.php:220
 #: includes/admin/views/dashboard.php:174
 msgid "Carts saved"
 msgstr "সেভ হওয়া কার্ট"
 
-#: includes/admin/class-cartlum-admin-charts.php:218
+#: includes/admin/class-cartlum-admin-charts.php:220
 msgid "Recovered orders"
 msgstr "ফিরে পাওয়া অর্ডার"
 
-#: includes/admin/class-cartlum-admin-charts.php:218
-#: includes/admin/class-cartlum-admin.php:542
+#: includes/admin/class-cartlum-admin-charts.php:220
+#: includes/admin/class-cartlum-admin.php:553
 #: includes/admin/class-cartlum-carts-table.php:143
 #: includes/admin/views/dashboard.php:39
 #: includes/admin/views/dashboard.php:140
@@ -267,7 +268,7 @@ msgid "Confirm"
 msgstr "কনফার্ম"
 
 #: includes/admin/class-cartlum-admin-confirm.php:123
-#: includes/admin/class-cartlum-admin.php:464
+#: includes/admin/class-cartlum-admin.php:475
 msgid "Select one or more orders first."
 msgstr "আগে এক বা একাধিক অর্ডার বেছে নিন।"
 
@@ -395,8 +396,8 @@ msgstr "#%1$s · %2$s"
 #. translators: %s: time, e.g. "5 mins"
 #: includes/admin/class-cartlum-admin-confirm.php:437
 #: includes/admin/class-cartlum-admin-fraud.php:150
-#: includes/admin/class-cartlum-admin.php:584
-#: includes/class-cartlum-cloud.php:1321
+#: includes/admin/class-cartlum-admin.php:595
+#: includes/class-cartlum-cloud.php:1323
 #, php-format
 msgid "%s ago"
 msgstr "%s আগে"
@@ -533,6 +534,7 @@ msgstr "গত %d দিনের ফোন নম্বরসহ অর্ড�
 #: includes/admin/class-cartlum-admin-setup.php:39
 #: includes/admin/views/cart.php:128
 #: includes/admin/views/dashboard.php:23
+#: includes/class-cartlum-analytics.php:64
 msgid "SMS"
 msgstr "SMS"
 
@@ -796,7 +798,7 @@ msgid "Number unblocked."
 msgstr "নম্বর আনব্লক হয়েছে।"
 
 #: includes/admin/class-cartlum-admin-reports.php:144
-#: includes/admin/class-cartlum-admin-reports.php:244
+#: includes/admin/class-cartlum-admin-reports.php:347
 #: includes/admin/class-cartlum-admin-settings.php:957
 #: includes/class-cartlum-ai-shop.php:743
 #: includes/class-cartlum-order-tracking.php:193
@@ -816,12 +818,12 @@ msgid "With the courier"
 msgstr "কুরিয়ারের কাছে"
 
 #: includes/admin/class-cartlum-admin-reports.php:147
-#: includes/admin/class-cartlum-admin-reports.php:330
+#: includes/admin/class-cartlum-admin-reports.php:433
 msgid "Not sent yet"
 msgstr "এখনো পাঠানো হয়নি"
 
 #: includes/admin/class-cartlum-admin-reports.php:148
-#: includes/admin/class-cartlum-admin-reports.php:329
+#: includes/admin/class-cartlum-admin-reports.php:432
 msgid "Cancelled before shipping"
 msgstr "পাঠানোর আগেই বাতিল"
 
@@ -829,67 +831,134 @@ msgstr "পাঠানোর আগেই বাতিল"
 msgid "Returned or refused"
 msgstr "ফেরত বা নেয়নি"
 
+#: includes/admin/class-cartlum-admin-reports.php:183
+msgid "Store funnel"
+msgstr "স্টোর ফানেল"
+
+#: includes/admin/class-cartlum-admin-reports.php:190
+msgid "Product views"
+msgstr "প্রোডাক্ট দেখা হয়েছে"
+
+#: includes/admin/class-cartlum-admin-reports.php:192
+msgid "product pages opened"
+msgstr "প্রোডাক্ট পেজ খোলা হয়েছে"
+
 #: includes/admin/class-cartlum-admin-reports.php:199
+msgid "Added to cart"
+msgstr "কার্টে যোগ হয়েছে"
+
+#. translators: %s: percent
+#: includes/admin/class-cartlum-admin-reports.php:201
+#, php-format
+msgid "%s of views"
+msgstr "দেখার %s"
+
+#: includes/admin/class-cartlum-admin-reports.php:208
+msgid "Checkout started"
+msgstr "চেকআউট শুরু"
+
+#. translators: %s: percent
+#: includes/admin/class-cartlum-admin-reports.php:210
+#, php-format
+msgid "%s of adds to cart"
+msgstr "কার্টে যোগের %s"
+
+#: includes/admin/class-cartlum-admin-reports.php:217
+#: includes/admin/class-cartlum-admin-settings.php:106
+#: includes/admin/class-cartlum-admin-today.php:78
+#: includes/class-cartlum-ai-shop.php:743
+msgid "Orders"
+msgstr "অর্ডার"
+
+#. translators: %s: percent
+#: includes/admin/class-cartlum-admin-reports.php:219
+#, php-format
+msgid "%s of checkouts"
+msgstr "চেকআউটের %s"
+
+#: includes/admin/class-cartlum-admin-reports.php:226
+msgid "Sales"
+msgstr "বিক্রি"
+
+#: includes/admin/class-cartlum-admin-reports.php:228
+msgid "cancelled and refunded left out"
+msgstr "বাতিল ও রিফান্ড বাদে"
+
+#: includes/admin/class-cartlum-admin-reports.php:236
+msgid "Each visitor’s views and adds to cart are counted once per product a day, and a checkout once a day. Your own team is not counted. Counting started when this version of Cartlum was installed."
+msgstr "প্রতিটি ভিজিটরের দেখা ও কার্টে যোগ প্রতিটি প্রোডাক্টে দিনে একবার, আর চেকআউট দিনে একবার গোনা হয়। আপনার নিজের টিম গোনা হয় না। Cartlum-এর এই ভার্সন ইনস্টলের সময় থেকে গোনা শুরু হয়েছে।"
+
+#: includes/admin/class-cartlum-admin-reports.php:247
+msgid "With Cartlum Pro: the same funnel for every product and for every source (Facebook, TikTok, Google …), to see where buyers drop off."
+msgstr "Cartlum Pro-তে: প্রতিটি প্রোডাক্ট ও প্রতিটি সোর্সের (Facebook, TikTok, Google …) জন্য একই ফানেল, যাতে দেখা যায় ক্রেতারা কোথায় থেমে যায়।"
+
+#: includes/admin/class-cartlum-admin-reports.php:247
+#: includes/admin/class-cartlum-admin-reports.php:449
+#: includes/admin/class-cartlum-admin.php:684
+msgid "See what Pro adds"
+msgstr "Pro-তে কী আছে দেখুন"
+
+#: includes/admin/class-cartlum-admin-reports.php:300
 #: includes/admin/class-cartlum-admin-settings.php:129
 #: includes/admin/class-cartlum-admin-settings.php:131
 msgid "Reports"
 msgstr "রিপোর্ট"
 
-#: includes/admin/class-cartlum-admin-reports.php:200
+#: includes/admin/class-cartlum-admin-reports.php:301
 msgid "Where your orders ended up, and what stopped the ones that did not arrive."
 msgstr "আপনার অর্ডারগুলো শেষ পর্যন্ত কোথায় গেল, আর যেগুলো পৌঁছায়নি সেগুলো কেন থেমে গেল।"
 
-#: includes/admin/class-cartlum-admin-reports.php:202
+#: includes/admin/class-cartlum-admin-reports.php:303
 #: includes/admin/views/carts.php:39
 #: includes/admin/views/dashboard.php:78
 msgid "Period"
 msgstr "সময়কাল"
 
 #. translators: %d: number of days
-#: includes/admin/class-cartlum-admin-reports.php:207
+#: includes/admin/class-cartlum-admin-reports.php:308
 #: includes/admin/views/dashboard.php:83
 #, php-format
 msgid "%d days"
 msgstr "%d দিন"
 
 #. translators: %d: number of days
-#: includes/admin/class-cartlum-admin-reports.php:221
+#: includes/admin/class-cartlum-admin-reports.php:324
 #, php-format
 msgid "No orders in the last %d days."
 msgstr "গত %d দিনে কোনো অর্ডার নেই।"
 
-#: includes/admin/class-cartlum-admin-reports.php:232
+#: includes/admin/class-cartlum-admin-reports.php:335
 msgid "Summary"
 msgstr "সারসংক্ষেপ"
 
-#: includes/admin/class-cartlum-admin-reports.php:234
+#: includes/admin/class-cartlum-admin-reports.php:337
 msgid "Delivery success"
 msgstr "ডেলিভারি সফলতা"
 
 #. translators: 1: delivered orders, 2: returned orders
-#: includes/admin/class-cartlum-admin-reports.php:239
+#: includes/admin/class-cartlum-admin-reports.php:342
 #, php-format
 msgid "%1$d delivered · %2$d returned or refused"
 msgstr "%1$d টি ডেলিভারি হয়েছে · %2$d টি ফেরত বা নেয়নি"
 
 #. translators: 1: orders, 2: money
-#: includes/admin/class-cartlum-admin-reports.php:249
+#: includes/admin/class-cartlum-admin-reports.php:352
 #, php-format
 msgid "of %1$d order worth %2$s"
 msgid_plural "of %1$d orders worth %2$s"
 msgstr[0] "মোট %1$d টি অর্ডার, মূল্য %2$s"
 msgstr[1] "মোট %1$d টি অর্ডার, মূল্য %2$s"
 
-#: includes/admin/class-cartlum-admin-reports.php:254
+#: includes/admin/class-cartlum-admin-reports.php:357
 msgid "Fake orders stopped"
 msgstr "ফেক অর্ডার আটকানো"
 
-#: includes/admin/class-cartlum-admin-reports.php:256
+#: includes/admin/class-cartlum-admin-reports.php:359
 msgid "cancelled as fake before shipping"
 msgstr "পাঠানোর আগেই ফেক হিসেবে বাতিল"
 
 #. translators: %d: number of orders
-#: includes/admin/class-cartlum-admin-reports.php:262
+#: includes/admin/class-cartlum-admin-reports.php:365
 #, php-format
 msgid "Where %d order went"
 msgid_plural "Where %d orders went"
@@ -897,71 +966,66 @@ msgstr[0] "%d টি অর্ডার কোথায় গেল"
 msgstr[1] "%d টি অর্ডার কোথায় গেল"
 
 #. translators: %d: number of orders
-#: includes/admin/class-cartlum-admin-reports.php:283
+#: includes/admin/class-cartlum-admin-reports.php:386
 #, php-format
 msgid "%d order was set to Completed without a parcel Cartlum knows of, so whether it arrived is not known. Delivery success counts only the parcels the courier finished."
 msgid_plural "%d orders were set to Completed without a parcel Cartlum knows of, so whether they arrived is not known. Delivery success counts only the parcels the courier finished."
 msgstr[0] "%d টি অর্ডার Completed করা হয়েছে, কিন্তু Cartlum-এ এর কোনো পার্সেল নেই, তাই পৌঁছেছে কি না জানা নেই। ডেলিভারি সফলতায় শুধু কুরিয়ারের শেষ করা পার্সেল গোনা হয়।"
 msgstr[1] "%d টি অর্ডার Completed করা হয়েছে, কিন্তু Cartlum-এ এর কোনো পার্সেল নেই, তাই পৌঁছেছে কি না জানা নেই। ডেলিভারি সফলতায় শুধু কুরিয়ারের শেষ করা পার্সেল গোনা হয়।"
 
-#: includes/admin/class-cartlum-admin-reports.php:290
+#: includes/admin/class-cartlum-admin-reports.php:393
 msgid "Why orders did not arrive"
 msgstr "অর্ডার কেন পৌঁছায়নি"
 
-#: includes/admin/class-cartlum-admin-reports.php:292
+#: includes/admin/class-cartlum-admin-reports.php:395
 msgid "No cancelled or returned orders in this period."
 msgstr "এই সময়ে কোনো বাতিল বা ফেরত অর্ডার নেই।"
 
-#: includes/admin/class-cartlum-admin-reports.php:308
+#: includes/admin/class-cartlum-admin-reports.php:411
 msgid "No reason given"
 msgstr "কারণ দেওয়া হয়নি"
 
-#: includes/admin/class-cartlum-admin-reports.php:315
+#: includes/admin/class-cartlum-admin-reports.php:418
 msgid "Tag the cancelled orders without a reason"
 msgstr "কারণ ছাড়া বাতিল অর্ডারগুলোতে কারণ দিন"
 
-#: includes/admin/class-cartlum-admin-reports.php:321
+#: includes/admin/class-cartlum-admin-reports.php:424
 msgid "Confirmation"
 msgstr "কনফার্মেশন"
 
-#: includes/admin/class-cartlum-admin-reports.php:324
+#: includes/admin/class-cartlum-admin-reports.php:427
 msgid "Confirmed on the phone"
 msgstr "ফোনে কনফার্ম"
 
-#: includes/admin/class-cartlum-admin-reports.php:325
+#: includes/admin/class-cartlum-admin-reports.php:428
 msgid "Confirmed by the customer’s link"
 msgstr "ক্রেতার লিংকে কনফার্ম"
 
-#: includes/admin/class-cartlum-admin-reports.php:327
+#: includes/admin/class-cartlum-admin-reports.php:430
 msgid "Confirmed by an AI call"
 msgstr "AI কলে কনফার্ম"
 
-#: includes/admin/class-cartlum-admin-reports.php:333
+#: includes/admin/class-cartlum-admin-reports.php:436
 msgid "Every order cancelled before shipping is a courier charge and a return you did not pay for."
 msgstr "পাঠানোর আগে বাতিল হওয়া প্রতিটি অর্ডার মানে একটি কুরিয়ার চার্জ আর রিটার্ন খরচ বেঁচে গেল।"
 
-#: includes/admin/class-cartlum-admin-reports.php:346
+#: includes/admin/class-cartlum-admin-reports.php:449
 msgid "With Cartlum Pro: delivery success and returns by district and by product, to see where to ask for an advance."
 msgstr "Cartlum Pro দিয়ে: জেলা ও প্রোডাক্ট অনুযায়ী ডেলিভারি সফলতা ও রিটার্ন, যাতে বুঝতে পারেন কোথায় অগ্রিম নেবেন।"
 
-#: includes/admin/class-cartlum-admin-reports.php:346
-#: includes/admin/class-cartlum-admin.php:673
-msgid "See what Pro adds"
-msgstr "Pro-তে কী আছে দেখুন"
-
 #. translators: %s: time ago
-#: includes/admin/class-cartlum-admin-reports.php:352
+#: includes/admin/class-cartlum-admin-reports.php:455
 #, php-format
 msgid "Orders by the date they were placed. Updated %s ago."
 msgstr "অর্ডার দেওয়ার তারিখ অনুযায়ী। %s আগে আপডেট হয়েছে।"
 
-#: includes/admin/class-cartlum-admin-reports.php:354
+#: includes/admin/class-cartlum-admin-reports.php:457
 #: includes/admin/class-cartlum-admin-today.php:260
 msgid "Refresh"
 msgstr "রিফ্রেশ"
 
 #. translators: %d: number of orders
-#: includes/admin/class-cartlum-admin-reports.php:358
+#: includes/admin/class-cartlum-admin-reports.php:461
 #, php-format
 msgid "Only the newest %d orders are counted."
 msgstr "শুধু সর্বশেষ %d টি অর্ডার গোনা হয়েছে।"
@@ -998,6 +1062,7 @@ msgid "Customer login"
 msgstr "ক্রেতার লগইন"
 
 #: includes/admin/class-cartlum-admin-settings.php:51
+#: includes/class-cartlum-analytics.php:63
 msgid "AI assistants"
 msgstr "AI অ্যাসিস্ট্যান্ট"
 
@@ -1059,12 +1124,6 @@ msgstr "কার্ট"
 msgid "Save-cart popup"
 msgstr "কার্ট সেভের পপআপ"
 
-#: includes/admin/class-cartlum-admin-settings.php:106
-#: includes/admin/class-cartlum-admin-today.php:78
-#: includes/class-cartlum-ai-shop.php:743
-msgid "Orders"
-msgstr "অর্ডার"
-
 #: includes/admin/class-cartlum-admin-settings.php:109
 msgid "To confirm"
 msgstr "কনফার্ম বাকি"
@@ -1099,7 +1158,7 @@ msgid "Automations"
 msgstr "অটোমেশন"
 
 #: includes/admin/class-cartlum-admin-settings.php:157
-#: includes/admin/class-cartlum-admin.php:693
+#: includes/admin/class-cartlum-admin.php:704
 msgid "AI"
 msgstr "AI"
 
@@ -1109,12 +1168,12 @@ msgid "Overview"
 msgstr "সারসংক্ষেপ"
 
 #: includes/admin/class-cartlum-admin-settings.php:167
-#: includes/admin/class-cartlum-admin.php:430
+#: includes/admin/class-cartlum-admin.php:441
 msgid "Settings"
 msgstr "সেটিংস"
 
 #: includes/admin/class-cartlum-admin-settings.php:290
-#: includes/admin/class-cartlum-admin.php:690
+#: includes/admin/class-cartlum-admin.php:701
 msgid "Automatic WhatsApp"
 msgstr "স্বয়ংক্রিয় WhatsApp"
 
@@ -2196,7 +2255,7 @@ msgid "Insert into the message you are editing"
 msgstr "যে মেসেজ লিখছেন তাতে যোগ করুন"
 
 #: includes/admin/class-cartlum-admin-settings.php:1445
-#: includes/admin/class-cartlum-admin.php:456
+#: includes/admin/class-cartlum-admin.php:467
 msgid "You have unsaved changes"
 msgstr "পরিবর্তন সেভ করা হয়নি"
 
@@ -2219,7 +2278,7 @@ msgid "Save your settings first — the test uses the saved ones."
 msgstr "আগে সেটিংস সেভ করুন — টেস্ট সেভ করা সেটিংস ব্যবহার করে।"
 
 #: includes/admin/class-cartlum-admin-settings.php:1550
-#: includes/admin/class-cartlum-admin.php:461
+#: includes/admin/class-cartlum-admin.php:472
 msgid "Saved — leave empty to keep"
 msgstr "সেভ করা আছে — রাখতে খালি রাখুন"
 
@@ -2340,12 +2399,12 @@ msgid "Courier parcels"
 msgstr "কুরিয়ার পার্সেল"
 
 #: includes/admin/class-cartlum-admin-today.php:83
-#: includes/admin/class-cartlum-admin.php:699
+#: includes/admin/class-cartlum-admin.php:710
 msgid "Advance payment"
 msgstr "অগ্রিম পেমেন্ট"
 
 #: includes/admin/class-cartlum-admin-today.php:88
-#: includes/admin/class-cartlum-admin.php:698
+#: includes/admin/class-cartlum-admin.php:709
 msgid "Courier check"
 msgstr "কুরিয়ার চেক"
 
@@ -2371,7 +2430,7 @@ msgid "Gift cards"
 msgstr "গিফট কার্ড"
 
 #: includes/admin/class-cartlum-admin-today.php:102
-#: includes/admin/class-cartlum-admin.php:691
+#: includes/admin/class-cartlum-admin.php:702
 msgid "Win-back SMS"
 msgstr "উইন-ব্যাক SMS"
 
@@ -2380,7 +2439,7 @@ msgid "AI & marketing"
 msgstr "AI ও মার্কেটিং"
 
 #: includes/admin/class-cartlum-admin-today.php:106
-#: includes/admin/class-cartlum-admin.php:694
+#: includes/admin/class-cartlum-admin.php:705
 #: includes/admin/views/cart.php:34
 #: includes/admin/views/dashboard.php:27
 #: includes/admin/views/dashboard.php:52
@@ -2490,14 +2549,14 @@ msgstr "Cartlum যা যা পারে, আর সেটি চালু ক
 
 #: includes/admin/class-cartlum-admin.php:36
 #: includes/admin/class-cartlum-admin.php:120
-#: includes/admin/class-cartlum-admin.php:233
+#: includes/admin/class-cartlum-admin.php:244
 #: includes/admin/views/carts.php:19
 #: includes/admin/views/dashboard.php:68
 msgid "Today"
 msgstr "আজ"
 
 #: includes/admin/class-cartlum-admin.php:54
-#: includes/admin/class-cartlum-admin.php:710
+#: includes/admin/class-cartlum-admin.php:721
 msgid "Cartlum Pro"
 msgstr "Cartlum Pro"
 
@@ -2537,221 +2596,221 @@ msgstr "কনফার্ম বাকি অর্ডার"
 msgid "risky orders"
 msgstr "ঝুঁকিপূর্ণ অর্ডার"
 
-#: includes/admin/class-cartlum-admin.php:273
+#: includes/admin/class-cartlum-admin.php:284
 msgid "Get Pro"
 msgstr "Pro নিন"
 
-#: includes/admin/class-cartlum-admin.php:302
+#: includes/admin/class-cartlum-admin.php:313
 msgid "Cartlum menu"
 msgstr "Cartlum মেনু"
 
-#: includes/admin/class-cartlum-admin.php:338
+#: includes/admin/class-cartlum-admin.php:349
 msgid "Find a setting…"
 msgstr "সেটিং খুঁজুন…"
 
-#: includes/admin/class-cartlum-admin.php:346
+#: includes/admin/class-cartlum-admin.php:357
 msgid "Cartlum screens in another language, for you only"
 msgstr "শুধু আপনার জন্য Cartlum অন্য ভাষায়"
 
-#: includes/admin/class-cartlum-admin.php:363
-#: includes/admin/class-cartlum-admin.php:364
+#: includes/admin/class-cartlum-admin.php:374
+#: includes/admin/class-cartlum-admin.php:375
 msgid "Find a setting"
 msgstr "সেটিং খুঁজুন"
 
-#: includes/admin/class-cartlum-admin.php:364
+#: includes/admin/class-cartlum-admin.php:375
 msgid "Search settings, pages and features…"
 msgstr "সেটিং, পেজ ও ফিচার খুঁজুন…"
 
-#: includes/admin/class-cartlum-admin.php:401
+#: includes/admin/class-cartlum-admin.php:412
 msgid "Page"
 msgstr "পেজ"
 
-#: includes/admin/class-cartlum-admin.php:449
+#: includes/admin/class-cartlum-admin.php:460
 msgid "Copied"
 msgstr "কপি হয়েছে"
 
-#: includes/admin/class-cartlum-admin.php:450
+#: includes/admin/class-cartlum-admin.php:461
 msgid "Sending…"
 msgstr "পাঠানো হচ্ছে…"
 
-#: includes/admin/class-cartlum-admin.php:451
+#: includes/admin/class-cartlum-admin.php:462
 msgid "characters"
 msgstr "অক্ষর"
 
-#: includes/admin/class-cartlum-admin.php:452
+#: includes/admin/class-cartlum-admin.php:463
 msgid "unicode"
 msgstr "ইউনিকোড"
 
-#: includes/admin/class-cartlum-admin.php:455
+#: includes/admin/class-cartlum-admin.php:466
 msgid "Saving…"
 msgstr "সেভ হচ্ছে…"
 
-#: includes/admin/class-cartlum-admin.php:457
+#: includes/admin/class-cartlum-admin.php:468
 msgid "You have unsaved changes. Leave without saving?"
 msgstr "পরিবর্তন সেভ করা হয়নি। সেভ না করেই চলে যাবেন?"
 
-#: includes/admin/class-cartlum-admin.php:458
+#: includes/admin/class-cartlum-admin.php:469
 msgid "Could not save. Check your connection and try again."
 msgstr "সেভ করা গেল না। ইন্টারনেট দেখে আবার চেষ্টা করুন।"
 
-#: includes/admin/class-cartlum-admin.php:459
+#: includes/admin/class-cartlum-admin.php:470
 msgid "No setting matches. Try “sms”, “buy now” or “steadfast”."
 msgstr "মিলে এমন সেটিং নেই। “sms”, “buy now” বা “steadfast” লিখে দেখুন।"
 
-#: includes/admin/class-cartlum-admin.php:460
+#: includes/admin/class-cartlum-admin.php:471
 msgid "Notices"
 msgstr "নোটিশ"
 
 #. translators: %d: number of orders
-#: includes/admin/class-cartlum-admin.php:463
+#: includes/admin/class-cartlum-admin.php:474
 #, php-format
 msgid "%d selected"
 msgstr "%dটি বাছাই করা"
 
-#: includes/admin/class-cartlum-admin.php:540
+#: includes/admin/class-cartlum-admin.php:551
 #: includes/admin/class-cartlum-carts-table.php:142
 msgid "Checking out"
 msgstr "চেকআউট করছেন"
 
-#: includes/admin/class-cartlum-admin.php:541
+#: includes/admin/class-cartlum-admin.php:552
 #: includes/admin/class-cartlum-carts-table.php:141
 msgid "Abandoned"
 msgstr "অসম্পূর্ণ"
 
-#: includes/admin/class-cartlum-admin.php:543
+#: includes/admin/class-cartlum-admin.php:554
 #: includes/admin/class-cartlum-carts-table.php:144
 msgid "Ordered"
 msgstr "অর্ডার করেছেন"
 
-#: includes/admin/class-cartlum-admin.php:544
+#: includes/admin/class-cartlum-admin.php:555
 #: includes/admin/class-cartlum-carts-table.php:145
 msgid "Lost"
 msgstr "হারানো"
 
-#: includes/admin/class-cartlum-admin.php:545
+#: includes/admin/class-cartlum-admin.php:556
 #: includes/admin/class-cartlum-carts-table.php:146
 #: includes/admin/views/cart.php:43
-#: includes/class-cartlum-restore.php:195
+#: includes/class-cartlum-restore.php:198
 msgid "Unsubscribed"
 msgstr "আনসাবস্ক্রাইব করেছেন"
 
-#: includes/admin/class-cartlum-admin.php:668
+#: includes/admin/class-cartlum-admin.php:679
 msgid "With Cartlum Pro: as many reminder steps as you like (SMS, email, automatic WhatsApp, AI call), A/B tests and smart coupons."
 msgstr "Cartlum Pro-তে: যত খুশি রিমাইন্ডার ধাপ (SMS, ইমেইল, স্বয়ংক্রিয় WhatsApp, AI কল), A/B টেস্ট ও স্মার্ট কুপন।"
 
-#: includes/admin/class-cartlum-admin.php:669
+#: includes/admin/class-cartlum-admin.php:680
 msgid "With Cartlum Pro: each customer’s courier success rate (Steadfast, Pathao, RedX, Paperfly) and advance payment by bKash or Nagad."
 msgstr "Cartlum Pro-তে: প্রত্যেক ক্রেতার কুরিয়ার সফলতার হার (Steadfast, Pathao, RedX, Paperfly) এবং bKash বা Nagad-এ অগ্রিম পেমেন্ট।"
 
-#: includes/admin/class-cartlum-admin.php:670
+#: includes/admin/class-cartlum-admin.php:681
 msgid "With Cartlum Pro: WhatsApp messages sent automatically through Meta’s WhatsApp Cloud API."
 msgstr "Cartlum Pro-তে: Meta-র WhatsApp Cloud API দিয়ে স্বয়ংক্রিয়ভাবে WhatsApp মেসেজ।"
 
-#: includes/admin/class-cartlum-admin.php:686
+#: includes/admin/class-cartlum-admin.php:697
 msgid "Reminders that work harder"
 msgstr "আরও কার্যকর রিমাইন্ডার"
 
-#: includes/admin/class-cartlum-admin.php:687
+#: includes/admin/class-cartlum-admin.php:698
 msgid "Multi-step reminders"
 msgstr "একাধিক ধাপের রিমাইন্ডার"
 
-#: includes/admin/class-cartlum-admin.php:687
+#: includes/admin/class-cartlum-admin.php:698
 msgid "As many steps as you like, each with its own timing, channel and message."
 msgstr "যত খুশি ধাপ, প্রতিটির নিজস্ব সময়, মাধ্যম ও মেসেজ।"
 
-#: includes/admin/class-cartlum-admin.php:688
+#: includes/admin/class-cartlum-admin.php:699
 msgid "A/B tests"
 msgstr "A/B টেস্ট"
 
-#: includes/admin/class-cartlum-admin.php:688
+#: includes/admin/class-cartlum-admin.php:699
 msgid "Two versions of a message; Cartlum shows which brings more orders back."
 msgstr "একটি মেসেজের দুটি সংস্করণ; কোনটি বেশি অর্ডার ফেরায় Cartlum দেখায়।"
 
-#: includes/admin/class-cartlum-admin.php:689
+#: includes/admin/class-cartlum-admin.php:700
 msgid "Smart coupons"
 msgstr "স্মার্ট কুপন"
 
-#: includes/admin/class-cartlum-admin.php:689
+#: includes/admin/class-cartlum-admin.php:700
 msgid "A discount only when it helps — not for loyal or risky customers."
 msgstr "ছাড় শুধু যখন কাজে লাগে — নিয়মিত বা ঝুঁকিপূর্ণ ক্রেতাদের নয়।"
 
-#: includes/admin/class-cartlum-admin.php:690
+#: includes/admin/class-cartlum-admin.php:701
 msgid "Approved WhatsApp templates sent by themselves through Meta’s WhatsApp Cloud API."
 msgstr "Meta-র WhatsApp Cloud API দিয়ে অনুমোদিত WhatsApp টেমপ্লেট নিজে থেকেই যায়।"
 
-#: includes/admin/class-cartlum-admin.php:691
+#: includes/admin/class-cartlum-admin.php:702
 msgid "Brings back customers who bought before but have gone quiet, with a one-time coupon."
 msgstr "যারা আগে কিনেছেন কিন্তু অনেকদিন কেনেননি, একবার ব্যবহারের কুপন দিয়ে তাদের ফিরিয়ে আনে।"
 
-#: includes/admin/class-cartlum-admin.php:694
+#: includes/admin/class-cartlum-admin.php:705
 msgid "A voice agent phones the customer in Bangla over your own phone line, talks for 1–3 minutes and reports back."
 msgstr "একটি ভয়েস এজেন্ট আপনার নিজের ফোন লাইনে বাংলায় ক্রেতাকে কল করে, ১–৩ মিনিট কথা বলে এবং ফলাফল জানায়।"
 
-#: includes/admin/class-cartlum-admin.php:695
+#: includes/admin/class-cartlum-admin.php:706
 msgid "AI message writer"
 msgstr "AI মেসেজ লেখক"
 
-#: includes/admin/class-cartlum-admin.php:695
+#: includes/admin/class-cartlum-admin.php:706
 msgid "Drafts reminder SMS in English, Bangla or Banglish."
 msgstr "ইংরেজি, বাংলা বা বাংলিশে রিমাইন্ডার SMS লিখে দেয়।"
 
-#: includes/admin/class-cartlum-admin.php:697
+#: includes/admin/class-cartlum-admin.php:708
 msgid "Fewer fake orders"
 msgstr "ভুয়া অর্ডার কম"
 
-#: includes/admin/class-cartlum-admin.php:698
+#: includes/admin/class-cartlum-admin.php:709
 msgid "Each customer’s delivered and refused parcels at Steadfast, Pathao, RedX and Paperfly, on every order."
 msgstr "প্রতিটি অর্ডারে ক্রেতার Steadfast, Pathao, RedX ও Paperfly-তে ডেলিভারি ও ফেরত পার্সেলের হিসাব।"
 
-#: includes/admin/class-cartlum-admin.php:699
+#: includes/admin/class-cartlum-admin.php:710
 msgid "Risky cash-on-delivery customers send a small advance by bKash or Nagad first."
 msgstr "ঝুঁকিপূর্ণ ক্যাশ অন ডেলিভারি ক্রেতা আগে bKash বা Nagad-এ অল্প অগ্রিম পাঠান।"
 
-#: includes/admin/class-cartlum-admin.php:700
+#: includes/admin/class-cartlum-admin.php:711
 msgid "Phone app for staff"
 msgstr "স্টাফদের জন্য ফোন অ্যাপ"
 
-#: includes/admin/class-cartlum-admin.php:700
+#: includes/admin/class-cartlum-admin.php:711
 msgid "Orders to confirm and carts to call on a phone, with a notification for each new order."
 msgstr "ফোনেই কনফার্ম বাকি অর্ডার আর কল করার কার্ট, প্রতিটি নতুন অর্ডারে নোটিফিকেশন।"
 
-#: includes/admin/class-cartlum-admin.php:701
+#: includes/admin/class-cartlum-admin.php:712
 msgid "Customers confirm their own order"
 msgstr "ক্রেতা নিজেই অর্ডার কনফার্ম করেন"
 
-#: includes/admin/class-cartlum-admin.php:701
+#: includes/admin/class-cartlum-admin.php:712
 msgid "A link in the “order received” SMS: one tap confirms, and the parcel can go to the courier straight away."
 msgstr "“অর্ডার পেয়েছি” SMS-এ একটি লিংক: এক ট্যাপে কনফার্ম, আর পার্সেল সাথে সাথে কুরিয়ারে যেতে পারে।"
 
-#: includes/admin/class-cartlum-admin.php:703
+#: includes/admin/class-cartlum-admin.php:714
 msgid "Sell more"
 msgstr "বেশি বিক্রি"
 
-#: includes/admin/class-cartlum-admin.php:704
+#: includes/admin/class-cartlum-admin.php:715
 msgid "Facebook Pixel and Conversions API"
 msgstr "Facebook Pixel ও Conversions API"
 
-#: includes/admin/class-cartlum-admin.php:704
+#: includes/admin/class-cartlum-admin.php:715
 msgid "Browser and server events with the same IDs, so Facebook counts each once."
 msgstr "একই ID-তে ব্রাউজার ও সার্ভার ইভেন্ট, তাই Facebook প্রতিটি একবারই গোনে।"
 
-#: includes/admin/class-cartlum-admin.php:705
+#: includes/admin/class-cartlum-admin.php:716
 msgid "Bundle offers and customer score"
 msgstr "বান্ডেল অফার ও ক্রেতার স্কোর"
 
-#: includes/admin/class-cartlum-admin.php:705
+#: includes/admin/class-cartlum-admin.php:716
 msgid "Offers on product pages, and a score on every cart showing who is worth a call."
 msgstr "পণ্যের পেজে অফার, আর প্রতিটি কার্টে স্কোর — কাকে কল করা উচিত দেখায়।"
 
-#: includes/admin/class-cartlum-admin.php:712
+#: includes/admin/class-cartlum-admin.php:723
 msgid "Everything in Cartlum stays free. Cartlum Pro is a separate add-on that installs next to it and adds:"
 msgstr "Cartlum-এর সবকিছু ফ্রি থাকবে। Cartlum Pro আলাদা একটি অ্যাড-অন, যা পাশে ইনস্টল হয় এবং যোগ করে:"
 
-#: includes/admin/class-cartlum-admin.php:726
+#: includes/admin/class-cartlum-admin.php:737
 msgid "Get Cartlum Pro"
 msgstr "Cartlum Pro নিন"
 
-#: includes/admin/class-cartlum-admin.php:727
+#: includes/admin/class-cartlum-admin.php:738
 msgid "Pro uses your own accounts for SMS, AI and courier data; you pay those services directly."
 msgstr "Pro আপনার নিজের SMS, AI ও কুরিয়ার ডেটার অ্যাকাউন্ট ব্যবহার করে; সেসব সার্ভিসের খরচ আপনি সরাসরি দেন।"
 
@@ -3531,6 +3590,14 @@ msgstr "এই সময়ে এখনো ChatGPT, Gemini, Claude, Grok, Perpl
 msgid "Assistant"
 msgstr "অ্যাসিস্ট্যান্ট"
 
+#: includes/class-cartlum-analytics.php:66
+msgid "Other websites"
+msgstr "অন্য ওয়েবসাইট"
+
+#: includes/class-cartlum-analytics.php:67
+msgid "Direct or unknown"
+msgstr "সরাসরি বা অজানা"
+
 #: includes/class-cartlum-buy-now.php:57
 msgid "Buy now"
 msgstr "এখনই কিনুন"
@@ -3672,174 +3739,174 @@ msgid "Cartlum Cloud answered %d."
 msgstr "Cartlum Cloud উত্তর দিয়েছে %d।"
 
 #. translators: 1: order number, 2: the cloud's reason
-#: includes/class-cartlum-cloud.php:343
+#: includes/class-cartlum-cloud.php:344
 #, php-format
 msgid "Order %1$s was not taken: %2$s"
 msgstr "অর্ডার %1$s নেওয়া হয়নি: %2$s"
 
-#: includes/class-cartlum-cloud.php:363
+#: includes/class-cartlum-cloud.php:364
 msgid "the phone number could not be read"
 msgstr "ফোন নম্বরটা পড়া যায়নি"
 
-#: includes/class-cartlum-cloud.php:364
+#: includes/class-cartlum-cloud.php:365
 msgid "the order could not be read (no products, or more than 100 of one)"
 msgstr "অর্ডারটা পড়া যায়নি (কোনো প্রোডাক্ট নেই, অথবা একটার ১০০-র বেশি)"
 
-#: includes/class-cartlum-cloud.php:365
 #: includes/class-cartlum-cloud.php:366
+#: includes/class-cartlum-cloud.php:367
 msgid "Cartlum Cloud refused the connection. Make a new code in the panel and connect again."
 msgstr "Cartlum Cloud সংযোগটা নেয়নি। প্যানেলে নতুন কোড বানিয়ে আবার যুক্ত করুন।"
 
-#: includes/class-cartlum-cloud.php:367
+#: includes/class-cartlum-cloud.php:368
 msgid "Online orders are not in your Cartlum Cloud package."
 msgstr "আপনার Cartlum Cloud প্যাকেজে অনলাইন অর্ডার নেই।"
 
-#: includes/class-cartlum-cloud.php:368
+#: includes/class-cartlum-cloud.php:369
 msgid "The store is not connected yet. Press Test connection."
 msgstr "দোকান এখনো যুক্ত হয়নি। Test connection চাপুন।"
 
 #. translators: %s: the staff member's note, may be empty
-#: includes/class-cartlum-cloud.php:657
+#: includes/class-cartlum-cloud.php:658
 #, php-format
 msgid "Cartlum Cloud: %s"
 msgstr "Cartlum Cloud: %s"
 
-#: includes/class-cartlum-cloud.php:700
+#: includes/class-cartlum-cloud.php:701
 msgid "taken up again"
 msgstr "আবার চালু করা হয়েছে"
 
-#: includes/class-cartlum-cloud.php:701
+#: includes/class-cartlum-cloud.php:702
 msgid "confirmed"
 msgstr "কনফার্মড"
 
-#: includes/class-cartlum-cloud.php:702
+#: includes/class-cartlum-cloud.php:703
 msgid "sent to the customer"
 msgstr "কাস্টমারের কাছে পাঠানো হয়েছে"
 
-#: includes/class-cartlum-cloud.php:703
+#: includes/class-cartlum-cloud.php:704
 #: includes/class-cartlum-order-sms.php:227
 msgid "delivered"
 msgstr "ডেলিভারি হয়েছে"
 
-#: includes/class-cartlum-cloud.php:704
+#: includes/class-cartlum-cloud.php:705
 msgid "partly delivered"
 msgstr "আংশিক ডেলিভারি হয়েছে"
 
-#: includes/class-cartlum-cloud.php:705
+#: includes/class-cartlum-cloud.php:706
 msgid "returned"
 msgstr "ফেরত এসেছে"
 
-#: includes/class-cartlum-cloud.php:706
+#: includes/class-cartlum-cloud.php:707
 #: includes/class-cartlum-order-sms.php:228
 msgid "cancelled"
 msgstr "বাতিল"
 
 #. translators: 1: what happened, e.g. "delivered", 2: the order's number in Cartlum Cloud
-#: includes/class-cartlum-cloud.php:754
+#: includes/class-cartlum-cloud.php:755
 #, php-format
 msgid "Cartlum Cloud: %1$s (%2$s)."
 msgstr "Cartlum Cloud: %1$s (%2$s)।"
 
 #. translators: %s: Steadfast tracking code
-#: includes/class-cartlum-cloud.php:757
+#: includes/class-cartlum-cloud.php:758
 #, php-format
 msgid "Steadfast tracking: %s"
 msgstr "Steadfast ট্র্যাকিং: %s"
 
-#: includes/class-cartlum-cloud.php:927
+#: includes/class-cartlum-cloud.php:928
 msgid "No name or no variants."
 msgstr "নাম বা ভ্যারিয়েন্ট নেই।"
 
 #. translators: %s: a product code (SKU)
-#: includes/class-cartlum-cloud.php:937
+#: includes/class-cartlum-cloud.php:938
 #, php-format
 msgid "The SKU %s is already used by another product in the store."
 msgstr "SKU %s স্টোরের অন্য একটি পণ্যে আগে থেকেই আছে।"
 
-#: includes/class-cartlum-cloud.php:1229
+#: includes/class-cartlum-cloud.php:1231
 msgid "You are not allowed to do this."
 msgstr "আপনার এটা করার অনুমতি নেই।"
 
 #. translators: %s: reason
-#: includes/class-cartlum-cloud.php:1247
+#: includes/class-cartlum-cloud.php:1249
 #, php-format
 msgid "Could not connect: %s"
 msgstr "যুক্ত করা যায়নি: %s"
 
-#: includes/class-cartlum-cloud.php:1254
+#: includes/class-cartlum-cloud.php:1256
 msgid "Connected to Cartlum Cloud. New orders will appear there within seconds; your products are being sent now."
 msgstr "Cartlum Cloud-এ যুক্ত হয়েছে। নতুন অর্ডার কয়েক সেকেন্ডে সেখানে দেখা যাবে; আপনার প্রোডাক্টগুলো এখন পাঠানো হচ্ছে।"
 
-#: includes/class-cartlum-cloud.php:1284
+#: includes/class-cartlum-cloud.php:1286
 msgid "Cartlum Cloud answered. The connection works."
 msgstr "Cartlum Cloud উত্তর দিয়েছে। সংযোগ ঠিক আছে।"
 
-#: includes/class-cartlum-cloud.php:1295
+#: includes/class-cartlum-cloud.php:1297
 msgid "Your products are being sent to Cartlum Cloud."
 msgstr "আপনার প্রোডাক্টগুলো Cartlum Cloud-এ পাঠানো হচ্ছে।"
 
-#: includes/class-cartlum-cloud.php:1310
+#: includes/class-cartlum-cloud.php:1312
 msgid "Disconnected. Nothing more is sent to Cartlum Cloud."
 msgstr "সংযোগ বন্ধ। Cartlum Cloud-এ আর কিছু পাঠানো হবে না।"
 
 #. translators: %s: time, e.g. "5 mins"
-#: includes/class-cartlum-cloud.php:1321
+#: includes/class-cartlum-cloud.php:1323
 msgid "not yet"
 msgstr "এখনো না"
 
-#: includes/class-cartlum-cloud.php:1346
+#: includes/class-cartlum-cloud.php:1348
 msgid "Connect to Cartlum Cloud"
 msgstr "Cartlum Cloud-এ যুক্ত করুন"
 
-#: includes/class-cartlum-cloud.php:1348
+#: includes/class-cartlum-cloud.php:1350
 msgid "In your Cartlum Cloud panel, open Online orders → WooCommerce and press “Make a connection code”."
 msgstr "Cartlum Cloud প্যানেলে অনলাইন অর্ডার → WooCommerce খুলে “সংযোগের কোড বানান” চাপুন।"
 
-#: includes/class-cartlum-cloud.php:1349
+#: includes/class-cartlum-cloud.php:1351
 msgid "Paste the code here and press Connect."
 msgstr "কোডটা এখানে পেস্ট করে Connect চাপুন।"
 
-#: includes/class-cartlum-cloud.php:1355
+#: includes/class-cartlum-cloud.php:1357
 msgid "Connect"
 msgstr "যুক্ত করুন"
 
-#: includes/class-cartlum-cloud.php:1357
+#: includes/class-cartlum-cloud.php:1359
 msgid "After you connect, this store sends its orders (customer name, phone, address and products) and its product list to your Cartlum Cloud business. Nothing is sent before."
 msgstr "যুক্ত করার পর এই দোকান তার অর্ডার (কাস্টমারের নাম, ফোন, ঠিকানা আর প্রোডাক্ট) আর প্রোডাক্টের তালিকা আপনার Cartlum Cloud ব্যবসায় পাঠাবে। তার আগে কিছুই পাঠানো হয় না।"
 
-#: includes/class-cartlum-cloud.php:1365
+#: includes/class-cartlum-cloud.php:1367
 msgid "Connected to Cartlum Cloud"
 msgstr "Cartlum Cloud-এ যুক্ত আছে"
 
 #. translators: %s: Cartlum Cloud address
-#: includes/class-cartlum-cloud.php:1369
+#: includes/class-cartlum-cloud.php:1371
 #, php-format
 msgid "Orders go to %s."
 msgstr "অর্ডার যাচ্ছে %s-এ।"
 
 #. translators: %s: location name
-#: includes/class-cartlum-cloud.php:1373
+#: includes/class-cartlum-cloud.php:1375
 #, php-format
 msgid "Stock is taken from: %s."
 msgstr "স্টক কমবে এখান থেকে: %s।"
 
-#: includes/class-cartlum-cloud.php:1378
+#: includes/class-cartlum-cloud.php:1380
 msgid "Taking orders is switched off in Cartlum Cloud: orders are not added there until it is switched on again."
 msgstr "Cartlum Cloud-এ অর্ডার নেওয়া বন্ধ আছে: আবার চালু না করা পর্যন্ত সেখানে অর্ডার যোগ হবে না।"
 
 #. translators: 1: order number, 2: time ago
-#: includes/class-cartlum-cloud.php:1384
+#: includes/class-cartlum-cloud.php:1386
 #, php-format
 msgid "Last order sent: #%1$s, %2$s."
 msgstr "শেষ পাঠানো অর্ডার: #%1$s, %2$s।"
 
 #. translators: 1: order number, 2: time ago
-#: includes/class-cartlum-cloud.php:1384
+#: includes/class-cartlum-cloud.php:1386
 msgid "No order sent yet."
 msgstr "এখনো কোনো অর্ডার পাঠানো হয়নি।"
 
 #. translators: %d: number of orders
-#: includes/class-cartlum-cloud.php:1390
+#: includes/class-cartlum-cloud.php:1392
 #, php-format
 msgid "%d order waiting to be sent."
 msgid_plural "%d orders waiting to be sent."
@@ -3847,38 +3914,38 @@ msgstr[0] "%dটি অর্ডার পাঠানোর অপেক্ষ�
 msgstr[1] "%dটি অর্ডার পাঠানোর অপেক্ষায়।"
 
 #. translators: %s: time ago
-#: includes/class-cartlum-cloud.php:1396
+#: includes/class-cartlum-cloud.php:1398
 #, php-format
 msgid "Products last sent: %s."
 msgstr "প্রোডাক্ট শেষ পাঠানো হয়েছে: %s।"
 
 #. translators: %s: time ago
-#: includes/class-cartlum-cloud.php:1402
+#: includes/class-cartlum-cloud.php:1404
 #, php-format
 msgid "Last check with Cartlum Cloud (every 5 minutes: missed orders, statuses set there, stock): %s."
 msgstr "Cartlum Cloud-এর সাথে শেষ মিলিয়ে দেখা (প্রতি ৫ মিনিটে: বাদ পড়া অর্ডার, সেখানে বদলানো অবস্থা, স্টক): %s।"
 
 #. translators: %s: problem
-#: includes/class-cartlum-cloud.php:1410
+#: includes/class-cartlum-cloud.php:1412
 #, php-format
 msgid "The last check failed: %s"
 msgstr "শেষবার মিলিয়ে দেখা যায়নি: %s"
 
 #. translators: %s: problem
-#: includes/class-cartlum-cloud.php:1418
+#: includes/class-cartlum-cloud.php:1420
 #, php-format
 msgid "Last problem: %s"
 msgstr "শেষ সমস্যা: %s"
 
-#: includes/class-cartlum-cloud.php:1424
+#: includes/class-cartlum-cloud.php:1426
 msgid "Test connection"
 msgstr "সংযোগ পরীক্ষা করুন"
 
-#: includes/class-cartlum-cloud.php:1425
+#: includes/class-cartlum-cloud.php:1427
 msgid "Send products again"
 msgstr "প্রোডাক্ট আবার পাঠান"
 
-#: includes/class-cartlum-cloud.php:1426
+#: includes/class-cartlum-cloud.php:1428
 msgid "Disconnect"
 msgstr "সংযোগ বন্ধ করুন"
 
@@ -4331,6 +4398,10 @@ msgstr "সেভ হয়েছে"
 msgid "When you enter your phone number or email address at checkout, we save it together with the contents of your cart before you place the order, so that we can help you finish the order if it does not go through. We may contact you by SMS, phone, WhatsApp or email about that cart. Every message has a link to stop further reminders. Saved carts are deleted automatically after a set period."
 msgstr "চেকআউটে আপনি ফোন নম্বর বা ইমেইল ঠিকানা লিখলে, অর্ডার দেওয়ার আগেই আমরা তা আপনার কার্টের প্রোডাক্টসহ সেভ করি, যাতে অর্ডার সম্পন্ন না হলে আপনাকে সাহায্য করতে পারি। ওই কার্ট নিয়ে আমরা SMS, ফোন, WhatsApp বা ইমেইলে যোগাযোগ করতে পারি। প্রতিটি মেসেজে আর রিমাইন্ডার বন্ধ করার লিংক থাকে। সেভ করা কার্ট নির্দিষ্ট সময় পর নিজে থেকে মুছে যায়।"
 
+#: includes/class-cartlum-privacy.php:137
+msgid "To count how many visitors view, add to cart and buy each product, we set a cookie named cartlum_src that holds only where you came from (for example \"facebook\") for 30 days. These counts hold no details about you."
+msgstr "প্রতিটি প্রোডাক্ট কতজন দেখে, কার্টে যোগ করে ও কেনে তা গুনতে আমরা cartlum_src নামে একটি কুকি ৩০ দিনের জন্য রাখি, যাতে শুধু আপনি কোথা থেকে এসেছেন (যেমন \"facebook\") তা থাকে। এই হিসাবে আপনার কোনো তথ্য থাকে না।"
+
 #: includes/class-cartlum-product-buttons.php:65
 msgid "Add to cart"
 msgstr "কার্টে যোগ করুন"
@@ -4504,15 +4575,15 @@ msgstr "সেই অর্ডারের কিছু পণ্য এখন �
 msgid "Good news — this order has already been placed."
 msgstr "ভালো খবর — এই অর্ডারটি আগেই দেওয়া হয়েছে।"
 
-#: includes/class-cartlum-restore.php:112
+#: includes/class-cartlum-restore.php:115
 msgid "Some items in your saved cart are no longer available."
 msgstr "আপনার সেভ করা কার্টের কিছু প্রোডাক্ট এখন আর পাওয়া যাচ্ছে না।"
 
-#: includes/class-cartlum-restore.php:194
+#: includes/class-cartlum-restore.php:197
 msgid "You will not receive any more reminders about this cart."
 msgstr "এই কার্ট নিয়ে আপনি আর কোনো রিমাইন্ডার পাবেন না।"
 
-#: includes/class-cartlum-restore.php:199
+#: includes/class-cartlum-restore.php:202
 msgid "Back to the shop"
 msgstr "শপে ফিরে যান"
 
@@ -4819,7 +4890,7 @@ msgstr "সেভ করা URL-এ একটি নমুনা ফেলে �
 msgid "Test event sent. Check your Zapier, Make or Pabbly scenario for it."
 msgstr "টেস্ট ইভেন্ট পাঠানো হয়েছে। আপনার Zapier, Make বা Pabbly-তে দেখে নিন।"
 
-#: includes/class-cartlum.php:185
+#: includes/class-cartlum.php:187
 msgid "Cartlum needs WooCommerce to be installed and active."
 msgstr "Cartlum চালাতে WooCommerce ইনস্টল ও চালু থাকতে হবে।"
 

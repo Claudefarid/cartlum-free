@@ -99,6 +99,8 @@ class Cartlum_Restore {
 
 		WC()->cart->empty_cart();
 		$skipped = 0;
+		// Putting a saved cart back is not a new add to cart.
+		Cartlum_Analytics::$quiet = true;
 		foreach ( Cartlum_Carts::items( $cart ) as $item ) {
 			$product_id = (int) $item['product_id'];
 			$product    = wc_get_product( $item['variation_id'] ? $item['variation_id'] : $product_id );
@@ -108,6 +110,7 @@ class Cartlum_Restore {
 			}
 			WC()->cart->add_to_cart( $product_id, max( 1, (int) $item['quantity'] ), (int) $item['variation_id'], (array) ( $item['variation'] ?? array() ) );
 		}
+		Cartlum_Analytics::$quiet = false;
 		if ( $skipped ) {
 			wc_add_notice( __( 'Some items in your saved cart are no longer available.', 'cartlum' ), 'notice' );
 		}

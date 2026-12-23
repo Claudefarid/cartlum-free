@@ -1,5 +1,16 @@
 Cartlum changelog (older versions; the newest are in readme.txt)
 
+= 0.42.1 =
+* Reports ask the courier before the order status. An order set to Completed whose parcel came back now counts as returned, and one whose parcel is still on the way as with the courier. In a shop that sends parcels, an order set to Completed with no parcel shows as "Completed, delivery not known" and is left out of the delivery success rate, which counts only the parcels the courier finished. A shop that never sends parcels sees Completed as delivered, as before.
+
+= 0.42.0 =
+* Incomplete Orders → Carts: filter by when the cart was started (Today, Last 7 days, Last 30 days, All time, each with its count; today is from midnight in the store's time zone) and by product (every product in the period's carts, with how many carts hold it). They work together with the status links and the search, and the CSV export keeps them.
+
+= 0.41.0 =
+* Save-cart popup: “Number required” (Incomplete Orders → Save-cart popup, off by default). After Add to cart the popup has no “No thanks” and comes back on every page while the cart has products, until the shopper gives a mobile number or removes the products. Never on the checkout.
+* Admin menu: a little wider and tighter, so the seven groups fit a laptop screen.
+* Fixed: a cart link opened in a browser that already held other details (another customer's link, or a logged-in account with its own number) showed those details at checkout and could save them over the customer's cart, so several carts ended up with one number. A link now always shows its own customer, and the cart keeps that customer's number.
+
 = 0.40.0 =
 * New menu in seven groups: Today · Incomplete & Fake Orders · Customer Loyalty · Sell More · 30-Second Checkout · AI & Automation · Setup & Integration. Abandoned Carts is now Incomplete Orders, Checkout & Buttons is Checkout, and old links still work.
 * Webhooks: add-ons can send to an address of their own, signed with the same secret.

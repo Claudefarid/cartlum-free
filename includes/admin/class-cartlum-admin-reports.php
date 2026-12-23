@@ -151,6 +151,107 @@ class Cartlum_Admin_Reports {
 	}
 
 	/**
+	 * Share of one step in the step before, in words ("12% of views").
+	 *
+	 * @param int    $part   This step.
+	 * @param int    $whole  The step before.
+	 * @param string $format Words with %s for the percent.
+	 * @return string
+	 */
+	private static function share( $part, $whole, $format ) {
+		if ( ! $whole || $part > $whole ) {
+			return ''; // More than the step before: orders from before counting started, or placed by staff.
+		}
+		return sprintf( $format, number_format_i18n( 100 * $part / $whole, $part * 100 < $whole * 10 ? 1 : 0 ) . '%' );
+	}
+
+	/**
+	 * The store funnel: product views → added to cart → checkout started → orders → sales.
+	 *
+	 * @param int  $days  Period.
+	 * @param bool $fresh Ignore the cache.
+	 */
+	public static function funnel( $days, $fresh = false ) {
+		$report = Cartlum_Analytics::report( $days, $fresh );
+		$t      = $report['total'];
+		$trend  = function ( $col ) use ( $report ) {
+			return array_values( wp_list_pluck( $report['by_day'], $col ) );
+		};
+		?>
+		<section class="cl-section cl-funnel" aria-labelledby="cl-funnel-title">
+			<div class="cl-section__head">
+				<h2 id="cl-funnel-title"><?php esc_html_e( 'Store funnel', 'cartlum' ); ?></h2>
+			</div>
+			<div class="cl-stats" data-cartlum-funnel>
+				<?php
+				Cartlum_Admin_Charts::stat(
+					array(
+						'icon'  => 'eye',
+						'label' => __( 'Product views', 'cartlum' ),
+						'value' => esc_html( number_format_i18n( $t['views'] ) ),
+						'sub'   => __( 'product pages opened', 'cartlum' ),
+						'trend' => $trend( 'views' ),
+					)
+				);
+				Cartlum_Admin_Charts::stat(
+					array(
+						'icon'  => 'cart',
+						'label' => __( 'Added to cart', 'cartlum' ),
+						'value' => esc_html( number_format_i18n( $t['carts'] ) ),
+						'sub'   => self::share( $t['carts'], $t['views'], /* translators: %s: percent */ __( '%s of views', 'cartlum' ) ),
+						'trend' => $trend( 'carts' ),
+					)
+				);
+				Cartlum_Admin_Charts::stat(
+					array(
+						'icon'  => 'card',
+						'label' => __( 'Checkout started', 'cartlum' ),
+						'value' => esc_html( number_format_i18n( $t['checkouts'] ) ),
+						'sub'   => self::share( $t['checkouts'], $t['carts'], /* translators: %s: percent */ __( '%s of adds to cart', 'cartlum' ) ),
+						'trend' => $trend( 'checkouts' ),
+					)
+				);
+				Cartlum_Admin_Charts::stat(
+					array(
+						'icon'  => 'check',
+						'label' => __( 'Orders', 'cartlum' ),
+						'value' => esc_html( number_format_i18n( $t['orders'] ) ),
+						'sub'   => self::share( $t['orders'], $t['checkouts'], /* translators: %s: percent */ __( '%s of checkouts', 'cartlum' ) ),
+						'trend' => $trend( 'orders' ),
+					)
+				);
+				Cartlum_Admin_Charts::stat(
+					array(
+						'icon'  => 'money',
+						'label' => __( 'Sales', 'cartlum' ),
+						'value' => esc_html( Cartlum_Admin_Charts::short_money( $t['sales'] ) ),
+						'sub'   => __( 'cancelled and refunded left out', 'cartlum' ),
+						'trend' => $trend( 'sales' ),
+						'tone'  => 'good',
+					)
+				);
+				?>
+			</div>
+			<p class="cl-note">
+				<?php esc_html_e( 'Each visitor’s views and adds to cart are counted once per product a day, and a checkout once a day. Your own team is not counted. Counting started when this version of Cartlum was installed.', 'cartlum' ); ?>
+			</p>
+			<?php
+			/**
+			 * More of the funnel below the totals (Cartlum Pro: by product and by source).
+			 *
+			 * @param array $report Cartlum_Analytics::report().
+			 * @param int   $days   Period.
+			 */
+			do_action( 'cartlum_funnel_after', $report, $days );
+			if ( ! defined( 'CARTLUM_PRO_VERSION' ) ) {
+				printf( '<p class="cl-pro-hint"><span class="cl-pro-tag">Pro</span> %1$s <a href="%2$s">%3$s</a></p>', esc_html__( 'With Cartlum Pro: the same funnel for every product and for every source (Facebook, TikTok, Google …), to see where buyers drop off.', 'cartlum' ), esc_url( Cartlum_Admin::url( 'cartlum-pro' ) ), esc_html__( 'See what Pro adds', 'cartlum' ) );
+			}
+			?>
+		</section>
+		<?php
+	}
+
+	/**
 	 * The page.
 	 */
 	public static function page() {
@@ -211,6 +312,8 @@ class Cartlum_Admin_Reports {
 				</nav>
 			</div>
 			<hr class="wp-header-end">
+
+			<?php self::funnel( $days, ! empty( $_GET['fresh'] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- navigation only. ?>
 
 			<?php if ( ! $total ) : ?>
 				<section class="cl-section">

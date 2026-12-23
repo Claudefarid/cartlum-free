@@ -77,7 +77,7 @@ class Cartlum_Install {
 	/**
 	 * Table names.
 	 *
-	 * @param string $which carts|events.
+	 * @param string $which carts|events|stats.
 	 * @return string
 	 */
 	public static function table( $which ) {
@@ -95,6 +95,7 @@ class Cartlum_Install {
 		$collate = $wpdb->get_charset_collate();
 		$carts   = self::table( 'carts' );
 		$events  = self::table( 'events' );
+		$stats   = self::table( 'stats' );
 
 		// status: active -> abandoned -> recovered (ordered after we contacted them) | converted
 		// (ordered without any contact from us) | lost (gave up / expired) | optout.
@@ -147,6 +148,19 @@ class Cartlum_Install {
 			PRIMARY KEY  (id),
 			KEY cart_id (cart_id),
 			KEY type_created (type,created_at)
+			) {$collate};"
+		);
+
+		// The store funnel (Cartlum_Analytics): one row per day, product (0 = the whole store) and source.
+		dbDelta(
+			"CREATE TABLE {$stats} (
+			day date NOT NULL,
+			product_id bigint(20) unsigned NOT NULL DEFAULT 0,
+			source varchar(20) NOT NULL DEFAULT '',
+			views int(10) unsigned NOT NULL DEFAULT 0,
+			carts int(10) unsigned NOT NULL DEFAULT 0,
+			checkouts int(10) unsigned NOT NULL DEFAULT 0,
+			PRIMARY KEY  (day,product_id,source)
 			) {$collate};"
 		);
 	}

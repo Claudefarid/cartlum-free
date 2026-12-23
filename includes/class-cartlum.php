@@ -53,6 +53,7 @@ require_once CARTLUM_DIR . 'includes/class-cartlum-webhooks.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-speed.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-usage.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-cloud.php';
+require_once CARTLUM_DIR . 'includes/class-cartlum-analytics.php';
 
 /**
  * Cartlum.
@@ -142,6 +143,7 @@ final class Cartlum {
 		Cartlum_Coupons::init();
 		Cartlum_Usage::init();
 		Cartlum_Cloud::init();
+		Cartlum_Analytics::init();
 
 		if ( is_admin() ) {
 			require_once CARTLUM_DIR . 'includes/admin/class-cartlum-admin.php';

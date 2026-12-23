@@ -303,6 +303,7 @@ class Cartlum_Cloud {
 			'discount_minor' => self::minor( (float) $order->get_discount_total() + (float) $order->get_discount_tax() + $extra_discount ),
 			'paid_minor'     => $paid ? self::minor( $order->get_total() ) : '0',
 			'paid_via'       => $paid ? (string) $order->get_payment_method_title() : '',
+			'src'            => Cartlum_Analytics::order_source( $order ),
 			'lines'          => $lines,
 		);
 	}
@@ -1110,6 +1111,7 @@ class Cartlum_Cloud {
 			'block_v' => self::block_v(),
 			'recent'  => self::recent(),
 			'carts'   => self::recent_carts(),
+			'stats'   => Cartlum_Analytics::rows( 2 ),
 			'done'   => array(
 				'orders'        => array_values( (array) ( $done['orders'] ?? array() ) ),
 				'stock'         => array_values( (array) ( $done['stock'] ?? array() ) ),

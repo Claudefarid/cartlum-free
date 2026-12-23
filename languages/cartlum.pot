@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-23T07:00:29+00:00\n"
+"POT-Creation-Date: 2026-12-23T08:07:50+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: cartlum\n"
@@ -40,7 +40,7 @@ msgstr ""
 #: includes/admin/class-cartlum-admin-actions.php:321
 #: includes/admin/class-cartlum-admin-protection.php:223
 #: includes/admin/class-cartlum-admin-settings.php:1565
-#: includes/admin/class-cartlum-admin.php:378
+#: includes/admin/class-cartlum-admin.php:389
 #: includes/admin/class-cartlum-cancel-reasons.php:289
 #: includes/class-cartlum-email.php:209
 #: includes/class-cartlum-usage.php:183
@@ -49,7 +49,7 @@ msgid "You are not allowed to do that."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-actions.php:67
-#: includes/admin/class-cartlum-admin.php:631
+#: includes/admin/class-cartlum-admin.php:642
 msgid "Cart not found."
 msgstr ""
 
@@ -164,6 +164,7 @@ msgstr ""
 #: includes/admin/class-cartlum-admin-settings.php:289
 #: includes/admin/views/cart.php:130
 #: includes/admin/views/dashboard.php:25
+#: includes/class-cartlum-analytics.php:65
 #: includes/class-cartlum-checkout.php:467
 msgid "Email"
 msgstr ""
@@ -209,32 +210,32 @@ msgid "Order total"
 msgstr ""
 
 #. translators: 1: day or week, 2: money, 3: orders
-#: includes/admin/class-cartlum-admin-charts.php:194
+#: includes/admin/class-cartlum-admin-charts.php:196
 #, php-format
 msgid "%1$s: %2$s from %3$d recovered order"
 msgid_plural "%1$s: %2$s from %3$d recovered orders"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/admin/class-cartlum-admin-charts.php:215
+#: includes/admin/class-cartlum-admin-charts.php:217
 msgid "Show as table"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-charts.php:218
+#: includes/admin/class-cartlum-admin-charts.php:220
 msgid "Day"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-charts.php:218
+#: includes/admin/class-cartlum-admin-charts.php:220
 #: includes/admin/views/dashboard.php:174
 msgid "Carts saved"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-charts.php:218
+#: includes/admin/class-cartlum-admin-charts.php:220
 msgid "Recovered orders"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-charts.php:218
-#: includes/admin/class-cartlum-admin.php:542
+#: includes/admin/class-cartlum-admin-charts.php:220
+#: includes/admin/class-cartlum-admin.php:553
 #: includes/admin/class-cartlum-carts-table.php:143
 #: includes/admin/views/dashboard.php:39
 #: includes/admin/views/dashboard.php:140
@@ -264,7 +265,7 @@ msgid "Confirm"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-confirm.php:123
-#: includes/admin/class-cartlum-admin.php:464
+#: includes/admin/class-cartlum-admin.php:475
 msgid "Select one or more orders first."
 msgstr ""
 
@@ -392,8 +393,8 @@ msgstr ""
 #. translators: %s: time, e.g. "5 mins"
 #: includes/admin/class-cartlum-admin-confirm.php:437
 #: includes/admin/class-cartlum-admin-fraud.php:150
-#: includes/admin/class-cartlum-admin.php:584
-#: includes/class-cartlum-cloud.php:1321
+#: includes/admin/class-cartlum-admin.php:595
+#: includes/class-cartlum-cloud.php:1323
 #, php-format
 msgid "%s ago"
 msgstr ""
@@ -530,6 +531,7 @@ msgstr ""
 #: includes/admin/class-cartlum-admin-setup.php:39
 #: includes/admin/views/cart.php:128
 #: includes/admin/views/dashboard.php:23
+#: includes/class-cartlum-analytics.php:64
 msgid "SMS"
 msgstr ""
 
@@ -793,7 +795,7 @@ msgid "Number unblocked."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-reports.php:144
-#: includes/admin/class-cartlum-admin-reports.php:244
+#: includes/admin/class-cartlum-admin-reports.php:347
 #: includes/admin/class-cartlum-admin-settings.php:957
 #: includes/class-cartlum-ai-shop.php:743
 #: includes/class-cartlum-order-tracking.php:193
@@ -813,12 +815,12 @@ msgid "With the courier"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-reports.php:147
-#: includes/admin/class-cartlum-admin-reports.php:330
+#: includes/admin/class-cartlum-admin-reports.php:433
 msgid "Not sent yet"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-reports.php:148
-#: includes/admin/class-cartlum-admin-reports.php:329
+#: includes/admin/class-cartlum-admin-reports.php:432
 msgid "Cancelled before shipping"
 msgstr ""
 
@@ -826,67 +828,134 @@ msgstr ""
 msgid "Returned or refused"
 msgstr ""
 
+#: includes/admin/class-cartlum-admin-reports.php:183
+msgid "Store funnel"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-reports.php:190
+msgid "Product views"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-reports.php:192
+msgid "product pages opened"
+msgstr ""
+
 #: includes/admin/class-cartlum-admin-reports.php:199
+msgid "Added to cart"
+msgstr ""
+
+#. translators: %s: percent
+#: includes/admin/class-cartlum-admin-reports.php:201
+#, php-format
+msgid "%s of views"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-reports.php:208
+msgid "Checkout started"
+msgstr ""
+
+#. translators: %s: percent
+#: includes/admin/class-cartlum-admin-reports.php:210
+#, php-format
+msgid "%s of adds to cart"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-reports.php:217
+#: includes/admin/class-cartlum-admin-settings.php:106
+#: includes/admin/class-cartlum-admin-today.php:78
+#: includes/class-cartlum-ai-shop.php:743
+msgid "Orders"
+msgstr ""
+
+#. translators: %s: percent
+#: includes/admin/class-cartlum-admin-reports.php:219
+#, php-format
+msgid "%s of checkouts"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-reports.php:226
+msgid "Sales"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-reports.php:228
+msgid "cancelled and refunded left out"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-reports.php:236
+msgid "Each visitor’s views and adds to cart are counted once per product a day, and a checkout once a day. Your own team is not counted. Counting started when this version of Cartlum was installed."
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-reports.php:247
+msgid "With Cartlum Pro: the same funnel for every product and for every source (Facebook, TikTok, Google …), to see where buyers drop off."
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-reports.php:247
+#: includes/admin/class-cartlum-admin-reports.php:449
+#: includes/admin/class-cartlum-admin.php:684
+msgid "See what Pro adds"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-reports.php:300
 #: includes/admin/class-cartlum-admin-settings.php:129
 #: includes/admin/class-cartlum-admin-settings.php:131
 msgid "Reports"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-reports.php:200
+#: includes/admin/class-cartlum-admin-reports.php:301
 msgid "Where your orders ended up, and what stopped the ones that did not arrive."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-reports.php:202
+#: includes/admin/class-cartlum-admin-reports.php:303
 #: includes/admin/views/carts.php:39
 #: includes/admin/views/dashboard.php:78
 msgid "Period"
 msgstr ""
 
 #. translators: %d: number of days
-#: includes/admin/class-cartlum-admin-reports.php:207
+#: includes/admin/class-cartlum-admin-reports.php:308
 #: includes/admin/views/dashboard.php:83
 #, php-format
 msgid "%d days"
 msgstr ""
 
 #. translators: %d: number of days
-#: includes/admin/class-cartlum-admin-reports.php:221
+#: includes/admin/class-cartlum-admin-reports.php:324
 #, php-format
 msgid "No orders in the last %d days."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-reports.php:232
+#: includes/admin/class-cartlum-admin-reports.php:335
 msgid "Summary"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-reports.php:234
+#: includes/admin/class-cartlum-admin-reports.php:337
 msgid "Delivery success"
 msgstr ""
 
 #. translators: 1: delivered orders, 2: returned orders
-#: includes/admin/class-cartlum-admin-reports.php:239
+#: includes/admin/class-cartlum-admin-reports.php:342
 #, php-format
 msgid "%1$d delivered · %2$d returned or refused"
 msgstr ""
 
 #. translators: 1: orders, 2: money
-#: includes/admin/class-cartlum-admin-reports.php:249
+#: includes/admin/class-cartlum-admin-reports.php:352
 #, php-format
 msgid "of %1$d order worth %2$s"
 msgid_plural "of %1$d orders worth %2$s"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/admin/class-cartlum-admin-reports.php:254
+#: includes/admin/class-cartlum-admin-reports.php:357
 msgid "Fake orders stopped"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-reports.php:256
+#: includes/admin/class-cartlum-admin-reports.php:359
 msgid "cancelled as fake before shipping"
 msgstr ""
 
 #. translators: %d: number of orders
-#: includes/admin/class-cartlum-admin-reports.php:262
+#: includes/admin/class-cartlum-admin-reports.php:365
 #, php-format
 msgid "Where %d order went"
 msgid_plural "Where %d orders went"
@@ -894,71 +963,66 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of orders
-#: includes/admin/class-cartlum-admin-reports.php:283
+#: includes/admin/class-cartlum-admin-reports.php:386
 #, php-format
 msgid "%d order was set to Completed without a parcel Cartlum knows of, so whether it arrived is not known. Delivery success counts only the parcels the courier finished."
 msgid_plural "%d orders were set to Completed without a parcel Cartlum knows of, so whether they arrived is not known. Delivery success counts only the parcels the courier finished."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/admin/class-cartlum-admin-reports.php:290
+#: includes/admin/class-cartlum-admin-reports.php:393
 msgid "Why orders did not arrive"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-reports.php:292
+#: includes/admin/class-cartlum-admin-reports.php:395
 msgid "No cancelled or returned orders in this period."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-reports.php:308
+#: includes/admin/class-cartlum-admin-reports.php:411
 msgid "No reason given"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-reports.php:315
+#: includes/admin/class-cartlum-admin-reports.php:418
 msgid "Tag the cancelled orders without a reason"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-reports.php:321
+#: includes/admin/class-cartlum-admin-reports.php:424
 msgid "Confirmation"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-reports.php:324
+#: includes/admin/class-cartlum-admin-reports.php:427
 msgid "Confirmed on the phone"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-reports.php:325
+#: includes/admin/class-cartlum-admin-reports.php:428
 msgid "Confirmed by the customer’s link"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-reports.php:327
+#: includes/admin/class-cartlum-admin-reports.php:430
 msgid "Confirmed by an AI call"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-reports.php:333
+#: includes/admin/class-cartlum-admin-reports.php:436
 msgid "Every order cancelled before shipping is a courier charge and a return you did not pay for."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-reports.php:346
+#: includes/admin/class-cartlum-admin-reports.php:449
 msgid "With Cartlum Pro: delivery success and returns by district and by product, to see where to ask for an advance."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-reports.php:346
-#: includes/admin/class-cartlum-admin.php:673
-msgid "See what Pro adds"
-msgstr ""
-
 #. translators: %s: time ago
-#: includes/admin/class-cartlum-admin-reports.php:352
+#: includes/admin/class-cartlum-admin-reports.php:455
 #, php-format
 msgid "Orders by the date they were placed. Updated %s ago."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-reports.php:354
+#: includes/admin/class-cartlum-admin-reports.php:457
 #: includes/admin/class-cartlum-admin-today.php:260
 msgid "Refresh"
 msgstr ""
 
 #. translators: %d: number of orders
-#: includes/admin/class-cartlum-admin-reports.php:358
+#: includes/admin/class-cartlum-admin-reports.php:461
 #, php-format
 msgid "Only the newest %d orders are counted."
 msgstr ""
@@ -995,6 +1059,7 @@ msgid "Customer login"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:51
+#: includes/class-cartlum-analytics.php:63
 msgid "AI assistants"
 msgstr ""
 
@@ -1056,12 +1121,6 @@ msgstr ""
 msgid "Save-cart popup"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:106
-#: includes/admin/class-cartlum-admin-today.php:78
-#: includes/class-cartlum-ai-shop.php:743
-msgid "Orders"
-msgstr ""
-
 #: includes/admin/class-cartlum-admin-settings.php:109
 msgid "To confirm"
 msgstr ""
@@ -1096,7 +1155,7 @@ msgid "Automations"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:157
-#: includes/admin/class-cartlum-admin.php:693
+#: includes/admin/class-cartlum-admin.php:704
 msgid "AI"
 msgstr ""
 
@@ -1106,12 +1165,12 @@ msgid "Overview"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:167
-#: includes/admin/class-cartlum-admin.php:430
+#: includes/admin/class-cartlum-admin.php:441
 msgid "Settings"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:290
-#: includes/admin/class-cartlum-admin.php:690
+#: includes/admin/class-cartlum-admin.php:701
 msgid "Automatic WhatsApp"
 msgstr ""
 
@@ -2193,7 +2252,7 @@ msgid "Insert into the message you are editing"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:1445
-#: includes/admin/class-cartlum-admin.php:456
+#: includes/admin/class-cartlum-admin.php:467
 msgid "You have unsaved changes"
 msgstr ""
 
@@ -2216,7 +2275,7 @@ msgid "Save your settings first — the test uses the saved ones."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:1550
-#: includes/admin/class-cartlum-admin.php:461
+#: includes/admin/class-cartlum-admin.php:472
 msgid "Saved — leave empty to keep"
 msgstr ""
 
@@ -2337,12 +2396,12 @@ msgid "Courier parcels"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-today.php:83
-#: includes/admin/class-cartlum-admin.php:699
+#: includes/admin/class-cartlum-admin.php:710
 msgid "Advance payment"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-today.php:88
-#: includes/admin/class-cartlum-admin.php:698
+#: includes/admin/class-cartlum-admin.php:709
 msgid "Courier check"
 msgstr ""
 
@@ -2368,7 +2427,7 @@ msgid "Gift cards"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-today.php:102
-#: includes/admin/class-cartlum-admin.php:691
+#: includes/admin/class-cartlum-admin.php:702
 msgid "Win-back SMS"
 msgstr ""
 
@@ -2377,7 +2436,7 @@ msgid "AI & marketing"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-today.php:106
-#: includes/admin/class-cartlum-admin.php:694
+#: includes/admin/class-cartlum-admin.php:705
 #: includes/admin/views/cart.php:34
 #: includes/admin/views/dashboard.php:27
 #: includes/admin/views/dashboard.php:52
@@ -2487,14 +2546,14 @@ msgstr ""
 
 #: includes/admin/class-cartlum-admin.php:36
 #: includes/admin/class-cartlum-admin.php:120
-#: includes/admin/class-cartlum-admin.php:233
+#: includes/admin/class-cartlum-admin.php:244
 #: includes/admin/views/carts.php:19
 #: includes/admin/views/dashboard.php:68
 msgid "Today"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin.php:54
-#: includes/admin/class-cartlum-admin.php:710
+#: includes/admin/class-cartlum-admin.php:721
 msgid "Cartlum Pro"
 msgstr ""
 
@@ -2534,221 +2593,221 @@ msgstr ""
 msgid "risky orders"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:273
+#: includes/admin/class-cartlum-admin.php:284
 msgid "Get Pro"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:302
+#: includes/admin/class-cartlum-admin.php:313
 msgid "Cartlum menu"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:338
+#: includes/admin/class-cartlum-admin.php:349
 msgid "Find a setting…"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:346
+#: includes/admin/class-cartlum-admin.php:357
 msgid "Cartlum screens in another language, for you only"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:363
-#: includes/admin/class-cartlum-admin.php:364
+#: includes/admin/class-cartlum-admin.php:374
+#: includes/admin/class-cartlum-admin.php:375
 msgid "Find a setting"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:364
+#: includes/admin/class-cartlum-admin.php:375
 msgid "Search settings, pages and features…"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:401
+#: includes/admin/class-cartlum-admin.php:412
 msgid "Page"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:449
+#: includes/admin/class-cartlum-admin.php:460
 msgid "Copied"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:450
+#: includes/admin/class-cartlum-admin.php:461
 msgid "Sending…"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:451
+#: includes/admin/class-cartlum-admin.php:462
 msgid "characters"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:452
+#: includes/admin/class-cartlum-admin.php:463
 msgid "unicode"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:455
+#: includes/admin/class-cartlum-admin.php:466
 msgid "Saving…"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:457
+#: includes/admin/class-cartlum-admin.php:468
 msgid "You have unsaved changes. Leave without saving?"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:458
+#: includes/admin/class-cartlum-admin.php:469
 msgid "Could not save. Check your connection and try again."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:459
+#: includes/admin/class-cartlum-admin.php:470
 msgid "No setting matches. Try “sms”, “buy now” or “steadfast”."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:460
+#: includes/admin/class-cartlum-admin.php:471
 msgid "Notices"
 msgstr ""
 
 #. translators: %d: number of orders
-#: includes/admin/class-cartlum-admin.php:463
+#: includes/admin/class-cartlum-admin.php:474
 #, php-format
 msgid "%d selected"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:540
+#: includes/admin/class-cartlum-admin.php:551
 #: includes/admin/class-cartlum-carts-table.php:142
 msgid "Checking out"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:541
+#: includes/admin/class-cartlum-admin.php:552
 #: includes/admin/class-cartlum-carts-table.php:141
 msgid "Abandoned"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:543
+#: includes/admin/class-cartlum-admin.php:554
 #: includes/admin/class-cartlum-carts-table.php:144
 msgid "Ordered"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:544
+#: includes/admin/class-cartlum-admin.php:555
 #: includes/admin/class-cartlum-carts-table.php:145
 msgid "Lost"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:545
+#: includes/admin/class-cartlum-admin.php:556
 #: includes/admin/class-cartlum-carts-table.php:146
 #: includes/admin/views/cart.php:43
-#: includes/class-cartlum-restore.php:195
+#: includes/class-cartlum-restore.php:198
 msgid "Unsubscribed"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:668
+#: includes/admin/class-cartlum-admin.php:679
 msgid "With Cartlum Pro: as many reminder steps as you like (SMS, email, automatic WhatsApp, AI call), A/B tests and smart coupons."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:669
+#: includes/admin/class-cartlum-admin.php:680
 msgid "With Cartlum Pro: each customer’s courier success rate (Steadfast, Pathao, RedX, Paperfly) and advance payment by bKash or Nagad."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:670
+#: includes/admin/class-cartlum-admin.php:681
 msgid "With Cartlum Pro: WhatsApp messages sent automatically through Meta’s WhatsApp Cloud API."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:686
+#: includes/admin/class-cartlum-admin.php:697
 msgid "Reminders that work harder"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:687
+#: includes/admin/class-cartlum-admin.php:698
 msgid "Multi-step reminders"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:687
+#: includes/admin/class-cartlum-admin.php:698
 msgid "As many steps as you like, each with its own timing, channel and message."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:688
+#: includes/admin/class-cartlum-admin.php:699
 msgid "A/B tests"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:688
+#: includes/admin/class-cartlum-admin.php:699
 msgid "Two versions of a message; Cartlum shows which brings more orders back."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:689
+#: includes/admin/class-cartlum-admin.php:700
 msgid "Smart coupons"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:689
+#: includes/admin/class-cartlum-admin.php:700
 msgid "A discount only when it helps — not for loyal or risky customers."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:690
+#: includes/admin/class-cartlum-admin.php:701
 msgid "Approved WhatsApp templates sent by themselves through Meta’s WhatsApp Cloud API."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:691
+#: includes/admin/class-cartlum-admin.php:702
 msgid "Brings back customers who bought before but have gone quiet, with a one-time coupon."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:694
+#: includes/admin/class-cartlum-admin.php:705
 msgid "A voice agent phones the customer in Bangla over your own phone line, talks for 1–3 minutes and reports back."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:695
+#: includes/admin/class-cartlum-admin.php:706
 msgid "AI message writer"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:695
+#: includes/admin/class-cartlum-admin.php:706
 msgid "Drafts reminder SMS in English, Bangla or Banglish."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:697
+#: includes/admin/class-cartlum-admin.php:708
 msgid "Fewer fake orders"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:698
+#: includes/admin/class-cartlum-admin.php:709
 msgid "Each customer’s delivered and refused parcels at Steadfast, Pathao, RedX and Paperfly, on every order."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:699
+#: includes/admin/class-cartlum-admin.php:710
 msgid "Risky cash-on-delivery customers send a small advance by bKash or Nagad first."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:700
+#: includes/admin/class-cartlum-admin.php:711
 msgid "Phone app for staff"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:700
+#: includes/admin/class-cartlum-admin.php:711
 msgid "Orders to confirm and carts to call on a phone, with a notification for each new order."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:701
+#: includes/admin/class-cartlum-admin.php:712
 msgid "Customers confirm their own order"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:701
+#: includes/admin/class-cartlum-admin.php:712
 msgid "A link in the “order received” SMS: one tap confirms, and the parcel can go to the courier straight away."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:703
+#: includes/admin/class-cartlum-admin.php:714
 msgid "Sell more"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:704
+#: includes/admin/class-cartlum-admin.php:715
 msgid "Facebook Pixel and Conversions API"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:704
+#: includes/admin/class-cartlum-admin.php:715
 msgid "Browser and server events with the same IDs, so Facebook counts each once."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:705
+#: includes/admin/class-cartlum-admin.php:716
 msgid "Bundle offers and customer score"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:705
+#: includes/admin/class-cartlum-admin.php:716
 msgid "Offers on product pages, and a score on every cart showing who is worth a call."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:712
+#: includes/admin/class-cartlum-admin.php:723
 msgid "Everything in Cartlum stays free. Cartlum Pro is a separate add-on that installs next to it and adds:"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:726
+#: includes/admin/class-cartlum-admin.php:737
 msgid "Get Cartlum Pro"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin.php:727
+#: includes/admin/class-cartlum-admin.php:738
 msgid "Pro uses your own accounts for SMS, AI and courier data; you pay those services directly."
 msgstr ""
 
@@ -3528,6 +3587,14 @@ msgstr ""
 msgid "Assistant"
 msgstr ""
 
+#: includes/class-cartlum-analytics.php:66
+msgid "Other websites"
+msgstr ""
+
+#: includes/class-cartlum-analytics.php:67
+msgid "Direct or unknown"
+msgstr ""
+
 #: includes/class-cartlum-buy-now.php:57
 msgid "Buy now"
 msgstr ""
@@ -3669,174 +3736,174 @@ msgid "Cartlum Cloud answered %d."
 msgstr ""
 
 #. translators: 1: order number, 2: the cloud's reason
-#: includes/class-cartlum-cloud.php:343
+#: includes/class-cartlum-cloud.php:344
 #, php-format
 msgid "Order %1$s was not taken: %2$s"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:363
+#: includes/class-cartlum-cloud.php:364
 msgid "the phone number could not be read"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:364
+#: includes/class-cartlum-cloud.php:365
 msgid "the order could not be read (no products, or more than 100 of one)"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:365
 #: includes/class-cartlum-cloud.php:366
+#: includes/class-cartlum-cloud.php:367
 msgid "Cartlum Cloud refused the connection. Make a new code in the panel and connect again."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:367
+#: includes/class-cartlum-cloud.php:368
 msgid "Online orders are not in your Cartlum Cloud package."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:368
+#: includes/class-cartlum-cloud.php:369
 msgid "The store is not connected yet. Press Test connection."
 msgstr ""
 
 #. translators: %s: the staff member's note, may be empty
-#: includes/class-cartlum-cloud.php:657
+#: includes/class-cartlum-cloud.php:658
 #, php-format
 msgid "Cartlum Cloud: %s"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:700
+#: includes/class-cartlum-cloud.php:701
 msgid "taken up again"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:701
+#: includes/class-cartlum-cloud.php:702
 msgid "confirmed"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:702
+#: includes/class-cartlum-cloud.php:703
 msgid "sent to the customer"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:703
+#: includes/class-cartlum-cloud.php:704
 #: includes/class-cartlum-order-sms.php:227
 msgid "delivered"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:704
+#: includes/class-cartlum-cloud.php:705
 msgid "partly delivered"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:705
+#: includes/class-cartlum-cloud.php:706
 msgid "returned"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:706
+#: includes/class-cartlum-cloud.php:707
 #: includes/class-cartlum-order-sms.php:228
 msgid "cancelled"
 msgstr ""
 
 #. translators: 1: what happened, e.g. "delivered", 2: the order's number in Cartlum Cloud
-#: includes/class-cartlum-cloud.php:754
+#: includes/class-cartlum-cloud.php:755
 #, php-format
 msgid "Cartlum Cloud: %1$s (%2$s)."
 msgstr ""
 
 #. translators: %s: Steadfast tracking code
-#: includes/class-cartlum-cloud.php:757
+#: includes/class-cartlum-cloud.php:758
 #, php-format
 msgid "Steadfast tracking: %s"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:927
+#: includes/class-cartlum-cloud.php:928
 msgid "No name or no variants."
 msgstr ""
 
 #. translators: %s: a product code (SKU)
-#: includes/class-cartlum-cloud.php:937
+#: includes/class-cartlum-cloud.php:938
 #, php-format
 msgid "The SKU %s is already used by another product in the store."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1229
+#: includes/class-cartlum-cloud.php:1231
 msgid "You are not allowed to do this."
 msgstr ""
 
 #. translators: %s: reason
-#: includes/class-cartlum-cloud.php:1247
+#: includes/class-cartlum-cloud.php:1249
 #, php-format
 msgid "Could not connect: %s"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1254
+#: includes/class-cartlum-cloud.php:1256
 msgid "Connected to Cartlum Cloud. New orders will appear there within seconds; your products are being sent now."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1284
+#: includes/class-cartlum-cloud.php:1286
 msgid "Cartlum Cloud answered. The connection works."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1295
+#: includes/class-cartlum-cloud.php:1297
 msgid "Your products are being sent to Cartlum Cloud."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1310
+#: includes/class-cartlum-cloud.php:1312
 msgid "Disconnected. Nothing more is sent to Cartlum Cloud."
 msgstr ""
 
 #. translators: %s: time, e.g. "5 mins"
-#: includes/class-cartlum-cloud.php:1321
+#: includes/class-cartlum-cloud.php:1323
 msgid "not yet"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1346
+#: includes/class-cartlum-cloud.php:1348
 msgid "Connect to Cartlum Cloud"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1348
+#: includes/class-cartlum-cloud.php:1350
 msgid "In your Cartlum Cloud panel, open Online orders → WooCommerce and press “Make a connection code”."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1349
+#: includes/class-cartlum-cloud.php:1351
 msgid "Paste the code here and press Connect."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1355
+#: includes/class-cartlum-cloud.php:1357
 msgid "Connect"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1357
+#: includes/class-cartlum-cloud.php:1359
 msgid "After you connect, this store sends its orders (customer name, phone, address and products) and its product list to your Cartlum Cloud business. Nothing is sent before."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1365
+#: includes/class-cartlum-cloud.php:1367
 msgid "Connected to Cartlum Cloud"
 msgstr ""
 
 #. translators: %s: Cartlum Cloud address
-#: includes/class-cartlum-cloud.php:1369
+#: includes/class-cartlum-cloud.php:1371
 #, php-format
 msgid "Orders go to %s."
 msgstr ""
 
 #. translators: %s: location name
-#: includes/class-cartlum-cloud.php:1373
+#: includes/class-cartlum-cloud.php:1375
 #, php-format
 msgid "Stock is taken from: %s."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1378
+#: includes/class-cartlum-cloud.php:1380
 msgid "Taking orders is switched off in Cartlum Cloud: orders are not added there until it is switched on again."
 msgstr ""
 
 #. translators: 1: order number, 2: time ago
-#: includes/class-cartlum-cloud.php:1384
+#: includes/class-cartlum-cloud.php:1386
 #, php-format
 msgid "Last order sent: #%1$s, %2$s."
 msgstr ""
 
 #. translators: 1: order number, 2: time ago
-#: includes/class-cartlum-cloud.php:1384
+#: includes/class-cartlum-cloud.php:1386
 msgid "No order sent yet."
 msgstr ""
 
 #. translators: %d: number of orders
-#: includes/class-cartlum-cloud.php:1390
+#: includes/class-cartlum-cloud.php:1392
 #, php-format
 msgid "%d order waiting to be sent."
 msgid_plural "%d orders waiting to be sent."
@@ -3844,38 +3911,38 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s: time ago
-#: includes/class-cartlum-cloud.php:1396
+#: includes/class-cartlum-cloud.php:1398
 #, php-format
 msgid "Products last sent: %s."
 msgstr ""
 
 #. translators: %s: time ago
-#: includes/class-cartlum-cloud.php:1402
+#: includes/class-cartlum-cloud.php:1404
 #, php-format
 msgid "Last check with Cartlum Cloud (every 5 minutes: missed orders, statuses set there, stock): %s."
 msgstr ""
 
 #. translators: %s: problem
-#: includes/class-cartlum-cloud.php:1410
+#: includes/class-cartlum-cloud.php:1412
 #, php-format
 msgid "The last check failed: %s"
 msgstr ""
 
 #. translators: %s: problem
-#: includes/class-cartlum-cloud.php:1418
+#: includes/class-cartlum-cloud.php:1420
 #, php-format
 msgid "Last problem: %s"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1424
+#: includes/class-cartlum-cloud.php:1426
 msgid "Test connection"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1425
+#: includes/class-cartlum-cloud.php:1427
 msgid "Send products again"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1426
+#: includes/class-cartlum-cloud.php:1428
 msgid "Disconnect"
 msgstr ""
 
@@ -4328,6 +4395,10 @@ msgstr ""
 msgid "When you enter your phone number or email address at checkout, we save it together with the contents of your cart before you place the order, so that we can help you finish the order if it does not go through. We may contact you by SMS, phone, WhatsApp or email about that cart. Every message has a link to stop further reminders. Saved carts are deleted automatically after a set period."
 msgstr ""
 
+#: includes/class-cartlum-privacy.php:137
+msgid "To count how many visitors view, add to cart and buy each product, we set a cookie named cartlum_src that holds only where you came from (for example \"facebook\") for 30 days. These counts hold no details about you."
+msgstr ""
+
 #: includes/class-cartlum-product-buttons.php:65
 msgid "Add to cart"
 msgstr ""
@@ -4501,15 +4572,15 @@ msgstr ""
 msgid "Good news — this order has already been placed."
 msgstr ""
 
-#: includes/class-cartlum-restore.php:112
+#: includes/class-cartlum-restore.php:115
 msgid "Some items in your saved cart are no longer available."
 msgstr ""
 
-#: includes/class-cartlum-restore.php:194
+#: includes/class-cartlum-restore.php:197
 msgid "You will not receive any more reminders about this cart."
 msgstr ""
 
-#: includes/class-cartlum-restore.php:199
+#: includes/class-cartlum-restore.php:202
 msgid "Back to the shop"
 msgstr ""
 
@@ -4816,7 +4887,7 @@ msgstr ""
 msgid "Test event sent. Check your Zapier, Make or Pabbly scenario for it."
 msgstr ""
 
-#: includes/class-cartlum.php:185
+#: includes/class-cartlum.php:187
 msgid "Cartlum needs WooCommerce to be installed and active."
 msgstr ""
 

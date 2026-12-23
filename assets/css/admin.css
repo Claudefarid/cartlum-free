@@ -578,6 +578,7 @@ h1 .cl-badge { font-size: 13px; margin-left: var(--cl-s2); vertical-align: 4px; 
 .cartlum .cl-meter--bad > span { background: var(--cl-bad); }
 .cartlum .cl-reports .cl-ledger > .cl-went { grid-template-columns: minmax(0, 1fr); }
 .cartlum .cl-table-scroll { overflow-x: auto; }
+.cartlum .cl-subhead { margin: var(--cl-s5) 0 var(--cl-s2); font-size: 14px; font-weight: 600; color: var(--cl-ink); }
 @media (max-width: 600px) { .cartlum .cl-wide-only { display: none; } }
 .cartlum .cl-flag { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 10px; background: var(--cl-bad-bg); color: #7f1d1d; font-size: 12px; font-weight: 600; }
 
