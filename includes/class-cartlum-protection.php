@@ -25,6 +25,12 @@ class Cartlum_Protection {
 	 */
 	public static function init() {
 		if ( 'yes' !== Cartlum_Settings::get( 'protect_enabled' ) ) {
+			// Off here, but Cartlum Cloud may send numbers to refuse: only those are checked at the checkout
+			// (the list itself is read only there, not on every page).
+			if ( Cartlum_Cloud::connected() ) {
+				add_action( 'woocommerce_after_checkout_validation', array( __CLASS__, 'validate_classic' ), 20, 2 );
+				add_action( 'woocommerce_store_api_checkout_update_order_from_request', array( __CLASS__, 'validate_block' ), 20, 2 );
+			}
 			return;
 		}
 		// A random ID in a cookie, so staff can block a device that orders under many numbers.
@@ -65,12 +71,26 @@ class Cartlum_Protection {
 		if ( current_user_can( 'manage_woocommerce' ) ) {
 			return ''; // Staff placing an order for a customer.
 		}
-		$phone   = Cartlum_Phone::normalize( $raw_phone );
-		$blocked = self::blocklist();
-		$device  = self::device();
-		if ( ( '' !== $phone && in_array( $phone, $blocked['phones'], true ) ) || self::ip_blocked( $ip, $blocked ) || ( '' !== $device && in_array( $device, $blocked['devices'], true ) ) ) {
+		$phone    = Cartlum_Phone::normalize( $raw_phone );
+		$full     = 'yes' === Cartlum_Settings::get( 'protect_enabled' );
+		$blocked  = $full ? self::blocklist() : array(
+			'phones'  => array(),
+			'ips'     => array(),
+			'ranges'  => array(),
+			'devices' => array(),
+		);
+		$cloud    = Cartlum_Cloud::blocklist();
+		$device   = $full ? self::device() : '';
+		$in_cloud = '' !== $phone && in_array( $phone, $cloud['numbers'], true );
+		if ( $in_cloud || ( '' !== $phone && in_array( $phone, $blocked['phones'], true ) ) || self::ip_blocked( $ip, $blocked ) || ( '' !== $device && in_array( $device, $blocked['devices'], true ) ) ) {
 			$message = trim( (string) Cartlum_Settings::get( 'protect_block_message' ) );
+			if ( '' === $message && $in_cloud ) {
+				$message = trim( $cloud['message'] );
+			}
 			return '' !== $message ? $message : __( 'We cannot take this order online. Please call us to order.', 'cartlum' );
+		}
+		if ( ! $full ) {
+			return ''; // Only the Cloud's numbers are checked while protection is off here.
 		}
 
 		if ( '' !== $phone ) {
@@ -436,7 +456,7 @@ class Cartlum_Protection {
 			return;
 		}
 		// Ask for the SMS code last, once nothing else is wrong with the order.
-		if ( ! $errors->has_errors() && 'yes' === Cartlum_Settings::get( 'protect_otp' ) && self::needs_code( $phone, isset( $data['payment_method'] ) ? (string) $data['payment_method'] : '' ) ) {
+		if ( ! $errors->has_errors() && 'yes' === Cartlum_Settings::get( 'protect_enabled' ) && 'yes' === Cartlum_Settings::get( 'protect_otp' ) && self::needs_code( $phone, isset( $data['payment_method'] ) ? (string) $data['payment_method'] : '' ) ) {
 			// The code may only be sent to the number of this checkout attempt (see ajax_send_code).
 			if ( WC()->session ) {
 				WC()->session->set( 'cartlum_code_for', Cartlum_OTP::mobile( $phone ) );
@@ -722,7 +742,7 @@ class Cartlum_Protection {
 	 */
 	private static function risk_for( $phone, $stats ) {
 		$risky_after = max( 1, (int) Cartlum_Settings::get( 'protect_risky_cancelled' ) );
-		if ( in_array( $phone, self::blocklist()['phones'], true ) ) {
+		if ( in_array( $phone, self::blocklist()['phones'], true ) || in_array( $phone, Cartlum_Cloud::blocklist()['numbers'], true ) ) {
 			return 'blocked';
 		}
 		if ( $stats['cancelled'] >= $risky_after && $stats['cancelled'] >= $stats['completed'] ) {

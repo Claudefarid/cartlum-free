@@ -26,6 +26,7 @@ class Cartlum_Cloud {
 	const DAYS   = 3;
 	const REFUSE = '_cartlum_cloud_refused';
 	const EVERY  = 300;
+	const BLOCK  = 'cartlum_cloud_block';
 
 	/**
 	 * True while the plugin writes what the cloud asked for, so those changes are not sent back.
@@ -1106,8 +1107,9 @@ class Cartlum_Cloud {
 		$state = self::state();
 		$done  = isset( $state['sync_done'] ) && is_array( $state['sync_done'] ) ? $state['sync_done'] : array();
 		$args  = array(
-			'recent' => self::recent(),
-			'carts'  => self::recent_carts(),
+			'block_v' => self::block_v(),
+			'recent'  => self::recent(),
+			'carts'   => self::recent_carts(),
 			'done'   => array(
 				'orders'        => array_values( (array) ( $done['orders'] ?? array() ) ),
 				'stock'         => array_values( (array) ( $done['stock'] ?? array() ) ),
@@ -1138,7 +1140,13 @@ class Cartlum_Cloud {
 				self::save_state( array( 'store_status' => sanitize_key( (string) ( $res['status'] ?? '' ) ) ) );
 			}
 			self::apply_calls( (array) ( $res['cart_calls'] ?? array() ) );
-			$args = array( 'done' => self::apply( $res ) );
+			if ( isset( $res['blocklist'] ) && is_array( $res['blocklist'] ) ) {
+				self::take_blocklist( $res['blocklist'] );
+			}
+			$args = array(
+				'done'    => self::apply( $res ),
+				'block_v' => self::block_v(),
+			);
 			if ( ! array_filter( $args['done'] ) ) {
 				break;
 			}
@@ -1149,6 +1157,54 @@ class Cartlum_Cloud {
 				'synced_at'  => time(),
 				'sync_error' => '',
 			)
+		);
+	}
+
+	/**
+	 * The version of the Cloud's blocklist this store has ('' = none yet).
+	 *
+	 * @return string
+	 */
+	private static function block_v() {
+		$block = get_option( self::BLOCK );
+		return is_array( $block ) ? (string) ( $block['v'] ?? '' ) : '';
+	}
+
+	/**
+	 * The Cloud's blocklist (fake-order protection): numbers the checkout refuses, and what it says then. Sent by the
+	 * 5-minute check only when it changed; kept here, so the checkout never asks the Cloud.
+	 *
+	 * @param array $list {v, numbers, message}.
+	 */
+	public static function take_blocklist( array $list ) {
+		$numbers = array();
+		foreach ( array_slice( (array) ( $list['numbers'] ?? array() ), 0, 2000 ) as $raw ) {
+			$phone = Cartlum_Phone::normalize( is_scalar( $raw ) ? (string) $raw : '' );
+			if ( '' !== $phone ) {
+				$numbers[ $phone ] = true;
+			}
+		}
+		update_option(
+			self::BLOCK,
+			array(
+				'v'       => substr( sanitize_key( (string) ( $list['v'] ?? '' ) ), 0, 40 ),
+				'numbers' => array_map( 'strval', array_keys( $numbers ) ), // Numeric keys come back as integers.
+				'message' => substr( sanitize_text_field( (string) ( $list['message'] ?? '' ) ), 0, 200 ),
+			),
+			false
+		);
+	}
+
+	/**
+	 * The Cloud's blocklist as the checkout reads it.
+	 *
+	 * @return array { numbers: string[] normalized, message: string }
+	 */
+	public static function blocklist() {
+		$block = get_option( self::BLOCK );
+		return array(
+			'numbers' => is_array( $block ) ? array_values( (array) ( $block['numbers'] ?? array() ) ) : array(),
+			'message' => is_array( $block ) ? (string) ( $block['message'] ?? '' ) : '',
 		);
 	}
 
@@ -1245,6 +1301,7 @@ class Cartlum_Cloud {
 	public static function handle_disconnect() {
 		self::guard( 'cartlum_cloud_disconnect' );
 		delete_option( self::OPTION );
+		delete_option( self::BLOCK );
 		if ( function_exists( 'as_unschedule_all_actions' ) ) {
 			foreach ( array( 'cartlum_cloud_send', 'cartlum_cloud_sweep', 'cartlum_cloud_products', 'cartlum_cloud_product', 'cartlum_cloud_sync' ) as $hook ) {
 				as_unschedule_all_actions( $hook, null, self::GROUP );

@@ -196,6 +196,17 @@ class Cartlum_Admin {
 	}
 
 	/**
+	 * Writes each shape with its own closing tag (<path …></path>). wp_kses() reads the icon as HTML, where "<path/>" does
+	 * not close, so every shape after the first ended up inside the first one and was not drawn.
+	 *
+	 * @param string $icon SVG shapes.
+	 * @return string
+	 */
+	private static function svg_closed( $icon ) {
+		return (string) preg_replace( '#<(path|circle|rect)\b([^>]*?)\s*/>#', '<$1$2></$1>', (string) $icon );
+	}
+
+	/**
 	 * The menu's items with their icons (simple line drawings).
 	 *
 	 * @return array slug => { label, icon }
@@ -309,7 +320,7 @@ class Cartlum_Admin {
 								<?php foreach ( $group['items'] as $slug => $item ) : ?>
 									<li>
 										<a href="<?php echo esc_url( isset( $item['url'] ) ? $item['url'] : self::url( $slug ) ); ?>"<?php echo ( isset( $item['page'] ) ? $item['page'] === $page && $item['tab'] === $current : $slug === $page ) ? ' aria-current="page"' : ''; ?>>
-											<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><?php echo wp_kses( $item['icon'], self::svg_tags() ); ?></svg>
+											<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><?php echo wp_kses( self::svg_closed( $item['icon'] ), self::svg_tags() ); ?></svg>
 											<span><?php echo esc_html( $item['label'] ); ?></span>
 											<?php if ( ! empty( $item['count'] ) ) : ?>
 												<span class="cl-rail__count<?php echo 'info' === ( $item['tone'] ?? '' ) ? ' cl-rail__count--info' : ''; ?>"><?php echo esc_html( number_format_i18n( $item['count'] ) ); ?><span class="screen-reader-text"> <?php echo esc_html( $item['count_label'] ?? '' ); ?></span></span>

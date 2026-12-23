@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Cartlum – Cart Recovery, Fake Order Protection & Automation for WooCommerce 0.44.0\n"
+"Project-Id-Version: Cartlum – Cart Recovery, Fake Order Protection & Automation for WooCommerce 0.46.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cartlum\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-23T04:43:32+00:00\n"
+"POT-Creation-Date: 2026-12-23T07:00:29+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: cartlum\n"
@@ -393,7 +393,7 @@ msgstr ""
 #: includes/admin/class-cartlum-admin-confirm.php:437
 #: includes/admin/class-cartlum-admin-fraud.php:150
 #: includes/admin/class-cartlum-admin.php:584
-#: includes/class-cartlum-cloud.php:1264
+#: includes/class-cartlum-cloud.php:1321
 #, php-format
 msgid "%s ago"
 msgstr ""
@@ -3658,185 +3658,185 @@ msgstr ""
 msgid "The code could not be checked. Please try again."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:114
+#: includes/class-cartlum-cloud.php:115
 msgid "That code is not a Cartlum Cloud connection code. Copy it again from Online orders → WooCommerce in your Cartlum Cloud panel."
 msgstr ""
 
 #. translators: %d: HTTP status code
-#: includes/class-cartlum-cloud.php:180
+#: includes/class-cartlum-cloud.php:181
 #, php-format
 msgid "Cartlum Cloud answered %d."
 msgstr ""
 
 #. translators: 1: order number, 2: the cloud's reason
-#: includes/class-cartlum-cloud.php:342
+#: includes/class-cartlum-cloud.php:343
 #, php-format
 msgid "Order %1$s was not taken: %2$s"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:362
+#: includes/class-cartlum-cloud.php:363
 msgid "the phone number could not be read"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:363
+#: includes/class-cartlum-cloud.php:364
 msgid "the order could not be read (no products, or more than 100 of one)"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:364
 #: includes/class-cartlum-cloud.php:365
+#: includes/class-cartlum-cloud.php:366
 msgid "Cartlum Cloud refused the connection. Make a new code in the panel and connect again."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:366
+#: includes/class-cartlum-cloud.php:367
 msgid "Online orders are not in your Cartlum Cloud package."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:367
+#: includes/class-cartlum-cloud.php:368
 msgid "The store is not connected yet. Press Test connection."
 msgstr ""
 
 #. translators: %s: the staff member's note, may be empty
-#: includes/class-cartlum-cloud.php:656
+#: includes/class-cartlum-cloud.php:657
 #, php-format
 msgid "Cartlum Cloud: %s"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:699
+#: includes/class-cartlum-cloud.php:700
 msgid "taken up again"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:700
+#: includes/class-cartlum-cloud.php:701
 msgid "confirmed"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:701
+#: includes/class-cartlum-cloud.php:702
 msgid "sent to the customer"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:702
+#: includes/class-cartlum-cloud.php:703
 #: includes/class-cartlum-order-sms.php:227
 msgid "delivered"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:703
+#: includes/class-cartlum-cloud.php:704
 msgid "partly delivered"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:704
+#: includes/class-cartlum-cloud.php:705
 msgid "returned"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:705
+#: includes/class-cartlum-cloud.php:706
 #: includes/class-cartlum-order-sms.php:228
 msgid "cancelled"
 msgstr ""
 
 #. translators: 1: what happened, e.g. "delivered", 2: the order's number in Cartlum Cloud
-#: includes/class-cartlum-cloud.php:753
+#: includes/class-cartlum-cloud.php:754
 #, php-format
 msgid "Cartlum Cloud: %1$s (%2$s)."
 msgstr ""
 
 #. translators: %s: Steadfast tracking code
-#: includes/class-cartlum-cloud.php:756
+#: includes/class-cartlum-cloud.php:757
 #, php-format
 msgid "Steadfast tracking: %s"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:926
+#: includes/class-cartlum-cloud.php:927
 msgid "No name or no variants."
 msgstr ""
 
 #. translators: %s: a product code (SKU)
-#: includes/class-cartlum-cloud.php:936
+#: includes/class-cartlum-cloud.php:937
 #, php-format
 msgid "The SKU %s is already used by another product in the store."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1173
+#: includes/class-cartlum-cloud.php:1229
 msgid "You are not allowed to do this."
 msgstr ""
 
 #. translators: %s: reason
-#: includes/class-cartlum-cloud.php:1191
+#: includes/class-cartlum-cloud.php:1247
 #, php-format
 msgid "Could not connect: %s"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1198
+#: includes/class-cartlum-cloud.php:1254
 msgid "Connected to Cartlum Cloud. New orders will appear there within seconds; your products are being sent now."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1228
+#: includes/class-cartlum-cloud.php:1284
 msgid "Cartlum Cloud answered. The connection works."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1239
+#: includes/class-cartlum-cloud.php:1295
 msgid "Your products are being sent to Cartlum Cloud."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1253
+#: includes/class-cartlum-cloud.php:1310
 msgid "Disconnected. Nothing more is sent to Cartlum Cloud."
 msgstr ""
 
 #. translators: %s: time, e.g. "5 mins"
-#: includes/class-cartlum-cloud.php:1264
+#: includes/class-cartlum-cloud.php:1321
 msgid "not yet"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1289
+#: includes/class-cartlum-cloud.php:1346
 msgid "Connect to Cartlum Cloud"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1291
+#: includes/class-cartlum-cloud.php:1348
 msgid "In your Cartlum Cloud panel, open Online orders → WooCommerce and press “Make a connection code”."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1292
+#: includes/class-cartlum-cloud.php:1349
 msgid "Paste the code here and press Connect."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1298
+#: includes/class-cartlum-cloud.php:1355
 msgid "Connect"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1300
+#: includes/class-cartlum-cloud.php:1357
 msgid "After you connect, this store sends its orders (customer name, phone, address and products) and its product list to your Cartlum Cloud business. Nothing is sent before."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1308
+#: includes/class-cartlum-cloud.php:1365
 msgid "Connected to Cartlum Cloud"
 msgstr ""
 
 #. translators: %s: Cartlum Cloud address
-#: includes/class-cartlum-cloud.php:1312
+#: includes/class-cartlum-cloud.php:1369
 #, php-format
 msgid "Orders go to %s."
 msgstr ""
 
 #. translators: %s: location name
-#: includes/class-cartlum-cloud.php:1316
+#: includes/class-cartlum-cloud.php:1373
 #, php-format
 msgid "Stock is taken from: %s."
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1321
+#: includes/class-cartlum-cloud.php:1378
 msgid "Taking orders is switched off in Cartlum Cloud: orders are not added there until it is switched on again."
 msgstr ""
 
 #. translators: 1: order number, 2: time ago
-#: includes/class-cartlum-cloud.php:1327
+#: includes/class-cartlum-cloud.php:1384
 #, php-format
 msgid "Last order sent: #%1$s, %2$s."
 msgstr ""
 
 #. translators: 1: order number, 2: time ago
-#: includes/class-cartlum-cloud.php:1327
+#: includes/class-cartlum-cloud.php:1384
 msgid "No order sent yet."
 msgstr ""
 
 #. translators: %d: number of orders
-#: includes/class-cartlum-cloud.php:1333
+#: includes/class-cartlum-cloud.php:1390
 #, php-format
 msgid "%d order waiting to be sent."
 msgid_plural "%d orders waiting to be sent."
@@ -3844,38 +3844,38 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s: time ago
-#: includes/class-cartlum-cloud.php:1339
+#: includes/class-cartlum-cloud.php:1396
 #, php-format
 msgid "Products last sent: %s."
 msgstr ""
 
 #. translators: %s: time ago
-#: includes/class-cartlum-cloud.php:1345
+#: includes/class-cartlum-cloud.php:1402
 #, php-format
 msgid "Last check with Cartlum Cloud (every 5 minutes: missed orders, statuses set there, stock): %s."
 msgstr ""
 
 #. translators: %s: problem
-#: includes/class-cartlum-cloud.php:1353
+#: includes/class-cartlum-cloud.php:1410
 #, php-format
 msgid "The last check failed: %s"
 msgstr ""
 
 #. translators: %s: problem
-#: includes/class-cartlum-cloud.php:1361
+#: includes/class-cartlum-cloud.php:1418
 #, php-format
 msgid "Last problem: %s"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1367
+#: includes/class-cartlum-cloud.php:1424
 msgid "Test connection"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1368
+#: includes/class-cartlum-cloud.php:1425
 msgid "Send products again"
 msgstr ""
 
-#: includes/class-cartlum-cloud.php:1369
+#: includes/class-cartlum-cloud.php:1426
 msgid "Disconnect"
 msgstr ""
 
@@ -4211,29 +4211,29 @@ msgid "Log in"
 msgstr ""
 
 #: includes/class-cartlum-phone-login.php:108
-#: includes/class-cartlum-protection.php:585
+#: includes/class-cartlum-protection.php:605
 msgid "Send a new code"
 msgstr ""
 
 #. translators: %d: seconds
 #: includes/class-cartlum-phone-login.php:110
-#: includes/class-cartlum-protection.php:587
+#: includes/class-cartlum-protection.php:607
 #, php-format
 msgid "Send a new code (%d)"
 msgstr ""
 
 #: includes/class-cartlum-phone-login.php:111
-#: includes/class-cartlum-protection.php:588
+#: includes/class-cartlum-protection.php:608
 msgid "Please wait…"
 msgstr ""
 
 #: includes/class-cartlum-phone-login.php:112
-#: includes/class-cartlum-protection.php:589
+#: includes/class-cartlum-protection.php:609
 msgid "Could not reach the store. Check your connection and try again."
 msgstr ""
 
 #: includes/class-cartlum-phone-login.php:135
-#: includes/class-cartlum-protection.php:495
+#: includes/class-cartlum-protection.php:515
 msgid "This page has expired. Please reload it and try again."
 msgstr ""
 
@@ -4243,7 +4243,7 @@ msgstr ""
 
 #. translators: %s: phone number
 #: includes/class-cartlum-phone-login.php:157
-#: includes/class-cartlum-protection.php:524
+#: includes/class-cartlum-protection.php:544
 #, php-format
 msgid "We sent a 6-digit code to %s."
 msgstr ""
@@ -4412,79 +4412,79 @@ msgstr ""
 msgid "Pre-order"
 msgstr ""
 
-#: includes/class-cartlum-protection.php:73
+#: includes/class-cartlum-protection.php:90
 msgid "We cannot take this order online. Please call us to order."
 msgstr ""
 
 #. translators: %s: order number
-#: includes/class-cartlum-protection.php:83
+#: includes/class-cartlum-protection.php:103
 #, php-format
 msgid "You placed order #%s a few minutes ago. To change it or add to it, please call us instead of ordering again."
 msgstr ""
 
-#: includes/class-cartlum-protection.php:90
+#: includes/class-cartlum-protection.php:110
 msgid "This number has reached today’s online order limit. Please call us to order."
 msgstr ""
 
-#: includes/class-cartlum-protection.php:96
+#: includes/class-cartlum-protection.php:116
 msgid "Too many orders from this connection today. Please call us to order."
 msgstr ""
 
-#: includes/class-cartlum-protection.php:416
+#: includes/class-cartlum-protection.php:436
 msgid "Leave this empty"
 msgstr ""
 
-#: includes/class-cartlum-protection.php:429
+#: includes/class-cartlum-protection.php:449
 msgid "Your order could not be placed. Please try again."
 msgstr ""
 
-#: includes/class-cartlum-protection.php:446
+#: includes/class-cartlum-protection.php:466
 msgid "Please confirm your mobile number with the code we send by SMS."
 msgstr ""
 
-#: includes/class-cartlum-protection.php:513
+#: includes/class-cartlum-protection.php:533
 msgid "No code is needed for this order. Please place it again."
 msgstr ""
 
-#: includes/class-cartlum-protection.php:516
+#: includes/class-cartlum-protection.php:536
 msgid "{code} is your {store} order code. It expires in 10 minutes."
 msgstr ""
 
-#: includes/class-cartlum-protection.php:561
+#: includes/class-cartlum-protection.php:581
 msgid "Cartlum: the customer confirmed this phone number with an SMS code."
 msgstr ""
 
-#: includes/class-cartlum-protection.php:582
+#: includes/class-cartlum-protection.php:602
 msgid "Confirm your mobile number"
 msgstr ""
 
-#: includes/class-cartlum-protection.php:583
+#: includes/class-cartlum-protection.php:603
 #: templates/myaccount/form-login.php:27
 msgid "6-digit code"
 msgstr ""
 
-#: includes/class-cartlum-protection.php:584
+#: includes/class-cartlum-protection.php:604
 msgid "Confirm and place order"
 msgstr ""
 
-#: includes/class-cartlum-protection.php:752
+#: includes/class-cartlum-protection.php:772
 msgid "Good customer"
 msgstr ""
 
-#: includes/class-cartlum-protection.php:753
+#: includes/class-cartlum-protection.php:773
 msgid "New number"
 msgstr ""
 
-#: includes/class-cartlum-protection.php:754
+#: includes/class-cartlum-protection.php:774
 msgid "Often cancels"
 msgstr ""
 
-#: includes/class-cartlum-protection.php:755
+#: includes/class-cartlum-protection.php:775
 msgid "Blocked"
 msgstr ""
 
 #. translators: 1: cancelled orders, 2: all earlier orders
-#: includes/class-cartlum-protection.php:775
+#: includes/class-cartlum-protection.php:795
 #, php-format
 msgid "Cartlum: this number cancelled %1$d of its %2$d earlier orders. Consider calling to confirm before shipping."
 msgstr ""
