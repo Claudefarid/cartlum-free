@@ -197,3 +197,27 @@
 	font-size: 13px;
 	white-space: nowrap;
 }
+
+/* My Account → Track order: one tracker per recent order. */
+.clx-trackpage__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 4px 12px;
+	margin: 0 0 8px;
+	font-size: 15px;
+}
+
+.clx-trackpage__head a {
+	font-weight: 600;
+}
+
+.clx-trackpage__head span {
+	color: #5e5e5e;
+	font-size: 14px;
+}
+
+.clx-trackpage__empty a {
+	margin-left: 4px;
+}

@@ -39,6 +39,7 @@ require_once CARTLUM_DIR . 'includes/class-cartlum-cart-page.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-thankyou.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-product-buttons.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-swatches.php';
+require_once CARTLUM_DIR . 'includes/class-cartlum-product-media.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-reorder.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-ai-shop.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-phone-login.php';
@@ -51,6 +52,7 @@ require_once CARTLUM_DIR . 'includes/class-cartlum-popup.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-webhooks.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-speed.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-usage.php';
+require_once CARTLUM_DIR . 'includes/class-cartlum-cloud.php';
 
 /**
  * Cartlum.
@@ -125,11 +127,13 @@ final class Cartlum {
 		Cartlum_Thankyou::init();
 		Cartlum_Product_Buttons::init();
 		Cartlum_Swatches::init();
+		Cartlum_Product_Media::init();
 		Cartlum_Reorder::init();
 		Cartlum_AI_Shop::init();
 		Cartlum_Phone_Login::init();
 		Cartlum_Order_Tracking::init();
 		Cartlum_Order_SMS::init();
+		Cartlum_SMS::init();
 		Cartlum_Reviews::init();
 		Cartlum_Protection::init();
 		Cartlum_Popup::init();
@@ -137,6 +141,7 @@ final class Cartlum {
 		Cartlum_Speed::init();
 		Cartlum_Coupons::init();
 		Cartlum_Usage::init();
+		Cartlum_Cloud::init();
 
 		if ( is_admin() ) {
 			require_once CARTLUM_DIR . 'includes/admin/class-cartlum-admin.php';
@@ -164,6 +169,7 @@ final class Cartlum {
 			add_action( 'admin_post_cartlum_email_preview', array( 'Cartlum_Email', 'preview' ) );
 			add_action( 'cartlum_settings_after_fields', array( 'Cartlum_Webhooks', 'settings_extra' ) );
 			add_action( 'admin_post_cartlum_webhook_test', array( 'Cartlum_Webhooks', 'test' ) );
+			Cartlum_Cloud::admin_init();
 		}
 
 		/**

@@ -1,0 +1,7 @@
+/* A product's video as a gallery slide, and the pre-order line under the price. */
+.cartlum-video-slide .cartlum-video { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; overflow: hidden; }
+.cartlum-video-slide .cartlum-video.is-tall { aspect-ratio: 9 / 16; max-height: 80vh; margin: 0 auto; }
+.cartlum-video-slide .cartlum-video iframe,
+.cartlum-video-slide .cartlum-video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.cartlum-preorder { display: inline-block; margin: 4px 0 14px; padding: 6px 12px; border-radius: 999px; background: #fff3eb; color: #8a3108; font-size: 14px; font-weight: 600; line-height: 1.4; }
+.cartlum-preorder[hidden] { display: none; }

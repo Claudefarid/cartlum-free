@@ -18,6 +18,7 @@ $wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}cartlum_carts" ); // phpcs:ig
 delete_option( 'cartlum_settings' );
 delete_option( 'cartlum_db_version' );
 delete_option( 'cartlum_optouts' );
+delete_option( 'cartlum_track_rules' );
 if ( function_exists( 'as_unschedule_all_actions' ) ) {
 	as_unschedule_all_actions( '', array(), 'cartlum' );
 }

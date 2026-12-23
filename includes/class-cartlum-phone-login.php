@@ -92,10 +92,6 @@ class Cartlum_Phone_Login {
 		wp_enqueue_style( 'cartlum-account', CARTLUM_URL . 'assets/css/account.css', array(), CARTLUM_VERSION );
 		wp_add_inline_style( 'cartlum-account', Cartlum_Checkout::accent_css( '.clx-login,.clx-account' ) );
 		if ( is_user_logged_in() ) {
-			// On phones the menu is a row that scrolls sideways: bring the open page's pill into view.
-			wp_register_script( 'cartlum-account-nav', false, array(), CARTLUM_VERSION, true );
-			wp_enqueue_script( 'cartlum-account-nav' );
-			wp_add_inline_script( 'cartlum-account-nav', '(function(){var a=document.querySelector(".clx-account .woocommerce-MyAccount-navigation li.is-active");if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth){a.parentNode.scrollLeft=a.offsetLeft-a.parentNode.offsetLeft-16;}})();' );
 			return;
 		}
 		wp_enqueue_script( 'cartlum-phone-login', CARTLUM_URL . 'assets/js/phone-login.js', array(), CARTLUM_VERSION, true );
@@ -171,7 +167,9 @@ class Cartlum_Phone_Login {
 		$phone = self::posted_phone();
 		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- verified in check_nonce().
 		$code   = isset( $_POST['code'] ) ? sanitize_text_field( wp_unslash( $_POST['code'] ) ) : '';
-		$result = Cartlum_OTP::verify( $phone, $code );
+		// Checked but not used up yet: if the number is refused below, the same code must still give
+		// the same answer, not "expired" (the form submits by itself at six digits, so a second tap is common).
+		$result = Cartlum_OTP::verify( $phone, $code, false );
 		if ( is_wp_error( $result ) ) {
 			wp_send_json_error( array( 'message' => $result->get_error_message() ) );
 		}
@@ -186,6 +184,7 @@ class Cartlum_Phone_Login {
 				wp_send_json_error( array( 'message' => __( 'Your account could not be created. Please contact the store.', 'cartlum' ) ) );
 			}
 		}
+		Cartlum_OTP::use_up( $phone );
 
 		self::claim_orders( $user->ID, $phone );
 		wp_set_current_user( $user->ID );

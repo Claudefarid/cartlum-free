@@ -76,6 +76,8 @@ class Cartlum_Settings {
 			'call_button_text'      => '',      // Empty = "Call to order", translated.
 			'product_button_color'  => '',      // Empty = the theme's Add to cart style.
 			'swatches'              => 'no',    // Option buttons instead of drop-downs.
+			'preorder_days_inside'  => 1,       // Pre-order line: ship day + these days (inside the home district) …
+			'preorder_days_outside' => 3,       // … to ship day + these (outside).
 
 			// Cart page.
 			'cart_after_add'        => '',      // ''= as WooCommerce is set|stay|cart|checkout.

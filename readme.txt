@@ -2,9 +2,9 @@
 Contributors: swadhinai
 Tags: abandoned cart, fake order, cash on delivery, order sms, automation
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.44.0
+Stable tag: 0.45.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -71,6 +71,8 @@ Cartlum sends messages only through services you choose and configure. Nothing i
 * **WhatsApp** — WhatsApp buttons open https://wa.me/ in the person's own browser or app: for staff, with the customer's number and a message filled in; for shoppers (the optional product page button), with the store's number and the product they are looking at. The site itself sends nothing to WhatsApp. Terms: https://www.whatsapp.com/legal/terms-of-service · Privacy: https://www.whatsapp.com/legal/privacy-policy
 
 * **Webhooks** — when you enter a webhook URL, the cart's details (customer name, phone, email, products, total and cart link) are sent to that address for the events you tick, under the terms of the service that address belongs to.
+* **Cartlum Cloud (only if you connect)** — when you paste a connection code from your own Cartlum Cloud business under Cartlum → Cartlum Cloud, each new or changed order (order number and status, customer name, phone, address, note, products, prices, delivery charge, discount and what was paid online) your product list (names, SKUs, prices and stock), and each abandoned cart that has a phone number (cart number and status, name, phone, products, prices and total, when it was started) are sent to the Cartlum Cloud address in that code, so your team can confirm and send the orders there. Every 5 minutes the store also sends the numbers and statuses of its orders changed in the last 2 days and asks Cartlum Cloud what changed there, then writes those order statuses (with an order note), the calls your team logged on abandoned carts there (which stop that cart's automatic reminders once someone was reached) and, if you switch it on in Cartlum Cloud, the stock of linked products. When Cartlum Cloud runs your products, it also sends their prices, names, descriptions, videos, pre-order dates and delivery days, and products made there are created on the store; their photos are downloaded from the Cartlum Cloud address. Nothing is sent before you connect; press Disconnect to stop. Privacy: https://cartlum.com/privacy-policy/
+* **Product videos (only if you add one)** — a product with a YouTube, Vimeo or Facebook video link shows that video in an embedded player loaded from youtube-nocookie.com, player.vimeo.com or facebook.com when a shopper opens the product page; the player is that service's own, under its terms (YouTube: https://www.youtube.com/t/terms · Vimeo: https://vimeo.com/terms · Facebook: https://www.facebook.com/terms.php). An MP4 file plays from the address you give.
 
 Cart details are stored in your own WordPress database and are deleted automatically after the period you set (90 days by default).
 
@@ -116,6 +118,15 @@ It can, for stores that only used CartFlows for a shorter checkout. CartFlows' g
 6. Integrations: every connected service with its status.
 
 == Changelog ==
+
+= 0.45.0 =
+* Product video: add a YouTube, Facebook or Vimeo link, or an MP4 file, on a product's edit screen (General tab). It shows as the second picture of the product's photos.
+* Pre-orders: mark a product as shipping from a date, or some days after the order. Its page shows "Pre-order · probable delivery 28–30 Dec" under the price, it can be ordered when out of stock, and it shows "Pre-order" instead of "Out of stock". Set the delivery days inside and outside your district under Checkout → Buy now & buttons.
+* My Account → Track order (with Order tracking on): the customer's orders of the last 30 days on one page, the ones still on their way first.
+* On phones, the My Account menu wraps onto lines instead of scrolling sideways.
+* Phone login: after a refused number, tapping again gives the same answer instead of "code expired".
+* SMS balance alert: when your SMS provider refuses messages because the balance is empty, Cartlum emails the site admin (at most once a day) and shows a red notice in WordPress admin until an SMS goes out again.
+* Cartlum Cloud connector (Cartlum → Cartlum Cloud): connect your store to your Cartlum Cloud business with the code from the Cloud panel. Orders, products and abandoned carts go to the Cloud in the background; statuses, stock, prices, calls and Steadfast tracking set in the Cloud come back to the store, and the Cloud can create and update products.
 
 = 0.44.0 =
 * New SMS gateway for Bangladesh: Zend SMS (Integrations → SMS). Enter your API key and an approved sender ID.

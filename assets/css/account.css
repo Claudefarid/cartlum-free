@@ -621,7 +621,7 @@
 	font-size: 13px;
 }
 
-/* Tablets and phones: the menu becomes a row of pills above the page. */
+/* Tablets and phones: the menu becomes pills above the page, wrapped from the left. */
 @media (max-width: 768px) {
 	.clx-account .woocommerce:has(> .woocommerce-MyAccount-navigation) {
 		padding: 16px 16px 40px;
@@ -637,20 +637,17 @@
 		margin: 0 0 20px;
 	}
 
+	/* Every item in view, wrapped onto as many lines as needed, starting from the left. */
 	.clx-account .woocommerce-MyAccount-navigation ul {
 		display: flex;
+		flex-wrap: wrap;
+		justify-content: flex-start;
 		gap: 8px;
-		padding: 0 0 4px;
+		padding: 0;
 		border: 0;
 		border-radius: 0;
 		background: none;
-		overflow-x: auto;
-		scrollbar-width: none;
-		-webkit-overflow-scrolling: touch;
-	}
-
-	.clx-account .woocommerce-MyAccount-navigation ul::-webkit-scrollbar {
-		display: none;
+		text-align: left;
 	}
 
 	.clx-account .woocommerce-MyAccount-navigation ul li.woocommerce-MyAccount-navigation-link {

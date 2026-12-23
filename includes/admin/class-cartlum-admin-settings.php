@@ -58,6 +58,7 @@ class Cartlum_Admin_Settings {
 			'email'          => __( 'Email', 'cartlum' ),
 			'coupons'        => __( 'Coupons', 'cartlum' ),
 			'webhooks'       => __( 'Webhooks', 'cartlum' ),
+			'cloud'          => 'Cartlum Cloud',
 			'privacy'        => __( 'Privacy', 'cartlum' ),
 			// Tabs made of fields from other tabs (see field_homes()).
 			'capture'        => __( 'Capture', 'cartlum' ),
@@ -111,6 +112,12 @@ class Cartlum_Admin_Settings {
 				'label' => __( 'Fake Orders', 'cartlum' ),
 				'tabs'  => array( 'protection', 'courier', 'network' ),
 				'view'  => __( 'Risky orders', 'cartlum' ),
+			),
+			// The connection to the owner's Cartlum Cloud business.
+			'cartlum-cloud'        => array(
+				'label' => 'Cartlum Cloud',
+				'tabs'  => array( 'cloud' ),
+				'view'  => '',
 			),
 			'cartlum-customers'    => array(
 				'label' => __( 'Customers', 'cartlum' ),
@@ -447,6 +454,7 @@ class Cartlum_Admin_Settings {
 			'int_elevenlabs' => __( 'ElevenLabs and your phone line, for AI calls.', 'cartlum' ),
 			'int_ai'         => __( 'The AI service that writes message drafts.', 'cartlum' ),
 			'webhooks'       => __( 'Send cart events to Zapier, Make, Pabbly or your own system.', 'cartlum' ),
+			'cloud'          => __( 'Send your orders and products to your Cartlum Cloud business, where your team confirms, sends and closes them.', 'cartlum' ),
 			'general'        => __( 'Basics for your store.', 'cartlum' ),
 			'speed'          => __( 'Make shop pages load faster on phones.', 'cartlum' ),
 			'privacy'        => __( 'How long Cartlum keeps cart data.', 'cartlum' ),
@@ -851,6 +859,19 @@ class Cartlum_Admin_Settings {
 						'label' => __( 'Option buttons', 'cartlum' ),
 						'type'  => 'checkbox',
 						'help'  => __( 'Colours, sizes and other options of a product as buttons instead of drop-down lists, so customers see every choice at once. Choices that are not available are crossed out. Leave this off if your theme already shows its own swatches.', 'cartlum' ),
+					),
+					'preorder_days_inside'  => array(
+						'label' => __( 'Pre-order: delivery days inside your district', 'cartlum' ),
+						'type'  => 'number',
+						'min'   => 0,
+						'max'   => 30,
+						'help'  => __( 'A pre-order product (set on the product’s edit screen, under Cartlum) shows “Pre-order · probable delivery 28–30 Dec” under its price: the day it ships plus these days, inside your district for the first date and outside for the second. With Cartlum Cloud owning your store, the Cloud sets these.', 'cartlum' ),
+					),
+					'preorder_days_outside' => array(
+						'label' => __( 'Pre-order: delivery days outside your district', 'cartlum' ),
+						'type'  => 'number',
+						'min'   => 0,
+						'max'   => 30,
 					),
 				);
 

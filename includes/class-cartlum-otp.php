@@ -136,13 +136,16 @@ class Cartlum_OTP {
 	}
 
 	/**
-	 * Checks a code. A right code is used up.
+	 * Checks a code. A right code is used up, unless $use_up is false: then the caller uses it up
+	 * with use_up() once it has done what the code was for, so a refusal after the check (such as
+	 * a staff number) does not leave the customer with a dead code.
 	 *
-	 * @param string $phone Normalized mobile number.
-	 * @param string $code  Code as typed (Bangla digits are fine).
+	 * @param string $phone  Normalized mobile number.
+	 * @param string $code   Code as typed (Bangla digits are fine).
+	 * @param bool   $use_up Use a right code up now.
 	 * @return true|WP_Error
 	 */
-	public static function verify( $phone, $code ) {
+	public static function verify( $phone, $code, $use_up = true ) {
 		$code = preg_replace( '/\D/', '', Cartlum_Phone::to_ascii_digits( (string) $code ) );
 		$key  = '' !== $phone ? self::key( 'code', $phone ) : '';
 		$rec  = $key ? get_transient( $key ) : false;
@@ -162,7 +165,18 @@ class Cartlum_OTP {
 				sprintf( _n( 'That code is not right. %d try left.', 'That code is not right. %d tries left.', self::MAX_TRIES - $rec['tries'], 'cartlum' ), self::MAX_TRIES - $rec['tries'] )
 			);
 		}
-		delete_transient( $key ); // Single use.
+		if ( $use_up ) {
+			delete_transient( $key ); // Single use.
+		}
 		return true;
+	}
+
+	/**
+	 * Throws away the number's code, after a right code was used.
+	 *
+	 * @param string $phone Normalized mobile number.
+	 */
+	public static function use_up( $phone ) {
+		delete_transient( self::key( 'code', $phone ) );
 	}
 }

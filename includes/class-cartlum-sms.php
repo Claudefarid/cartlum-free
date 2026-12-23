@@ -20,6 +20,11 @@ class Cartlum_SMS {
 	public static $unconfirmed = false;
 
 	/**
+	 * Option holding the empty-balance alert while it lasts: since, failed, error, gateway, mailed.
+	 */
+	const EMPTY_OPTION = 'cartlum_sms_empty';
+
+	/**
 	 * Available gateways, id => instance.
 	 *
 	 * @return Cartlum_SMS_Gateway[]
@@ -121,9 +126,120 @@ class Cartlum_SMS {
 		// sent twice); callers can say it was not confirmed. A failed connection is still an error.
 		if ( is_wp_error( $result ) && preg_match( '/Operation timed out after \d+ milliseconds with \d+ (out of \d+ )?bytes received/i', $result->get_error_message() ) ) {
 			self::$unconfirmed = true;
-			return true;
+			$result            = true;
 		}
+		self::watch_balance( $result );
 		return $result;
+	}
+
+	/**
+	 * Hooks for the empty-balance alert.
+	 */
+	public static function init() {
+		add_action( 'cartlum_sms_empty_mail', array( __CLASS__, 'empty_mail' ) );
+		add_action( 'admin_notices', array( __CLASS__, 'empty_notice' ) );
+	}
+
+	/**
+	 * Notices an empty SMS balance. The first refusal that says so starts the alert (an email to
+	 * the site's admin, at most once a day while it lasts, and a notice in WordPress admin); the
+	 * next SMS that goes out ends it. An SMS cannot carry this alert, since none go out.
+	 *
+	 * @param true|WP_Error $result The gateway's answer.
+	 */
+	private static function watch_balance( $result ) {
+		$state = get_option( self::EMPTY_OPTION );
+		if ( true === $result ) {
+			if ( $state ) {
+				delete_option( self::EMPTY_OPTION );
+			}
+			return;
+		}
+		// Each provider says it its own way: "Insufficient balance", "not enough balance", ...
+		if ( ! is_wp_error( $result ) || ! preg_match( '/balance|insufficient (fund|credit)|recharge/i', $result->get_error_message() ) ) {
+			return;
+		}
+		$state            = is_array( $state ) ? $state : array(
+			'since'  => time(),
+			'failed' => 0,
+			'mailed' => 0,
+		);
+		$state['failed']  = (int) $state['failed'] + 1;
+		$state['error']   = substr( $result->get_error_message(), 0, 200 );
+		$state['gateway'] = (string) Cartlum_Settings::get( 'sms_gateway' );
+		$mail             = time() - (int) $state['mailed'] >= DAY_IN_SECONDS;
+		if ( $mail ) {
+			$state['mailed'] = time();
+		}
+		update_option( self::EMPTY_OPTION, $state, false );
+		if ( $mail ) {
+			// In the background: login codes are sent while the customer waits.
+			if ( function_exists( 'as_enqueue_async_action' ) ) {
+				as_enqueue_async_action( 'cartlum_sms_empty_mail', array(), 'cartlum' );
+			} else {
+				self::empty_mail();
+			}
+		}
+	}
+
+	/**
+	 * The empty-balance alert's words: the gateway's answer and how many SMS failed since when.
+	 *
+	 * @param array $state The alert.
+	 * @return string
+	 */
+	private static function empty_words( array $state ) {
+		$gateways = self::gateways();
+		$name     = isset( $gateways[ $state['gateway'] ] ) ? $gateways[ $state['gateway'] ]->label() : $state['gateway'];
+		$since    = wp_date( get_option( 'date_format' ) . ' ' . get_option( 'time_format' ), (int) $state['since'] );
+		return sprintf(
+			/* translators: 1: number of SMS, 2: date and time, 3: SMS gateway name, 4: the gateway's answer */
+			_n( '%1$d SMS has failed since %2$s. %3$s answered: %4$s', '%1$d SMS have failed since %2$s. %3$s answered: %4$s', (int) $state['failed'], 'cartlum' ),
+			(int) $state['failed'],
+			$since,
+			$name,
+			$state['error']
+		);
+	}
+
+	/**
+	 * Emails the site's admin that SMS are not going out.
+	 */
+	public static function empty_mail() {
+		$state = get_option( self::EMPTY_OPTION );
+		if ( ! is_array( $state ) ) {
+			return; // An SMS went out since.
+		}
+		$lines = array(
+			__( 'Order messages, login codes and reminders are not reaching your customers or your staff, because your SMS balance is empty.', 'cartlum' ),
+			self::empty_words( $state ),
+			__( 'Recharge your SMS account, then send a test SMS from Cartlum:', 'cartlum' ),
+			admin_url( 'admin.php?page=cartlum-integrations&tab=int_sms' ),
+			__( 'If SMS still fail, Cartlum emails you again after a day. It stops as soon as an SMS goes out.', 'cartlum' ),
+		);
+		wp_mail(
+			get_option( 'admin_email' ),
+			/* translators: %s: site name */
+			sprintf( __( '[%s] SMS are not going out: the SMS balance is empty', 'cartlum' ), wp_specialchars_decode( get_bloginfo( 'name' ), ENT_QUOTES ) ),
+			implode( "\n\n", $lines )
+		);
+	}
+
+	/**
+	 * The notice in WordPress admin while SMS fail for an empty balance.
+	 */
+	public static function empty_notice() {
+		$state = get_option( self::EMPTY_OPTION );
+		if ( ! is_array( $state ) || ! current_user_can( 'manage_woocommerce' ) ) {
+			return;
+		}
+		printf(
+			'<div class="notice notice-error" data-cartlum-sms-empty><p><strong>%1$s</strong> %2$s <a href="%3$s">%4$s</a></p></div>',
+			esc_html__( 'Cartlum: SMS are not going out, the SMS balance is empty.', 'cartlum' ),
+			esc_html( self::empty_words( $state ) ),
+			esc_url( admin_url( 'admin.php?page=cartlum-integrations&tab=int_sms' ) ),
+			esc_html__( 'Recharge, then send a test SMS', 'cartlum' )
+		);
 	}
 }
 

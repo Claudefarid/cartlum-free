@@ -2,7 +2,7 @@
 /**
  * Order tracking in My Account: a progress bar (placed, processing, with the courier, delivered)
  * and the courier's consignment and status on each order's page, with the parcel's steps when the
- * courier details include them.
+ * courier details include them; My Account → Track order shows the recent orders' trackers together.
  *
  * Steadfast is read out of the box; other couriers can supply their details through the
  * cartlum_order_courier filter.
@@ -22,10 +22,113 @@ class Cartlum_Order_Tracking {
 	 */
 	public static function init() {
 		if ( 'yes' !== Cartlum_Settings::get( 'order_tracking' ) ) {
+			// Switched on again later, the Track order address needs its rewrite rule again.
+			if ( get_option( 'cartlum_track_rules' ) ) {
+				delete_option( 'cartlum_track_rules' );
+			}
 			return;
 		}
 		add_action( 'woocommerce_view_order', array( __CLASS__, 'output' ), 5 );
 		add_action( 'wp_enqueue_scripts', array( __CLASS__, 'assets' ) );
+		// My Account → Track order: every recent order's tracker on one page.
+		add_filter( 'woocommerce_get_query_vars', array( __CLASS__, 'query_vars' ) );
+		add_action( 'init', array( __CLASS__, 'flush_once' ), 99 );
+		add_filter( 'woocommerce_account_menu_items', array( __CLASS__, 'menu' ) );
+		add_filter( 'woocommerce_endpoint_track-order_title', array( __CLASS__, 'title' ) );
+		add_action( 'woocommerce_account_track-order_endpoint', array( __CLASS__, 'page' ) );
+	}
+
+	/**
+	 * The Track order address in My Account.
+	 *
+	 * @param array $vars WooCommerce's account query vars.
+	 * @return array
+	 */
+	public static function query_vars( $vars ) {
+		$vars['track-order'] = 'track-order';
+		return $vars;
+	}
+
+	/**
+	 * New endpoints need the rewrite rules rebuilt once, after WooCommerce added them.
+	 */
+	public static function flush_once() {
+		if ( ! get_option( 'cartlum_track_rules' ) ) {
+			flush_rewrite_rules( false );
+			update_option( 'cartlum_track_rules', 1 );
+		}
+	}
+
+	/**
+	 * Track order in the My Account menu, after Orders.
+	 *
+	 * @param array $items Menu items.
+	 * @return array
+	 */
+	public static function menu( $items ) {
+		$out = array();
+		foreach ( $items as $key => $label ) {
+			$out[ $key ] = $label;
+			if ( 'orders' === $key ) {
+				$out['track-order'] = __( 'Track order', 'cartlum' );
+			}
+		}
+		if ( ! isset( $out['track-order'] ) ) {
+			$out = array_slice( $out, 0, 1, true ) + array( 'track-order' => __( 'Track order', 'cartlum' ) ) + array_slice( $out, 1, null, true );
+		}
+		return $out;
+	}
+
+	/**
+	 * The Track order page's title.
+	 *
+	 * @return string
+	 */
+	public static function title() {
+		return __( 'Track order', 'cartlum' );
+	}
+
+	/**
+	 * My Account → Track order: the customer's orders of the last 30 days, the ones still on their
+	 * way first, each with its tracker.
+	 */
+	public static function page() {
+		$orders = wc_get_orders(
+			array(
+				'customer_id'  => get_current_user_id(),
+				'limit'        => 10,
+				'status'       => array_diff( array_keys( wc_get_order_statuses() ), array( 'wc-checkout-draft' ) ),
+				'date_created' => '>' . ( time() - 30 * DAY_IN_SECONDS ),
+				'orderby'      => 'date',
+				'order'        => 'DESC',
+			)
+		);
+		$open = array();
+		$done = array();
+		foreach ( $orders as $order ) {
+			$progress = self::progress( $order );
+			if ( $progress['stopped'] || end( $progress['steps'] )[1] ) {
+				$done[] = $order;
+			} else {
+				$open[] = $order;
+			}
+		}
+		$orders = array_merge( $open, $done );
+		if ( ! $orders ) {
+			echo '<p class="clx-trackpage__empty">' . esc_html__( 'No orders in the last 30 days.', 'cartlum' ) . ' <a href="' . esc_url( wc_get_account_endpoint_url( 'orders' ) ) . '">' . esc_html__( 'See all your orders', 'cartlum' ) . '</a></p>';
+			return;
+		}
+		foreach ( $orders as $order ) {
+			?>
+			<div class="clx-trackpage__order">
+				<p class="clx-trackpage__head">
+					<a href="<?php echo esc_url( $order->get_view_order_url() ); ?>"><?php /* translators: %s: order number */ echo esc_html( sprintf( __( 'Order #%s', 'cartlum' ), $order->get_order_number() ) ); ?></a>
+					<span><?php echo esc_html( wc_format_datetime( $order->get_date_created() ) ); ?> · <?php echo wp_kses_post( $order->get_formatted_order_total() ); ?></span>
+				</p>
+				<?php self::output( $order->get_id() ); ?>
+			</div>
+			<?php
+		}
 	}
 
 	/**
@@ -208,10 +311,10 @@ class Cartlum_Order_Tracking {
 	}
 
 	/**
-	 * Styles, on the order page only.
+	 * Styles, on the order page and Track order only.
 	 */
 	public static function assets() {
-		if ( ! function_exists( 'is_wc_endpoint_url' ) || ! is_wc_endpoint_url( 'view-order' ) ) {
+		if ( ! function_exists( 'is_wc_endpoint_url' ) || ! ( is_wc_endpoint_url( 'view-order' ) || is_wc_endpoint_url( 'track-order' ) ) ) {
 			return;
 		}
 		wp_enqueue_style( 'cartlum-tracking', CARTLUM_URL . 'assets/css/tracking.css', array(), CARTLUM_VERSION );
