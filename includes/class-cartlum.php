@@ -42,6 +42,7 @@ require_once CARTLUM_DIR . 'includes/class-cartlum-swatches.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-product-media.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-reorder.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-ai-shop.php';
+require_once CARTLUM_DIR . 'includes/class-cartlum-feeds.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-phone-login.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-order-tracking.php';
 require_once CARTLUM_DIR . 'includes/class-cartlum-order-sms.php';
@@ -131,6 +132,7 @@ final class Cartlum {
 		Cartlum_Product_Media::init();
 		Cartlum_Reorder::init();
 		Cartlum_AI_Shop::init();
+		Cartlum_Feeds::init();
 		Cartlum_Phone_Login::init();
 		Cartlum_Order_Tracking::init();
 		Cartlum_Order_SMS::init();

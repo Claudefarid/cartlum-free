@@ -94,6 +94,7 @@ class Cartlum_Settings {
 
 			// Selling through AI assistants.
 			'ai_shop_enabled'         => 'no',
+			'feeds_enabled'           => 'no',
 			'ai_shop_about'           => '',    // Empty = the site's tagline.
 			'ai_delivery_inside'      => '1-2',
 			'ai_delivery_outside'     => '3-5',

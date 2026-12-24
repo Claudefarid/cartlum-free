@@ -4,7 +4,7 @@ Tags: abandoned cart, fake order, cash on delivery, order sms, automation
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.47.0
+Stable tag: 0.48.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -120,6 +120,11 @@ It can, for stores that only used CartFlows for a shorter checkout. CartFlows' g
 6. Integrations: every connected service with its status.
 
 == Changelog ==
+
+= 0.48.0 =
+* Product feeds (Integrations → Product feeds, off by default): one address each for Facebook and Instagram, Google Merchant Center and TikTok catalogs, with every product's photo, price, sale price, stock, description, category and link. Each product keeps its own ID, the one the Facebook and TikTok pixels send, so catalog ads can match.
+* Health check on the same tab: how many products are in the feeds, which are left out and why (no photo, no price, hidden from the shop), and how many have no description or are out of stock.
+* Integrations: a Google Analytics card and tab, filled by Cartlum Pro 0.33 and later.
 
 = 0.47.0 =
 * Store funnel in Reports: product views, adds to cart, checkouts started, orders and sales for the last 7, 30 or 90 days, with the share that went on at each step and a daily trend. Each visitor counts once per product a day (a checkout once a day), also behind a page cache; your own team is never counted.

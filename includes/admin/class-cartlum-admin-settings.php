@@ -58,6 +58,7 @@ class Cartlum_Admin_Settings {
 			'email'          => __( 'Email', 'cartlum' ),
 			'coupons'        => __( 'Coupons', 'cartlum' ),
 			'webhooks'       => __( 'Webhooks', 'cartlum' ),
+			'feeds'          => __( 'Product feeds', 'cartlum' ),
 			'cloud'          => 'Cartlum Cloud',
 			'privacy'        => __( 'Privacy', 'cartlum' ),
 			// Tabs made of fields from other tabs (see field_homes()).
@@ -160,7 +161,7 @@ class Cartlum_Admin_Settings {
 			),
 			'cartlum-integrations' => array(
 				'label' => __( 'Integrations', 'cartlum' ),
-				'tabs'  => array( 'int_sms', 'int_steadfast', 'int_pathao', 'int_redx', 'int_paperfly', 'facebook', 'tiktok', 'int_fraudbd', 'int_whatsapp', 'int_elevenlabs', 'int_ai', 'webhooks' ),
+				'tabs'  => array( 'int_sms', 'int_steadfast', 'int_pathao', 'int_redx', 'int_paperfly', 'facebook', 'tiktok', 'ga4', 'feeds', 'int_fraudbd', 'int_whatsapp', 'int_elevenlabs', 'int_ai', 'webhooks' ),
 				'view'  => __( 'Overview', 'cartlum' ),
 			),
 			'cartlum-settings'     => array(
@@ -454,6 +455,7 @@ class Cartlum_Admin_Settings {
 			'int_elevenlabs' => __( 'ElevenLabs and your phone line, for AI calls.', 'cartlum' ),
 			'int_ai'         => __( 'The AI service that writes message drafts.', 'cartlum' ),
 			'webhooks'       => __( 'Send cart events to Zapier, Make, Pabbly or your own system.', 'cartlum' ),
+			'feeds'          => __( 'Your products as catalogs for Facebook and Instagram, Google Merchant Center and TikTok, for shop tabs and catalog ads.', 'cartlum' ),
 			'cloud'          => __( 'Send your orders and products to your Cartlum Cloud business, where your team confirms, sends and closes them.', 'cartlum' ),
 			'general'        => __( 'Basics for your store.', 'cartlum' ),
 			'speed'          => __( 'Make shop pages load faster on phones.', 'cartlum' ),
@@ -679,6 +681,15 @@ class Cartlum_Admin_Settings {
 						'label' => __( 'Thank-you message', 'cartlum' ),
 						'type'  => 'textarea',
 						'help'  => __( 'Shown under “Your order is confirmed”. {phone} becomes the customer’s number. Empty = “We have received your order and will contact you on {phone} about delivery.”', 'cartlum' ),
+					),
+				);
+
+			case 'feeds':
+				return array(
+					'feeds_enabled' => array(
+						'label' => __( 'Product feeds', 'cartlum' ),
+						'type'  => 'checkbox',
+						'help'  => __( 'Gives each catalog an address with all your products: photo, price, sale price, stock, description, category and link, one line per product. Each product keeps its own ID, the one the Facebook and TikTok pixels send, so catalog ads can show visitors the products they looked at. The catalog fetches the address by itself, so changes reach it at its next fetch.', 'cartlum' ),
 					),
 				);
 

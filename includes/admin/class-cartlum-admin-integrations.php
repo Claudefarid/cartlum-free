@@ -91,6 +91,22 @@ class Cartlum_Admin_Integrations {
 				'pro'    => true,
 				'status' => $filled( array( 'pro_tt_pixel' ) ) ? 'on' : 'off',
 			),
+			'ga4'        => array(
+				'name'   => 'Google Analytics',
+				'for'    => __( 'Purchases reported to Google Analytics from the server', 'cartlum' ),
+				'tab'    => 'ga4',
+				'color'  => '#e37400',
+				'pro'    => true,
+				'status' => $filled( array( 'pro_ga_id', 'pro_ga_secret' ) ) ? 'on' : 'off',
+			),
+			'feeds'      => array(
+				'name'   => __( 'Product feeds', 'cartlum' ),
+				'for'    => __( 'Your products in Facebook, Google and TikTok catalogs', 'cartlum' ),
+				'tab'    => 'feeds',
+				'color'  => '#0e7490',
+				'pro'    => false,
+				'status' => 'yes' === ( $s['feeds_enabled'] ?? '' ) ? 'on' : 'off',
+			),
 			'fraudbd'    => array(
 				'name'   => 'FraudBD',
 				'for'    => __( 'Each customer’s record at all couriers', 'cartlum' ),

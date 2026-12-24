@@ -245,7 +245,7 @@ class Cartlum_AI_Shop {
 	 * @param int    $words Most words.
 	 * @return string
 	 */
-	private static function text( $html, $words = 60 ) {
+	public static function text( $html, $words = 60 ) {
 		return wp_trim_words( trim( preg_replace( '/\s+/', ' ', wp_strip_all_tags( strip_shortcodes( (string) $html ) ) ) ), $words, '…' );
 	}
 
@@ -569,7 +569,7 @@ class Cartlum_AI_Shop {
 	 * @param WC_Product $product Product.
 	 * @return string
 	 */
-	private static function brand( $product ) {
+	public static function brand( $product ) {
 		$id    = $product->get_parent_id() ? $product->get_parent_id() : $product->get_id();
 		$terms = taxonomy_exists( 'product_brand' ) ? wc_get_product_terms( $id, 'product_brand' ) : array();
 		return $terms ? $terms[0]->name : wp_specialchars_decode( get_bloginfo( 'name' ), ENT_QUOTES );
@@ -581,7 +581,7 @@ class Cartlum_AI_Shop {
 	 * @param float $amount Amount.
 	 * @return string
 	 */
-	private static function money( $amount ) {
+	public static function money( $amount ) {
 		$currency = get_woocommerce_currency();
 		$places   = in_array( $currency, array( 'JPY', 'KRW', 'VND', 'CLP', 'ISK', 'UGX', 'XAF', 'XOF', 'PYG', 'RWF' ), true ) ? 0 : ( in_array( $currency, array( 'KWD', 'BHD', 'JOD', 'OMR', 'TND', 'IQD', 'LYD' ), true ) ? 3 : 2 );
 		return number_format( (float) $amount, $places, '.', '' ) . ' ' . $currency;
