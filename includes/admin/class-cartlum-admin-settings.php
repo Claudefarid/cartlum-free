@@ -636,6 +636,9 @@ class Cartlum_Admin_Settings {
 				if ( defined( 'CARTFLOWS_VER' ) ) {
 					$help .= ' ' . __( 'CartFlows is active: its global checkout is set aside for visitors who see this checkout. CartFlows funnel pages keep their own checkout.', 'cartlum' );
 				}
+				if ( defined( 'WFFN_VERSION' ) ) {
+					$help .= ' ' . __( 'FunnelKit is active: its store checkout is set aside for visitors who see this checkout. FunnelKit funnel checkout pages keep their own checkout.', 'cartlum' );
+				}
 				return array(
 					'checkout_enabled'     => array(
 						'label' => __( 'Use the phone-first checkout', 'cartlum' ),

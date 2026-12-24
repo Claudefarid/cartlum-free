@@ -4,7 +4,7 @@ Tags: abandoned cart, fake order, cash on delivery, order sms, automation
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.49.0
+Stable tag: 0.50.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -123,6 +123,11 @@ It can, for stores that only used CartFlows for a shorter checkout. CartFlows' g
 
 == Changelog ==
 
+= 0.50.0 =
+* Works with FunnelKit (Funnel Builder): when FunnelKit has a store checkout, the store's checkout page stays Cartlum's checkout instead of sending shoppers to FunnelKit's page. FunnelKit's own funnel checkout pages keep their own checkout, as CartFlows funnel pages already did.
+* Astra: the payment and order button section of Cartlum's checkout is full width again (Astra squeezed it into a narrow bordered column), and the district list shows its arrow.
+* Colour and size buttons on product pages: the option name now sits above its buttons on every theme (Twenty Twenty-Five showed it lower than the buttons, Hello Elementor drew grey table stripes behind them).
+
 = 0.49.0 =
 * Microsoft Clarity (Integrations → Microsoft Clarity): enter your project ID and Clarity records visits and draws heatmaps of every shop page, Cartlum's checkout included. Your own team's visits while logged in are left out.
 * Google Tag Manager (Integrations → Google Tag Manager): enter your container ID and it loads on every shop page, for everyone, so Preview works while you are logged in.
@@ -154,10 +159,5 @@ It can, for stores that only used CartFlows for a shorter checkout. CartFlows' g
 = 0.44.0 =
 * New SMS gateway for Bangladesh: Zend SMS (Integrations → SMS). Enter your API key and an approved sender ID.
 * With phone login on, the customer's My Account pages after logging in (menu, orders, addresses, account details) now have Cartlum's look instead of the theme's bare lists. On phones the menu is a row of buttons.
-
-= 0.43.0 =
-* Offers is a group of its own in the Cartlum menu, with a line for each part: Overview, Bundles, Quantity offers, Order bump, Upsells, Recommendations (Cartlum Pro) and Popup.
-* The Save-cart popup moved from Incomplete Orders to Offers → Popup. Incomplete Orders still has a Save-cart popup tab that opens it there, and old links go to the new place.
-* The Save-cart popup does not open on top of another popup.
 
 Older versions: see changelog.txt in the plugin folder.

@@ -415,6 +415,18 @@
 	padding: 28px 0 0;
 }
 
+/* The payment section keeps WooCommerce's id #order_review, which themes style as the right-hand
+column of their own checkout (Astra: floated, 40% wide, bordered, with two ids in its selector). */
+.clx-page form.clx #order_review#order_review {
+	float: none;
+	width: auto;
+	max-width: none;
+	border: 0;
+	padding: 28px 0 0;
+	background: none;
+	box-shadow: none;
+}
+
 .clx-page .clx-h {
 	margin: 0 0 14px;
 	padding: 0;
@@ -553,6 +565,7 @@
 .clx-page form.clx .select2-container .select2-selection--single {
 	height: 52px;
 	margin: 0;
+	padding: 0;
 	border: 1px solid var(--clx-field);
 	border-radius: var(--clx-radius);
 	background: #fff;
@@ -577,6 +590,12 @@
 	top: 1px;
 	right: 8px;
 	height: 50px;
+	transform: none;
+}
+
+/* Astra hides select2's arrow and draws its own, which the reset above removes. */
+.clx-page form.clx .select2-container .select2-selection--single .select2-selection__arrow b {
+	display: block;
 }
 
 .clx-page .select2-dropdown {
@@ -1219,7 +1238,8 @@
 		padding-bottom: 40px;
 	}
 
-	.clx-page .clx-section {
+	.clx-page .clx-section,
+	.clx-page form.clx #order_review#order_review {
 		padding-top: 36px;
 	}
 

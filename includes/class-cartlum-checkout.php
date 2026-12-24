@@ -32,17 +32,25 @@ class Cartlum_Checkout {
 	}
 
 	/**
-	 * Whether this request belongs to a CartFlows checkout step. Those keep CartFlows' own form;
-	 * Cartlum's checkout only replaces the store's checkout page.
+	 * Whether this request belongs to a CartFlows checkout step or a FunnelKit checkout page. Those
+	 * keep the builder's own form; Cartlum's checkout only replaces the store's checkout page.
 	 *
 	 * @return bool
 	 */
 	private static function in_cartflows() {
-		// phpcs:ignore WordPress.Security.NonceVerification -- only reads which page the request belongs to.
-		if ( ! empty( $_GET['wcf_checkout_id'] ) || ! empty( $_POST['_wcf_checkout_id'] ) ) {
+		// phpcs:disable WordPress.Security.NonceVerification -- only reads which page the request belongs to.
+		if ( ! empty( $_GET['wcf_checkout_id'] ) || ! empty( $_POST['_wcf_checkout_id'] ) || ! empty( $_REQUEST['_wfacp_post_id'] ) ) {
 			return true;
 		}
-		return did_action( 'wp' ) && is_singular( 'cartflows_step' );
+		// FunnelKit's live updates send the form as post_data, with its page id in it.
+		if ( isset( $_POST['post_data'] ) && false !== strpos( (string) wp_unslash( $_POST['post_data'] ), '_wfacp_post_id=' ) ) { // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- only searched, never used.
+			parse_str( (string) wp_unslash( $_POST['post_data'] ), $posted ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- only one id is read, as a number.
+			if ( ! empty( $posted['_wfacp_post_id'] ) && absint( $posted['_wfacp_post_id'] ) > 0 ) {
+				return true;
+			}
+		}
+		// phpcs:enable
+		return did_action( 'wp' ) && is_singular( array( 'cartflows_step', 'wfacp_checkout' ) );
 	}
 
 	/**
@@ -111,6 +119,9 @@ class Cartlum_Checkout {
 		// CartFlows' "global checkout" shows its own checkout on the store's checkout page; let the
 		// store's page through for visitors who get Cartlum's checkout. (CartFlows' own filter.)
 		add_filter( 'cartflows_allow_display_global_checkout', '__return_true' );
+		// FunnelKit's "store checkout" replaces the store's checkout page in the same way; no page id
+		// = no store checkout, for visitors who get Cartlum's. (FunnelKit's own filter.)
+		add_filter( 'wfacp_global_checkout_page_id', self::outside_cartflows( '__return_zero' ), 20 );
 	}
 
 	/**

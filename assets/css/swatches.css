@@ -11,6 +11,26 @@ select[data-cartlum-swatches] {
 	opacity: 0 !important;
 	pointer-events: none !important;
 }
+/* The option name sits above its buttons on every theme. Side by side, themes set the name's line
+height and the cell padding differently, so it stood lower than the buttons (Twenty Twenty-Five),
+and Hello Elementor drew its striped-table grey behind them. */
+table.variations tr:has(.cartlum-swatches),
+table.variations tr:has(.cartlum-swatches) > th,
+table.variations tr:has(.cartlum-swatches) > td {
+	display: block !important; /* WooCommerce's own table rules carry 5 classes. */
+	width: auto !important;
+	padding: 0 !important;
+	border: 0 !important;
+	background: transparent !important;
+	text-align: left;
+}
+table.variations tr:has(.cartlum-swatches) > th {
+	margin: 0 0 6px !important;
+	line-height: 1.4;
+}
+table.variations tr:has(.cartlum-swatches) + tr {
+	margin-top: 8px;
+}
 .cartlum-swatches {
 	display: flex;
 	flex-wrap: wrap;
