@@ -107,6 +107,22 @@ class Cartlum_Admin_Integrations {
 				'pro'    => false,
 				'status' => 'yes' === ( $s['feeds_enabled'] ?? '' ) ? 'on' : 'off',
 			),
+			'clarity'    => array(
+				'name'   => 'Microsoft Clarity',
+				'for'    => __( 'Recordings and heatmaps of real visits', 'cartlum' ),
+				'tab'    => 'clarity',
+				'color'  => '#5c2d91',
+				'pro'    => false,
+				'status' => '' !== Cartlum_Tags::clarity_id() ? 'on' : 'off',
+			),
+			'gtm'        => array(
+				'name'   => 'Google Tag Manager',
+				'for'    => __( 'Your tags on every page of the shop', 'cartlum' ),
+				'tab'    => 'gtm',
+				'color'  => '#246fdb',
+				'pro'    => false,
+				'status' => '' !== Cartlum_Tags::gtm_id() ? 'on' : 'off',
+			),
 			'fraudbd'    => array(
 				'name'   => 'FraudBD',
 				'for'    => __( 'Each customer’s record at all couriers', 'cartlum' ),

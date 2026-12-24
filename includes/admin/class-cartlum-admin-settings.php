@@ -59,6 +59,8 @@ class Cartlum_Admin_Settings {
 			'coupons'        => __( 'Coupons', 'cartlum' ),
 			'webhooks'       => __( 'Webhooks', 'cartlum' ),
 			'feeds'          => __( 'Product feeds', 'cartlum' ),
+			'clarity'        => 'Microsoft Clarity',
+			'gtm'            => 'Google Tag Manager',
 			'cloud'          => 'Cartlum Cloud',
 			'privacy'        => __( 'Privacy', 'cartlum' ),
 			// Tabs made of fields from other tabs (see field_homes()).
@@ -161,7 +163,7 @@ class Cartlum_Admin_Settings {
 			),
 			'cartlum-integrations' => array(
 				'label' => __( 'Integrations', 'cartlum' ),
-				'tabs'  => array( 'int_sms', 'int_steadfast', 'int_pathao', 'int_redx', 'int_paperfly', 'facebook', 'tiktok', 'ga4', 'feeds', 'int_fraudbd', 'int_whatsapp', 'int_elevenlabs', 'int_ai', 'webhooks' ),
+				'tabs'  => array( 'int_sms', 'int_steadfast', 'int_pathao', 'int_redx', 'int_paperfly', 'facebook', 'tiktok', 'ga4', 'feeds', 'clarity', 'gtm', 'int_fraudbd', 'int_whatsapp', 'int_elevenlabs', 'int_ai', 'webhooks' ),
 				'view'  => __( 'Overview', 'cartlum' ),
 			),
 			'cartlum-settings'     => array(
@@ -455,6 +457,8 @@ class Cartlum_Admin_Settings {
 			'int_elevenlabs' => __( 'ElevenLabs and your phone line, for AI calls.', 'cartlum' ),
 			'int_ai'         => __( 'The AI service that writes message drafts.', 'cartlum' ),
 			'webhooks'       => __( 'Send cart events to Zapier, Make, Pabbly or your own system.', 'cartlum' ),
+			'clarity'        => __( 'Recordings of real visits and heatmaps of your pages, to see where shoppers get stuck.', 'cartlum' ),
+			'gtm'            => __( 'Your Google Tag Manager container on every page, for the tags you set up there.', 'cartlum' ),
 			'feeds'          => __( 'Your products as catalogs for Facebook and Instagram, Google Merchant Center and TikTok, for shop tabs and catalog ads.', 'cartlum' ),
 			'cloud'          => __( 'Send your orders and products to your Cartlum Cloud business, where your team confirms, sends and closes them.', 'cartlum' ),
 			'general'        => __( 'Basics for your store.', 'cartlum' ),
@@ -681,6 +685,24 @@ class Cartlum_Admin_Settings {
 						'label' => __( 'Thank-you message', 'cartlum' ),
 						'type'  => 'textarea',
 						'help'  => __( 'Shown under “Your order is confirmed”. {phone} becomes the customer’s number. Empty = “We have received your order and will contact you on {phone} about delivery.”', 'cartlum' ),
+					),
+				);
+
+			case 'clarity':
+				return array(
+					'clarity_id' => array(
+						'label' => __( 'Clarity project ID', 'cartlum' ),
+						'type'  => 'text',
+						'help'  => __( 'Free at clarity.microsoft.com: add your site as a project, then Settings → Overview → Project ID (letters and digits). If another plugin or your theme already adds Clarity, leave this empty, or visits are recorded twice. Mention Clarity in your privacy policy: Cartlum adds a suggested line under Settings → Privacy in WordPress.', 'cartlum' ),
+					),
+				);
+
+			case 'gtm':
+				return array(
+					'gtm_id' => array(
+						'label' => __( 'Container ID', 'cartlum' ),
+						'type'  => 'text',
+						'help'  => __( 'From the top of your Tag Manager workspace: GTM- and letters and digits. If Site Kit, another plugin or your theme already adds this container, leave this empty, or every tag fires twice. Purchases for cash on delivery are best sent by Cartlum (Facebook, TikTok and Google Analytics in Cartlum Pro), after the order has stood without being cancelled; a purchase tag in Tag Manager fires when the order is placed, fake ones too.', 'cartlum' ),
 					),
 				);
 

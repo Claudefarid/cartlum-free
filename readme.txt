@@ -4,7 +4,7 @@ Tags: abandoned cart, fake order, cash on delivery, order sms, automation
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.48.0
+Stable tag: 0.49.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -72,6 +72,8 @@ Cartlum sends messages only through services you choose and configure. Nothing i
 
 * **Webhooks** — when you enter a webhook URL, the cart's details (customer name, phone, email, products, total and cart link) are sent to that address for the events you tick, under the terms of the service that address belongs to.
 * **Cartlum Cloud (only if you connect)** — when you paste a connection code from your own Cartlum Cloud business under Cartlum → Cartlum Cloud, each new or changed order (order number and status, customer name, phone, address, note, products, prices, delivery charge, discount, what was paid online and where the buyer came from, such as Facebook) your product list (names, SKUs, prices and stock), and each abandoned cart that has a phone number (cart number and status, name, phone, products, prices and total, when it was started) are sent to the Cartlum Cloud address in that code, so your team can confirm and send the orders there. Every 5 minutes the store also sends the numbers and statuses of its orders changed in the last 2 days and asks Cartlum Cloud what changed there, then writes those order statuses (with an order note), the calls your team logged on abandoned carts there (which stop that cart's automatic reminders once someone was reached) and, if you switch it on in Cartlum Cloud, the stock of linked products. With each of these the store sends its store funnel counts of the last 2 days (product views, adds to cart and checkouts started per product and source; no visitor details). Cartlum Cloud also sends the phone numbers your team blocked there for fake orders, which your checkout then refuses (only when that list changed). When Cartlum Cloud runs your products, it also sends their prices, names, descriptions, videos, pre-order dates and delivery days, and products made there are created on the store; their photos are downloaded from the Cartlum Cloud address. Nothing is sent before you connect; press Disconnect to stop. Privacy: https://cartlum.com/privacy-policy/
+* **Microsoft Clarity (only if you enter a project ID)** — under Integrations → Microsoft Clarity. Shop pages then load Clarity's script from https://www.clarity.ms/, which records how visitors use the pages (clicks, scrolling, mouse movement, pages seen; form input masked by default) and sends it to Microsoft. Not loaded for the shop's own staff. Terms: https://clarity.microsoft.com/terms · Privacy: https://privacy.microsoft.com/privacystatement
+* **Google Tag Manager (only if you enter a container ID)** — under Integrations → Google Tag Manager. Shop pages then load your container from https://www.googletagmanager.com/, which runs the tags you set up in it; what those send, and where, is up to you. Terms: https://marketingplatform.google.com/about/analytics/tag-manager/use-policy/ · Privacy: https://policies.google.com/privacy
 * **Product videos (only if you add one)** — a product with a YouTube, Vimeo or Facebook video link shows that video in an embedded player loaded from youtube-nocookie.com, player.vimeo.com or facebook.com when a shopper opens the product page; the player is that service's own, under its terms (YouTube: https://www.youtube.com/t/terms · Vimeo: https://vimeo.com/terms · Facebook: https://www.facebook.com/terms.php). An MP4 file plays from the address you give.
 
 Cart details are stored in your own WordPress database and are deleted automatically after the period you set (90 days by default).
@@ -120,6 +122,11 @@ It can, for stores that only used CartFlows for a shorter checkout. CartFlows' g
 6. Integrations: every connected service with its status.
 
 == Changelog ==
+
+= 0.49.0 =
+* Microsoft Clarity (Integrations → Microsoft Clarity): enter your project ID and Clarity records visits and draws heatmaps of every shop page, Cartlum's checkout included. Your own team's visits while logged in are left out.
+* Google Tag Manager (Integrations → Google Tag Manager): enter your container ID and it loads on every shop page, for everyone, so Preview works while you are logged in.
+* The suggested privacy policy text (Settings → Privacy in WordPress) mentions Clarity and Tag Manager while they are on.
 
 = 0.48.0 =
 * Product feeds (Integrations → Product feeds, off by default): one address each for Facebook and Instagram, Google Merchant Center and TikTok catalogs, with every product's photo, price, sale price, stock, description, category and link. Each product keeps its own ID, the one the Facebook and TikTok pixels send, so catalog ads can match.
