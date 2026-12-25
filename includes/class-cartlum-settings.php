@@ -57,6 +57,15 @@ class Cartlum_Settings {
 			'webhook_on_captured'   => 'no',
 			'webhook_on_abandoned'  => 'yes',
 			'webhook_on_recovered'  => 'yes',
+			// Gift wish card on product pages (Cartlum_Gift_Ask). Empty words = the defaults, translated.
+			'gift_ask_enabled'      => 'no',
+			'gift_ask_photo'        => 'yes',   // Also a pill on the product photo.
+			'gift_ask_button'       => '',
+			'gift_ask_sub'          => '',
+			'gift_ask_people'       => '',      // One per line.
+			'gift_ask_messages'     => '',      // One per line.
+			'gift_ask_footer'       => '',
+			'gift_ask_banner'       => '',
 			'popup_enabled'         => 'no',
 			'popup_trigger'         => 'exit',
 			'popup_required'        => 'no',

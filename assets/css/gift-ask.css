@@ -1,0 +1,42 @@
+/* Gift wish card ("Ask for it as a gift"): the product page button, the pill on the photo, the
+   note for whoever receives a card, and the card maker's sheet. */
+.cartlum-gift-ask{margin:12px 0 6px;clear:both}
+body .cartlum-gift-ask button.cartlum-gift-ask__button{width:100%;display:flex;flex-direction:column;align-items:center;gap:3px;margin:0;padding:13px 16px;border:2px solid #f7b6c8!important;border-radius:18px;background:linear-gradient(135deg,#ffe3ec 0%,#fff4f7 60%,#ffeff4 100%)!important;color:#b3204d!important;font:inherit;font-weight:800;font-size:17px;line-height:1.3;cursor:pointer;text-transform:none;letter-spacing:0;box-shadow:0 6px 18px rgba(232,80,122,.16);animation:clga-pulse 3.2s ease-in-out infinite;transition:transform .15s}
+body .cartlum-gift-ask button.cartlum-gift-ask__button span{display:inline-flex;align-items:center;gap:7px}
+body .cartlum-gift-ask button.cartlum-gift-ask__button small{font-weight:600;font-size:12.5px;color:#c06a86}
+body .cartlum-gift-ask button.cartlum-gift-ask__button:active{transform:scale(.97)}
+.cartlum-gift-ask__heart{width:18px;height:18px;flex:0 0 auto;display:inline-block;vertical-align:middle}
+@keyframes clga-pulse{0%,82%,100%{transform:scale(1)}88%{transform:scale(1.035)}94%{transform:scale(.995)}}
+@keyframes clga-beat{0%,70%,100%{transform:scale(1)}78%{transform:scale(1.25)}86%{transform:scale(.95)}92%{transform:scale(1.12)}}
+body .woocommerce-product-gallery button.cartlum-gift-ask__photo{position:absolute;right:12px;bottom:auto;z-index:9;display:inline-flex;align-items:center;gap:6px;margin:0;padding:8px 14px 8px 11px;border:1.5px solid #f7b6c8!important;border-radius:999px;background:rgba(255,255,255,.94)!important;color:#d63a68!important;font:inherit;font-weight:800;font-size:14px;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(232,80,122,.25);text-transform:none;letter-spacing:0}
+body .woocommerce-product-gallery button.cartlum-gift-ask__photo span{color:#b3204d}
+body .woocommerce-product-gallery button.cartlum-gift-ask__photo .cartlum-gift-ask__heart{width:17px;height:17px;animation:clga-beat 2.4s ease-in-out infinite}
+body [data-cartlum-gift-ask][aria-busy="true"]{opacity:.6;cursor:progress}
+@media (prefers-reduced-motion:reduce){body .cartlum-gift-ask button.cartlum-gift-ask__button,.cartlum-gift-ask__heart{animation:none!important}}
+.cartlum-gift-ask-banner{background:linear-gradient(135deg,#ffe3ec,#fff4f7);border:2px solid #f7b6c8;border-radius:16px;padding:12px 14px;margin:0 0 14px;color:#2b2620;font-size:15px;line-height:1.5}
+.cartlum-gift-ask-banner b{color:#b3204d;font-size:16px}
+
+.clga-m{position:fixed;inset:0;z-index:2147483000;background:rgba(20,16,12,.55);display:flex;align-items:flex-end;justify-content:center}
+.clga-m[hidden]{display:none}
+.clga-m .clga-s{background:linear-gradient(180deg,#fff1f5 0,#fff 240px);width:100%;max-width:480px;max-height:94vh;overflow:auto;border-radius:18px 18px 0 0;padding:14px 16px 16px;box-sizing:border-box;-webkit-overflow-scrolling:touch;color:#2b2620;font-family:-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Bengali",sans-serif}
+@media (min-width:700px){.clga-m{align-items:center}.clga-m .clga-s{border-radius:18px}}
+.clga-m .clga-h{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:17px;color:#b3204d}
+body .clga-m button.clga-x{border:0!important;background:#ffe3ec!important;color:#b3204d!important;border-radius:50%;width:34px;height:34px;min-height:0;margin:0;font-size:22px;line-height:1;cursor:pointer;padding:0}
+.clga-m .clga-p{display:block;width:58%;max-width:240px;margin:10px auto 4px;border-radius:16px;box-shadow:0 8px 24px rgba(232,80,122,.22);aspect-ratio:3/4;background:#ffe9ef;object-fit:cover}
+.clga-m .clga-l{font-size:13px;font-weight:800;color:#c06a86;margin:14px 0 7px}
+.clga-m .clga-c{display:flex;flex-wrap:wrap;gap:6px}
+body .clga-m .clga-c button{border:1.5px solid #f3d3dd!important;background:#fff!important;color:#2b2620!important;border-radius:999px;margin:0;min-height:0;padding:7px 12px;font:inherit;font-size:14px;line-height:1.25;cursor:pointer;text-transform:none;letter-spacing:0;font-weight:500}
+body .clga-m .clga-c.clga-msgs button{border-radius:10px;text-align:left;width:100%}
+body .clga-m .clga-c button.on{border-color:#e8507a!important;background:#e8507a!important;color:#fff!important;font-weight:700;box-shadow:0 4px 12px rgba(232,80,122,.28)}
+.clga-m .clga-t{display:block;width:100%;box-sizing:border-box;border:1.5px solid #f3d3dd;border-radius:14px;padding:9px 11px;font:inherit;font-size:16px;min-height:64px;resize:vertical;margin-top:8px}
+.clga-m .clga-t[hidden]{display:none}
+.clga-m .clga-a{position:sticky;bottom:-16px;background:#fff;padding:12px 0 6px;margin-top:10px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+body .clga-m .clga-a button{border:0!important;border-radius:14px;margin:0;padding:12px 8px;font:inherit;font-weight:700;font-size:14.5px;line-height:1.2;cursor:pointer;color:#fff!important;text-transform:none;letter-spacing:0}
+body .clga-m .clga-a button[hidden]{display:none}
+body .clga-m .clga-a button.clga-share{grid-column:1/-1;background:linear-gradient(135deg,#e8507a,#f27a9b)!important;font-size:16px;padding:14px 8px;box-shadow:0 6px 16px rgba(232,80,122,.3)}
+body .clga-m .clga-a button.clga-ms{background:#0a7cff!important}
+body .clga-m .clga-a button.clga-wa{background:#1fae54!important}
+body .clga-m .clga-a button.clga-cp,body .clga-m .clga-a button.clga-sv{background:#ffe9ef!important;color:#b3204d!important}
+.clga-m .clga-n{font-size:12px;color:#8a8178;text-align:center;margin:4px 0 0}
+.clga-toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:2147483001;background:#b3204d;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;max-width:88vw;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.25);transition:opacity .4s}
+.clga-toast.out{opacity:0}

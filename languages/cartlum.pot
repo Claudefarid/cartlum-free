@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-25T10:10:38+00:00\n"
+"POT-Creation-Date: 2026-12-25T11:08:36+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: cartlum\n"
@@ -39,7 +39,7 @@ msgstr ""
 #: includes/admin/class-cartlum-admin-actions.php:263
 #: includes/admin/class-cartlum-admin-actions.php:321
 #: includes/admin/class-cartlum-admin-protection.php:223
-#: includes/admin/class-cartlum-admin-settings.php:1601
+#: includes/admin/class-cartlum-admin-settings.php:1646
 #: includes/admin/class-cartlum-admin.php:389
 #: includes/admin/class-cartlum-cancel-reasons.php:289
 #: includes/class-cartlum-email.php:209
@@ -160,8 +160,8 @@ msgid "Phone"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-actions.php:340
-#: includes/admin/class-cartlum-admin-settings.php:58
-#: includes/admin/class-cartlum-admin-settings.php:292
+#: includes/admin/class-cartlum-admin-settings.php:59
+#: includes/admin/class-cartlum-admin-settings.php:293
 #: includes/admin/views/cart.php:135
 #: includes/admin/views/dashboard.php:25
 #: includes/class-cartlum-analytics.php:65
@@ -362,7 +362,7 @@ msgstr ""
 
 #: includes/admin/class-cartlum-admin-confirm.php:381
 #: includes/admin/class-cartlum-admin-fraud.php:70
-#: includes/admin/class-cartlum-admin-settings.php:744
+#: includes/admin/class-cartlum-admin-settings.php:789
 msgid "Show"
 msgstr ""
 
@@ -530,10 +530,10 @@ msgid "Orders from the last %d days with a phone number. Open an order to block 
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-integrations.php:39
-#: includes/admin/class-cartlum-admin-settings.php:56
-#: includes/admin/class-cartlum-admin-settings.php:71
-#: includes/admin/class-cartlum-admin-settings.php:290
-#: includes/admin/class-cartlum-admin-settings.php:1190
+#: includes/admin/class-cartlum-admin-settings.php:57
+#: includes/admin/class-cartlum-admin-settings.php:72
+#: includes/admin/class-cartlum-admin-settings.php:291
+#: includes/admin/class-cartlum-admin-settings.php:1235
 #: includes/admin/class-cartlum-admin-setup.php:39
 #: includes/admin/views/cart.php:133
 #: includes/admin/views/dashboard.php:23
@@ -565,8 +565,8 @@ msgid "Purchases reported to Google Analytics from the server"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-integrations.php:103
-#: includes/admin/class-cartlum-admin-settings.php:61
-#: includes/admin/class-cartlum-admin-settings.php:715
+#: includes/admin/class-cartlum-admin-settings.php:62
+#: includes/admin/class-cartlum-admin-settings.php:717
 msgid "Product feeds"
 msgstr ""
 
@@ -587,7 +587,7 @@ msgid "Each customer’s record at all couriers"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-integrations.php:135
-#: includes/admin/class-cartlum-admin-settings.php:77
+#: includes/admin/class-cartlum-admin-settings.php:78
 msgid "WhatsApp Cloud API"
 msgstr ""
 
@@ -600,7 +600,7 @@ msgid "AI voice calls in Bangla over your phone line"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-integrations.php:151
-#: includes/admin/class-cartlum-admin-settings.php:79
+#: includes/admin/class-cartlum-admin-settings.php:80
 msgid "AI provider"
 msgstr ""
 
@@ -609,7 +609,7 @@ msgid "Writes message drafts"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-integrations.php:159
-#: includes/admin/class-cartlum-admin-settings.php:60
+#: includes/admin/class-cartlum-admin-settings.php:61
 msgid "Webhooks"
 msgstr ""
 
@@ -649,7 +649,7 @@ msgid "Set up"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-integrations.php:276
-#: includes/admin/class-cartlum-admin-settings.php:165
+#: includes/admin/class-cartlum-admin-settings.php:166
 msgid "Integrations"
 msgstr ""
 
@@ -672,7 +672,7 @@ msgid "Off"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-offers.php:67
-#: includes/admin/class-cartlum-admin-settings.php:144
+#: includes/admin/class-cartlum-admin-settings.php:145
 #: includes/admin/class-cartlum-admin.php:132
 msgid "Offers"
 msgstr ""
@@ -824,7 +824,7 @@ msgstr ""
 
 #: includes/admin/class-cartlum-admin-reports.php:144
 #: includes/admin/class-cartlum-admin-reports.php:347
-#: includes/admin/class-cartlum-admin-settings.php:993
+#: includes/admin/class-cartlum-admin-settings.php:1038
 #: includes/class-cartlum-ai-shop.php:743
 #: includes/class-cartlum-order-tracking.php:193
 #: includes/class-cartlum-order-tracking.php:194
@@ -889,7 +889,7 @@ msgid "%s of adds to cart"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-reports.php:217
-#: includes/admin/class-cartlum-admin-settings.php:109
+#: includes/admin/class-cartlum-admin-settings.php:110
 #: includes/admin/class-cartlum-admin-today.php:78
 #: includes/class-cartlum-ai-shop.php:743
 msgid "Orders"
@@ -924,8 +924,8 @@ msgid "See what Pro adds"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-reports.php:300
-#: includes/admin/class-cartlum-admin-settings.php:132
-#: includes/admin/class-cartlum-admin-settings.php:134
+#: includes/admin/class-cartlum-admin-settings.php:133
+#: includes/admin/class-cartlum-admin-settings.php:135
 msgid "Reports"
 msgstr ""
 
@@ -1079,1279 +1079,1348 @@ msgid "Buy now & buttons"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:49
-msgid "Popup"
+msgid "Gift wish card"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:50
-msgid "Customer login"
+msgid "Popup"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:51
+msgid "Customer login"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:52
 #: includes/class-cartlum-analytics.php:63
 msgid "AI assistants"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:52
-#: includes/admin/class-cartlum-admin-settings.php:985
+#: includes/admin/class-cartlum-admin-settings.php:53
+#: includes/admin/class-cartlum-admin-settings.php:1030
 #: includes/admin/class-cartlum-admin-setup.php:49
 #: includes/admin/class-cartlum-admin-today.php:79
 msgid "Order SMS"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:53
+#: includes/admin/class-cartlum-admin-settings.php:54
 msgid "Review requests"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:54
+#: includes/admin/class-cartlum-admin-settings.php:55
 msgid "Protection"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:55
+#: includes/admin/class-cartlum-admin-settings.php:56
 msgid "Reminders"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:59
+#: includes/admin/class-cartlum-admin-settings.php:60
 msgid "Coupons"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:65
+#: includes/admin/class-cartlum-admin-settings.php:66
 msgid "Privacy"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:67
+#: includes/admin/class-cartlum-admin-settings.php:68
 msgid "Capture"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:68
+#: includes/admin/class-cartlum-admin-settings.php:69
 msgid "Message texts"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:69
+#: includes/admin/class-cartlum-admin-settings.php:70
 msgid "Tracking & cancel reasons"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:70
+#: includes/admin/class-cartlum-admin-settings.php:71
 msgid "Speed"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:102
+#: includes/admin/class-cartlum-admin-settings.php:103
 #: includes/admin/class-cartlum-admin-today.php:73
 msgid "Incomplete Orders"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:104
+#: includes/admin/class-cartlum-admin-settings.php:105
 msgid "Carts"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:106
-#: includes/admin/class-cartlum-admin-settings.php:739
+#: includes/admin/class-cartlum-admin-settings.php:107
+#: includes/admin/class-cartlum-admin-settings.php:784
 #: includes/admin/class-cartlum-admin-today.php:76
 msgid "Save-cart popup"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:112
+#: includes/admin/class-cartlum-admin-settings.php:113
 msgid "To confirm"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:115
+#: includes/admin/class-cartlum-admin-settings.php:116
 #: includes/admin/class-cartlum-admin-today.php:85
 msgid "Fake Orders"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:117
+#: includes/admin/class-cartlum-admin-settings.php:118
 #: includes/admin/class-cartlum-admin-today.php:240
 msgid "Risky orders"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:126
-#: includes/admin/class-cartlum-admin-settings.php:205
+#: includes/admin/class-cartlum-admin-settings.php:127
+#: includes/admin/class-cartlum-admin-settings.php:206
 msgid "Customers"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:137
+#: includes/admin/class-cartlum-admin-settings.php:138
 #: includes/admin/class-cartlum-admin-today.php:90
 #: templates/checkout/form-checkout.php:37
 msgid "Checkout"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:149
+#: includes/admin/class-cartlum-admin-settings.php:150
 msgid "Loyalty"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:155
+#: includes/admin/class-cartlum-admin-settings.php:156
 msgid "Automations"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:160
+#: includes/admin/class-cartlum-admin-settings.php:161
 #: includes/admin/class-cartlum-admin.php:704
 msgid "AI"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:167
-#: includes/admin/class-cartlum-admin-settings.php:209
+#: includes/admin/class-cartlum-admin-settings.php:168
+#: includes/admin/class-cartlum-admin-settings.php:210
 msgid "Overview"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:170
+#: includes/admin/class-cartlum-admin-settings.php:171
 #: includes/admin/class-cartlum-admin.php:441
 msgid "Settings"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:293
+#: includes/admin/class-cartlum-admin-settings.php:294
 #: includes/admin/class-cartlum-admin.php:701
 msgid "Automatic WhatsApp"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:434
+#: includes/admin/class-cartlum-admin-settings.php:435
 msgid "Reminders sent by themselves to people who left their cart. They stop as soon as the customer orders."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:435
+#: includes/admin/class-cartlum-admin-settings.php:436
 msgid "What your reminder messages say, by SMS, WhatsApp and email."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:436
+#: includes/admin/class-cartlum-admin-settings.php:437
 msgid "One-time discount codes you can add to reminders."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:437
-msgid "Asks shoppers for their mobile number before they leave, so the cart is saved."
-msgstr ""
-
 #: includes/admin/class-cartlum-admin-settings.php:438
-msgid "When a cart counts as abandoned, and how long Cartlum keeps trying."
+msgid "A button on product pages: shoppers make a cute card asking someone to buy them the product, and send it on Messenger or WhatsApp."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:439
-msgid "Text messages about orders: to your customer, and to your own numbers."
+msgid "Asks shoppers for their mobile number before they leave, so the cart is saved."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:440
-msgid "One SMS some days after an order, asking the customer to rate what they bought. Answers become product reviews."
+msgid "When a cart counts as abandoned, and how long Cartlum keeps trying."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:441
-msgid "What customers see about their order in My Account, and why orders get cancelled."
+msgid "Text messages about orders: to your customer, and to your own numbers."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:442
-msgid "Stops fake and repeat orders before they cost you a delivery."
+msgid "One SMS some days after an order, asking the customer to rate what they bought. Answers become product reviews."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:443
-msgid "A short one-page checkout: mobile number first, then name, address and district."
+msgid "What customers see about their order in My Account, and why orders get cancelled."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:444
-msgid "Where “Add to cart” leads, and what shoppers see on the cart page."
+msgid "Stops fake and repeat orders before they cost you a delivery."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:445
-msgid "What customers see right after they order: your message, the order, a video, your pages and your own words."
+msgid "A short one-page checkout: mobile number first, then name, address and district."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:446
-msgid "Buttons on each product: Buy now, Order on WhatsApp, Call to order, and colours and sizes as buttons."
+msgid "Where “Add to cart” leads, and what shoppers see on the cart page."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:447
-msgid "Customers log in to My Account with their mobile number and an SMS code."
+msgid "What customers see right after they order: your message, the order, a video, your pages and your own words."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:448
-msgid "Help ChatGPT, Gemini, Claude, Grok, Perplexity and Kimi recommend your products and send buyers to your checkout."
+msgid "Buttons on each product: Buy now, Order on WhatsApp, Call to order, and colours and sizes as buttons."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:449
-msgid "Your SMS provider. Every SMS Cartlum sends goes through it."
+msgid "Customers log in to My Account with their mobile number and an SMS code."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:450
-msgid "Your Steadfast account: send parcels and get their delivery status."
+msgid "Help ChatGPT, Gemini, Claude, Grok, Perplexity and Kimi recommend your products and send buyers to your checkout."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:451
-msgid "Your Pathao account: send parcels and get their delivery status."
+msgid "Your SMS provider. Every SMS Cartlum sends goes through it."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:452
-msgid "Your RedX account: send parcels and get their delivery status."
+msgid "Your Steadfast account: send parcels and get their delivery status."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:453
-msgid "Your Paperfly account: send parcels and get their delivery status."
+msgid "Your Pathao account: send parcels and get their delivery status."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:454
-msgid "Which courier your parcels go to, and when they are sent."
+msgid "Your RedX account: send parcels and get their delivery status."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:455
-msgid "Courier records for any phone number, through FraudBD."
+msgid "Your Paperfly account: send parcels and get their delivery status."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:456
-msgid "Meta’s WhatsApp Cloud API, for WhatsApp messages sent by themselves."
+msgid "Which courier your parcels go to, and when they are sent."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:457
-msgid "ElevenLabs and your phone line, for AI calls."
+msgid "Courier records for any phone number, through FraudBD."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:458
-msgid "The AI service that writes message drafts."
+msgid "Meta’s WhatsApp Cloud API, for WhatsApp messages sent by themselves."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:459
-msgid "Send cart events to Zapier, Make, Pabbly or your own system."
+msgid "ElevenLabs and your phone line, for AI calls."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:460
-msgid "Recordings of real visits and heatmaps of your pages, to see where shoppers get stuck."
+msgid "The AI service that writes message drafts."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:461
-msgid "Your Google Tag Manager container on every page, for the tags you set up there."
+msgid "Send cart events to Zapier, Make, Pabbly or your own system."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:462
-msgid "Your products as catalogs for Facebook and Instagram, Google Merchant Center and TikTok, for shop tabs and catalog ads."
+msgid "Recordings of real visits and heatmaps of your pages, to see where shoppers get stuck."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:463
-msgid "Send your orders and products to your Cartlum Cloud business, where your team confirms, sends and closes them."
+msgid "Your Google Tag Manager container on every page, for the tags you set up there."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:464
-msgid "Basics for your store."
+msgid "Your products as catalogs for Facebook and Instagram, Google Merchant Center and TikTok, for shop tabs and catalog ads."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:465
-msgid "Make shop pages load faster on phones."
+msgid "Send your orders and products to your Cartlum Cloud business, where your team confirms, sends and closes them."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:466
+msgid "Basics for your store."
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:467
+msgid "Make shop pages load faster on phones."
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:468
 msgid "How long Cartlum keeps cart data."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:570
+#: includes/admin/class-cartlum-admin-settings.php:572
 msgid "Capture carts"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:572
+#: includes/admin/class-cartlum-admin-settings.php:574
 msgid "Save the cart as soon as a customer types a phone number or email at checkout."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:575
+#: includes/admin/class-cartlum-admin-settings.php:577
 msgid "Abandoned after (minutes)"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:579
+#: includes/admin/class-cartlum-admin-settings.php:581
 msgid "How long a cart sits untouched before it counts as abandoned."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:582
+#: includes/admin/class-cartlum-admin-settings.php:584
 msgid "Give up after (days)"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:586
+#: includes/admin/class-cartlum-admin-settings.php:588
 msgid "Abandoned carts older than this are closed as lost."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:589
+#: includes/admin/class-cartlum-admin-settings.php:591
 msgid "Country calling code"
 msgstr ""
 
 #. translators: %s: calling code
-#: includes/admin/class-cartlum-admin-settings.php:592
+#: includes/admin/class-cartlum-admin-settings.php:594
 #, php-format
 msgid "Used for numbers typed without one, e.g. 01712345678. Empty = your store country (%s)."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:595
+#: includes/admin/class-cartlum-admin-settings.php:597
 msgid "Cartlum screens for me"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:599
-#: includes/admin/class-cartlum-admin-settings.php:608
+#: includes/admin/class-cartlum-admin-settings.php:601
+#: includes/admin/class-cartlum-admin-settings.php:610
 msgid "Site language"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:602
+#: includes/admin/class-cartlum-admin-settings.php:604
 msgid "Only for you, and only Cartlum’s screens: the rest of WordPress keeps its language. Also on the বাংলা button at the top."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:605
+#: includes/admin/class-cartlum-admin-settings.php:607
 msgid "Language for customers"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:611
+#: includes/admin/class-cartlum-admin-settings.php:613
 msgid "What shoppers see from Cartlum — checkout, thank-you page, login, buttons, tracking — and the default SMS texts. Your admin screens keep the site language."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:614
+#: includes/admin/class-cartlum-admin-settings.php:616
 msgid "Show a notice at checkout"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:616
+#: includes/admin/class-cartlum-admin-settings.php:618
 msgid "Tells customers their details are saved before they order. Recommended, and required in some countries."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:619
+#: includes/admin/class-cartlum-admin-settings.php:621
 msgid "Notice text"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:623
+#: includes/admin/class-cartlum-admin-settings.php:625
 msgid "Smaller product photos on phones"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:625
+#: includes/admin/class-cartlum-admin-settings.php:627
 msgid "Speed: phones download a smaller copy of each photo in shop and category grids (made for 2 products per row), and grid photos load only as they scroll into view. The photos themselves are unchanged."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:628
+#: includes/admin/class-cartlum-admin-settings.php:630
 msgid "Skip Elementor’s icon font"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:630
+#: includes/admin/class-cartlum-admin-settings.php:632
 msgid "Speed: saves about 100 KB on every page. Only for sites whose icons come from Font Awesome or SVG images — if you use Elementor’s own icons (eicons), they disappear. Check your pages after turning it on."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:635
+#: includes/admin/class-cartlum-admin-settings.php:637
 msgid "A short checkout built on WooCommerce’s own: mobile number first, then name, address and district. Payment methods, delivery charges, coupons and order plugins keep working. For stores that deliver within their own country."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:637
+#: includes/admin/class-cartlum-admin-settings.php:639
 msgid "CartFlows is active: its global checkout is set aside for visitors who see this checkout. CartFlows funnel pages keep their own checkout."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:640
+#: includes/admin/class-cartlum-admin-settings.php:642
 msgid "FunnelKit is active: its store checkout is set aside for visitors who see this checkout. FunnelKit funnel checkout pages keep their own checkout."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:644
+#: includes/admin/class-cartlum-admin-settings.php:646
 msgid "Use the phone-first checkout"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:649
+#: includes/admin/class-cartlum-admin-settings.php:651
 msgid "Preview"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:651
+#: includes/admin/class-cartlum-admin-settings.php:653
 msgid "Only shop managers and administrators see the new checkout; customers keep the current one. Place a test order, then turn this off to show it to everyone."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:654
+#: includes/admin/class-cartlum-admin-settings.php:656
 msgid "Email field"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:657
+#: includes/admin/class-cartlum-admin-settings.php:659
 msgid "Optional"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:658
+#: includes/admin/class-cartlum-admin-settings.php:660
 msgid "Required"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:659
+#: includes/admin/class-cartlum-admin-settings.php:661
 msgid "Hidden"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:661
+#: includes/admin/class-cartlum-admin-settings.php:663
 msgid "Without an email, the customer gets no order emails from WooCommerce."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:664
+#: includes/admin/class-cartlum-admin-settings.php:666
 msgid "Order note field"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:668
+#: includes/admin/class-cartlum-admin-settings.php:670
 msgid "Order button text"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:670
+#: includes/admin/class-cartlum-admin-settings.php:672
 msgid "Empty = WooCommerce’s default (“Place order”)."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:673
+#: includes/admin/class-cartlum-admin-settings.php:675
 msgid "Note above the order button"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:675
+#: includes/admin/class-cartlum-admin-settings.php:677
 msgid "For example your delivery charge and refund policy, in one or two languages. Write [link text](https://…) for a link. Shown on this checkout, and on WooCommerce’s classic checkout when this one is off (not the block checkout). Empty = none."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:678
+#: includes/admin/class-cartlum-admin-settings.php:680
 msgid "Button colour"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:680
+#: includes/admin/class-cartlum-admin-settings.php:682
 msgid "Your brand colour, used for the order button and selected options. The text on it turns white or black to stay readable."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:683
+#: includes/admin/class-cartlum-admin-settings.php:685
 msgid "Logo image address"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:685
+#: includes/admin/class-cartlum-admin-settings.php:687
 msgid "Shown at the top of the checkout. Empty = your theme’s logo, or the site name."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:688
+#: includes/admin/class-cartlum-admin-settings.php:690
 msgid "Thank-you message"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:690
+#: includes/admin/class-cartlum-admin-settings.php:692
 msgid "Shown under “Your order is confirmed”. {phone} becomes the customer’s number. Empty = “We have received your order and will contact you on {phone} about delivery.”"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:697
+#: includes/admin/class-cartlum-admin-settings.php:699
 msgid "Clarity project ID"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:699
+#: includes/admin/class-cartlum-admin-settings.php:701
 msgid "Free at clarity.microsoft.com: add your site as a project, then Settings → Overview → Project ID (letters and digits). If another plugin or your theme already adds Clarity, leave this empty, or visits are recorded twice. Mention Clarity in your privacy policy: Cartlum adds a suggested line under Settings → Privacy in WordPress."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:706
+#: includes/admin/class-cartlum-admin-settings.php:708
 msgid "Container ID"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:708
+#: includes/admin/class-cartlum-admin-settings.php:710
 msgid "From the top of your Tag Manager workspace: GTM- and letters and digits. If Site Kit, another plugin or your theme already adds this container, leave this empty, or every tag fires twice. Purchases for cash on delivery are best sent by Cartlum (Facebook, TikTok and Google Analytics in Cartlum Pro), after the order has stood without being cancelled; a purchase tag in Tag Manager fires when the order is placed, fake ones too."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:717
+#: includes/admin/class-cartlum-admin-settings.php:719
 msgid "Gives each catalog an address with all your products: photo, price, sale price, stock, description, category and link, one line per product. Each product keeps its own ID, the one the Facebook and TikTok pixels send, so catalog ads can show visitors the products they looked at. The catalog fetches the address by itself, so changes reach it at its next fetch."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:724
+#: includes/admin/class-cartlum-admin-settings.php:726
 msgid "Webhook URL"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:726
+#: includes/admin/class-cartlum-admin-settings.php:728
 msgid "Cartlum posts cart events here as JSON — paste the URL from a Zapier “Catch Hook”, a Make or Pabbly webhook, or your own system. Empty = off."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:741
-msgid "Asks shoppers who have something in the cart for their mobile number, so the cart is saved even if they never reach the checkout. Never shown on the checkout, account or thank-you pages, or to shoppers whose number you already have. After “No thanks” it stays away for 3 days."
+msgid "Show “Ask for it as a gift”"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:747
-msgid "When they are about to leave"
+#: includes/admin/class-cartlum-admin-settings.php:743
+msgid "A button under Add to cart on every product that can be ordered. The shopper picks a design, who they are asking and what to say, and gets a picture card with the product’s photo, price and a QR code. They share it on Messenger or WhatsApp, or save it. Whoever opens the link sees a note that someone asked them for this gift. The card is made on the shopper’s phone; nothing is uploaded. Put the button somewhere else with the shortcode [cartlum_gift_ask] or a link to #cartlum-gift-ask."
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:746
+msgid "Also on the product photo"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:748
-msgid "Right after “Add to cart”"
-msgstr ""
-
-#: includes/admin/class-cartlum-admin-settings.php:749
-msgid "Both (once)"
+msgid "A small “Ask as a gift” pill at the bottom of the main photo."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:751
-msgid "On computers “about to leave” means the mouse heads out of the window; on phones, a quick scroll back to the top. On phones “Right after Add to cart” catches more shoppers."
-msgstr ""
-
-#: includes/admin/class-cartlum-admin-settings.php:754
-msgid "Number required"
-msgstr ""
-
-#: includes/admin/class-cartlum-admin-settings.php:756
-msgid "No “No thanks”: after Add to cart the popup cannot be closed, and it comes back on every page while there is something in the cart, until the shopper gives a mobile number. The only other way out is “Remove the products”, which empties the cart. Not on the checkout, which asks for the number anyway. Fewer shoppers may add to the cart, but every cart has a number."
-msgstr ""
-
-#: includes/admin/class-cartlum-admin-settings.php:759
-msgid "Heading"
-msgstr ""
-
-#: includes/admin/class-cartlum-admin-settings.php:761
-msgid "Empty = “Save your cart?”"
-msgstr ""
-
-#: includes/admin/class-cartlum-admin-settings.php:764
-msgid "Text"
-msgstr ""
-
-#: includes/admin/class-cartlum-admin-settings.php:766
-msgid "Empty = “Leave your mobile number and we will keep your cart for you. We may send you a reminder by SMS.”"
-msgstr ""
-
-#: includes/admin/class-cartlum-admin-settings.php:769
+#: includes/admin/class-cartlum-admin-settings.php:814
 msgid "Button"
 msgstr ""
 
+#: includes/admin/class-cartlum-admin-settings.php:753
+msgid "Empty = “Ask for it as a gift”"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:756
+msgid "Small line under it"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:758
+msgid "Empty = “Ask someone who loves you to buy it”"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:761
+msgid "Who they can ask"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:763
+msgid "One per line, at most 8, each up to 20 characters. Empty = Husband, Boyfriend, Dad, Brother, Bestie. “No name” is always there too."
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:766
+msgid "Ready lines"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:768
+msgid "One per line, at most 8. Shoppers can also write their own. Empty = five lines such as “I really like this 🥺 Will you buy it for me?”"
+msgstr ""
+
 #: includes/admin/class-cartlum-admin-settings.php:771
+msgid "Line at the bottom of the card"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:773
+msgid "Under your shop’s address. Empty = “Cash on delivery • Delivery all over the country”"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:776
+msgid "Note for whoever gets the card"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:778
+msgid "Shown above the product to people who open a shared card. Empty = “Someone has asked you for this as a gift! Cash on delivery: pay when it arrives. At checkout, give the name and address of the person it is for 🎁”"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:786
+msgid "Asks shoppers who have something in the cart for their mobile number, so the cart is saved even if they never reach the checkout. Never shown on the checkout, account or thank-you pages, or to shoppers whose number you already have. After “No thanks” it stays away for 3 days."
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:792
+msgid "When they are about to leave"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:793
+msgid "Right after “Add to cart”"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:794
+msgid "Both (once)"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:796
+msgid "On computers “about to leave” means the mouse heads out of the window; on phones, a quick scroll back to the top. On phones “Right after Add to cart” catches more shoppers."
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:799
+msgid "Number required"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:801
+msgid "No “No thanks”: after Add to cart the popup cannot be closed, and it comes back on every page while there is something in the cart, until the shopper gives a mobile number. The only other way out is “Remove the products”, which empties the cart. Not on the checkout, which asks for the number anyway. Fewer shoppers may add to the cart, but every cart has a number."
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:804
+msgid "Heading"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:806
+msgid "Empty = “Save your cart?”"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:809
+msgid "Text"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:811
+msgid "Empty = “Leave your mobile number and we will keep your cart for you. We may send you a reminder by SMS.”"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-settings.php:816
 msgid "Empty = “Save my cart”"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:777
+#: includes/admin/class-cartlum-admin-settings.php:822
 msgid "Video link"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:779
+#: includes/admin/class-cartlum-admin-settings.php:824
 msgid "A YouTube link, e.g. how to use the product or how delivery works. Shown as a player where WordPress can embed it, otherwise as a link."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:782
+#: includes/admin/class-cartlum-admin-settings.php:827
 #: includes/class-cartlum-thankyou.php:44
 msgid "Follow us links"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:784
+#: includes/admin/class-cartlum-admin-settings.php:829
 msgid "One per line: Name | address, e.g. Facebook | https://facebook.com/yourpage"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:787
+#: includes/admin/class-cartlum-admin-settings.php:832
 #: includes/class-cartlum-thankyou.php:45
 msgid "Your own text"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:789
+#: includes/admin/class-cartlum-admin-settings.php:834
 msgid "For example your exchange policy or when to expect the delivery call."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:794
+#: includes/admin/class-cartlum-admin-settings.php:839
 msgid "A mobile number field above “Proceed to checkout”. The cart is saved as soon as a number is typed, as on the checkout, and the checkout has the number filled in. Not needed with “Skip the cart page”."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:796
+#: includes/admin/class-cartlum-admin-settings.php:841
 msgid "Turn on “Capture carts” (Incomplete Orders → Capture) first; without it nothing is saved."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:800
+#: includes/admin/class-cartlum-admin-settings.php:845
 msgid "After “Add to cart”"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:803
+#: includes/admin/class-cartlum-admin-settings.php:848
 msgid "As set in WooCommerce"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:804
+#: includes/admin/class-cartlum-admin-settings.php:849
 msgid "Stay on the same page"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:805
+#: includes/admin/class-cartlum-admin-settings.php:850
 msgid "Open the cart page"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:806
+#: includes/admin/class-cartlum-admin-settings.php:851
 msgid "Go straight to checkout"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:808
+#: includes/admin/class-cartlum-admin-settings.php:853
 msgid "Where shoppers go after tapping “Add to cart” on a product or in the shop. “Buy now” always goes to checkout."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:811
+#: includes/admin/class-cartlum-admin-settings.php:856
 msgid "Skip the cart page"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:813
+#: includes/admin/class-cartlum-admin-settings.php:858
 msgid "Anyone who opens the cart page with products in it goes to the checkout instead, so ordering takes one step less. The checkout lists the products, but on Cartlum’s easy checkout and WooCommerce’s classic checkout customers cannot change quantities or remove products there. An empty cart still shows the cart page."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:816
+#: includes/admin/class-cartlum-admin-settings.php:861
 msgid "Mobile number on the cart page"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:821
+#: includes/admin/class-cartlum-admin-settings.php:866
 msgid "Free delivery from"
 msgstr ""
 
 #. translators: %s: example amount, e.g. ৳300
-#: includes/admin/class-cartlum-admin-settings.php:826
+#: includes/admin/class-cartlum-admin-settings.php:871
 #, php-format
 msgid "When the products in the cart add up to this amount (after discounts), every delivery option becomes free, and the cart and checkout show how much more is needed — “Add %s more for free delivery” — with a bar. If WooCommerce’s own free shipping already does this, enter the same amount. 0 = off."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:833
+#: includes/admin/class-cartlum-admin-settings.php:878
 #: includes/admin/class-cartlum-admin-today.php:93
 msgid "Buy now button"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:835
+#: includes/admin/class-cartlum-admin-settings.php:880
 msgid "A “Buy now” button next to “Add to cart” that adds the product, with the chosen options and quantity, and goes straight to checkout. Works with any checkout."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:838
+#: includes/admin/class-cartlum-admin-settings.php:883
 msgid "Buy now text"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:840
+#: includes/admin/class-cartlum-admin-settings.php:885
 msgid "Empty = “Buy now”."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:843
+#: includes/admin/class-cartlum-admin-settings.php:888
 msgid "Buy now checks out"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:846
+#: includes/admin/class-cartlum-admin-settings.php:891
 msgid "This product plus anything already in the cart"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:847
+#: includes/admin/class-cartlum-admin-settings.php:892
 msgid "Only this product (the cart is emptied first)"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:851
+#: includes/admin/class-cartlum-admin-settings.php:896
 msgid "Buy now on shop pages"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:853
+#: includes/admin/class-cartlum-admin-settings.php:898
 msgid "Also under each product in the shop and category pages (products without options only)."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:856
+#: includes/admin/class-cartlum-admin-settings.php:901
 msgid "WhatsApp button"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:858
+#: includes/admin/class-cartlum-admin-settings.php:903
 msgid "“Order on WhatsApp” under the buy buttons: opens a chat with your number, with the product, chosen options, quantity and price already written."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:861
+#: includes/admin/class-cartlum-admin-settings.php:906
 msgid "Your WhatsApp number"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:863
+#: includes/admin/class-cartlum-admin-settings.php:908
 msgid "e.g. 01712345678 or +8801712345678."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:866
+#: includes/admin/class-cartlum-admin-settings.php:911
 msgid "WhatsApp button text"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:868
+#: includes/admin/class-cartlum-admin-settings.php:913
 msgid "Empty = “Order on WhatsApp”."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:871
+#: includes/admin/class-cartlum-admin-settings.php:916
 #: includes/admin/views/cart.php:169
 msgid "WhatsApp message"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:873
+#: includes/admin/class-cartlum-admin-settings.php:918
 msgid "Use {product}, {quantity}, {price} and {link}. Empty = a short English message."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:876
+#: includes/admin/class-cartlum-admin-settings.php:921
 msgid "Call button"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:878
+#: includes/admin/class-cartlum-admin-settings.php:923
 msgid "“Call to order”: one tap dials your number on a phone."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:881
-#: includes/admin/class-cartlum-admin-settings.php:1505
+#: includes/admin/class-cartlum-admin-settings.php:926
+#: includes/admin/class-cartlum-admin-settings.php:1550
 msgid "Your phone number"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:885
+#: includes/admin/class-cartlum-admin-settings.php:930
 msgid "Call button text"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:887
+#: includes/admin/class-cartlum-admin-settings.php:932
 msgid "Empty = “Call to order”. To place the buttons yourself in a page builder, use the shortcode [cartlum_contact_buttons]."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:890
+#: includes/admin/class-cartlum-admin-settings.php:935
 msgid "Product button colour"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:892
+#: includes/admin/class-cartlum-admin-settings.php:937
 msgid "Add to cart, Buy now, WhatsApp and Call sit together as a 2 × 2 group. Enter a colour code, e.g. #2B2620, to give all four that colour; leave empty to keep your theme’s Add to cart style."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:895
+#: includes/admin/class-cartlum-admin-settings.php:940
 #: includes/admin/class-cartlum-admin-today.php:95
 msgid "Option buttons"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:897
+#: includes/admin/class-cartlum-admin-settings.php:942
 msgid "Colours, sizes and other options of a product as buttons instead of drop-down lists, so customers see every choice at once. Choices that are not available are crossed out. Leave this off if your theme already shows its own swatches."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:900
+#: includes/admin/class-cartlum-admin-settings.php:945
 msgid "Pre-order: delivery days inside your district"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:904
+#: includes/admin/class-cartlum-admin-settings.php:949
 msgid "A pre-order product (set on the product’s edit screen, under Cartlum) shows “Pre-order · probable delivery 28–30 Dec” under its price: the day it ships plus these days, inside your district for the first date and outside for the second. With Cartlum Cloud owning your store, the Cloud sets these."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:907
+#: includes/admin/class-cartlum-admin-settings.php:952
 msgid "Pre-order: delivery days outside your district"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:915
+#: includes/admin/class-cartlum-admin-settings.php:960
 msgid "Customers log in to My Account with their mobile number and a 6-digit code sent by SMS — no password. The first login creates their account, and orders placed with that number appear in it. Staff accounts must still use their password."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:917
+#: includes/admin/class-cartlum-admin-settings.php:962
 msgid "Set up your SMS provider under Integrations → SMS first; without one no code can be sent."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:921
+#: includes/admin/class-cartlum-admin-settings.php:966
 msgid "Log in with phone number"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:926
+#: includes/admin/class-cartlum-admin-settings.php:971
 msgid "Code message"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:928
+#: includes/admin/class-cartlum-admin-settings.php:973
 msgid "The SMS with the code. Use {code} and {store}. Empty = “{code} is your {store} login code. It expires in 10 minutes.”"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:931
+#: includes/admin/class-cartlum-admin-settings.php:976
 msgid "Codes per day"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:935
+#: includes/admin/class-cartlum-admin-settings.php:980
 msgid "Most SMS codes sent per day — login and checkout codes, all numbers together. Protects your SMS balance. 0 = no limit."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:938
+#: includes/admin/class-cartlum-admin-settings.php:983
 msgid "Cart link in My Account"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:940
+#: includes/admin/class-cartlum-admin-settings.php:985
 msgid "Adds “Cart” to the My Account menu, after Orders. Works with or without phone login."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:943
+#: includes/admin/class-cartlum-admin-settings.php:988
 #: includes/admin/class-cartlum-admin-today.php:97
 #: includes/class-cartlum-reorder.php:86
 msgid "Order again"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:945
+#: includes/admin/class-cartlum-admin-settings.php:990
 msgid "“Order again” next to each order in My Account puts that order back in the cart and opens the checkout already filled in. Customers who are not logged in also find the checkout filled in from their last order on the same phone or computer (remembered for 180 days). The {reorder_link} in order SMS works either way."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:952
+#: includes/admin/class-cartlum-admin-settings.php:997
 #: includes/admin/class-cartlum-admin-today.php:105
 msgid "Sell through AI assistants"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:954
+#: includes/admin/class-cartlum-admin-settings.php:999
 msgid "People ask ChatGPT, Gemini, Claude, Grok, Perplexity or Kimi what to buy. This adds your shop in plain words at /llms.txt, a product feed with prices, stock and order links, delivery and return times in each product page’s data, and order links that open your checkout with the product in the cart. Orders from AI assistants are marked and counted in Reports. Checkout stays your own, with cash on delivery. Do not block AI crawlers (GPTBot, Google-Extended, ClaudeBot, PerplexityBot) in robots.txt or a security plugin."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:957
+#: includes/admin/class-cartlum-admin-settings.php:1002
 msgid "About your shop"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:959
+#: includes/admin/class-cartlum-admin-settings.php:1004
 msgid "Two or three sentences for AI assistants: what you sell, for whom, what makes it good. Empty = your site’s tagline."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:962
+#: includes/admin/class-cartlum-admin-settings.php:1007
 msgid "Delivery inside Dhaka (days)"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:964
+#: includes/admin/class-cartlum-admin-settings.php:1009
 msgid "e.g. 1-2"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:967
+#: includes/admin/class-cartlum-admin-settings.php:1012
 msgid "Delivery outside Dhaka (days)"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:969
+#: includes/admin/class-cartlum-admin-settings.php:1014
 msgid "e.g. 3-5"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:972
+#: includes/admin/class-cartlum-admin-settings.php:1017
 msgid "Exchange or return within (days)"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:976
+#: includes/admin/class-cartlum-admin-settings.php:1021
 msgid "0 = say nothing about returns."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:982
+#: includes/admin/class-cartlum-admin-settings.php:1027
 msgid "Each message is sent once. Use {name}, {customer} (full name), {order}, {total}, {amount} (plain number: write “Tk {amount}” to keep an SMS free of Bangla characters), {items}, {items_detail} (one line per item: SKU or name, quantity, colour), {phone}, {address}, {status}, {store}, {track_link}, {review_link} (a private link to rate the order, see Review requests), {reorder_link} (a private link that puts this order back in the cart and opens a filled-in checkout), {courier} and {consignment}. Leave a text empty to use the default shown."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:987
+#: includes/admin/class-cartlum-admin-settings.php:1032
 msgid "Switch all order messages on or off. If another plugin already texts customers about orders, turn it off, or customers get two messages."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:987
-#: includes/admin/class-cartlum-admin-settings.php:1061
+#: includes/admin/class-cartlum-admin-settings.php:1032
+#: includes/admin/class-cartlum-admin-settings.php:1106
 msgid "Set up your SMS provider under Integrations → SMS first."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:991
+#: includes/admin/class-cartlum-admin-settings.php:1036
 msgid "Order received"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:991
+#: includes/admin/class-cartlum-admin-settings.php:1036
 msgid "When the order goes through."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:992
+#: includes/admin/class-cartlum-admin-settings.php:1037
 #: includes/class-cartlum-order-tracking.php:200
 #: includes/class-cartlum-order-tracking.php:210
 msgid "Handed to the courier"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:992
+#: includes/admin/class-cartlum-admin-settings.php:1037
 msgid "When a Steadfast parcel is created for the order."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:993
+#: includes/admin/class-cartlum-admin-settings.php:1038
 msgid "When the order is marked completed, or Steadfast reports it delivered."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:994
+#: includes/admin/class-cartlum-admin-settings.php:1039
 #: includes/class-cartlum-order-tracking.php:197
 #: includes/class-cartlum-order-tracking.php:198
 msgid "Cancelled"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:994
+#: includes/admin/class-cartlum-admin-settings.php:1039
 msgid "SMS to the customer when the order is cancelled. Fake orders cost an SMS too."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:995
+#: includes/admin/class-cartlum-admin-settings.php:1040
 msgid "New order SMS to you"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:995
+#: includes/admin/class-cartlum-admin-settings.php:1040
 msgid "A message to your own number for every new order."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1000
+#: includes/admin/class-cartlum-admin-settings.php:1045
 msgid "To the customer"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1000
+#: includes/admin/class-cartlum-admin-settings.php:1045
 msgid "To you"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1011
+#: includes/admin/class-cartlum-admin-settings.php:1056
 msgid "Your numbers"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1013
+#: includes/admin/class-cartlum-admin-settings.php:1058
 msgid "One or more, separated by commas, e.g. 01712345678, 01812345678. Every number gets each message for the store."
 msgstr ""
 
 #. translators: %s: kind of message
-#: includes/admin/class-cartlum-admin-settings.php:1018
+#: includes/admin/class-cartlum-admin-settings.php:1063
 #, php-format
 msgid "“%s” text"
 msgstr ""
 
 #. translators: %s: default message
-#: includes/admin/class-cartlum-admin-settings.php:1021
-#: includes/admin/class-cartlum-admin-settings.php:1039
-#: includes/admin/class-cartlum-admin-settings.php:1085
+#: includes/admin/class-cartlum-admin-settings.php:1066
+#: includes/admin/class-cartlum-admin-settings.php:1084
+#: includes/admin/class-cartlum-admin-settings.php:1130
 #, php-format
 msgid "Default: %s"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1030
+#: includes/admin/class-cartlum-admin-settings.php:1075
 msgid "SMS to your numbers when an order becomes"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1033
+#: includes/admin/class-cartlum-admin-settings.php:1078
 msgid "An SMS to your numbers above each time an order changes to one of these statuses, for example Cancelled. Customers get nothing from this."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1036
+#: includes/admin/class-cartlum-admin-settings.php:1081
 msgid "Store status SMS text"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1042
+#: includes/admin/class-cartlum-admin-settings.php:1087
 msgid "Order tracking in My Account"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1044
+#: includes/admin/class-cartlum-admin-settings.php:1089
 msgid "On each order’s page: placed → processing → with the courier → delivered, and the courier’s consignment number and status (Steadfast is read automatically)."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1047
+#: includes/admin/class-cartlum-admin-settings.php:1092
 msgid "Courier tracking link"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1049
+#: includes/admin/class-cartlum-admin-settings.php:1094
 msgid "Optional: your courier’s tracking page address with {consignment} where the consignment number goes. With it, customers get a “Track parcel” button."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1057
+#: includes/admin/class-cartlum-admin-settings.php:1102
 msgid "Ask for reviews"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1060
+#: includes/admin/class-cartlum-admin-settings.php:1105
 msgid "Sends the customer one SMS with a private link to a short form: stars and a few words for each product, no login. Answers are saved as WooCommerce product reviews marked “verified owner”. This is one more SMS per order, so leave it off if each customer should only get the “order received” SMS."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1062
+#: includes/admin/class-cartlum-admin-settings.php:1107
 msgid "Product reviews are switched off in WooCommerce → Settings → Products; turn them on, or the form has nothing to rate."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1066
+#: includes/admin/class-cartlum-admin-settings.php:1111
 msgid "Count the days from"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1069
+#: includes/admin/class-cartlum-admin-settings.php:1114
 msgid "The order (skipped if it is cancelled by then)"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1070
+#: includes/admin/class-cartlum-admin-settings.php:1115
 msgid "Delivery (order marked Completed, or the courier reports it delivered)"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1072
+#: includes/admin/class-cartlum-admin-settings.php:1117
 msgid "Use “the order” if you do not mark orders Completed and no courier reports delivery to Cartlum."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1075
+#: includes/admin/class-cartlum-admin-settings.php:1120
 msgid "Days to wait"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1079
+#: includes/admin/class-cartlum-admin-settings.php:1124
 msgid "Give the parcel time to arrive and be used, e.g. 5 days after the order or 2 days after delivery. No SMS goes out during quiet hours; it waits until they end."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1082
+#: includes/admin/class-cartlum-admin-settings.php:1127
 msgid "Request text"
 msgstr ""
 
 #. translators: %s: default message
-#: includes/admin/class-cartlum-admin-settings.php:1085
+#: includes/admin/class-cartlum-admin-settings.php:1130
 msgid "Must contain {review_link}. You can also use {name}, {order}, {items}, {store} and the other order SMS placeholders."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1088
+#: includes/admin/class-cartlum-admin-settings.php:1133
 msgid "Publish reviews straight away"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1090
+#: includes/admin/class-cartlum-admin-settings.php:1135
 msgid "Off: new reviews wait in Products → Reviews until you approve them. Each review also shows as a note on its order."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1097
+#: includes/admin/class-cartlum-admin-settings.php:1142
 #: includes/admin/class-cartlum-admin-today.php:86
 msgid "Fake-order protection"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1099
+#: includes/admin/class-cartlum-admin-settings.php:1144
 msgid "Stops blocked numbers, repeat orders and bots at checkout, and shows staff each number’s order history on the Orders screen. Shop managers placing orders are never stopped."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1102
+#: includes/admin/class-cartlum-admin-settings.php:1147
 msgid "Repeat order wait (minutes)"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1106
+#: includes/admin/class-cartlum-admin-settings.php:1151
 msgid "A number that ordered within this time cannot order again online; it is told its earlier order number and asked to call. 0 = off."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1109
+#: includes/admin/class-cartlum-admin-settings.php:1154
 msgid "Orders per number per day"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1113
+#: includes/admin/class-cartlum-admin-settings.php:1158
 msgid "Cancelled and failed orders do not count. 0 = no limit."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1116
+#: includes/admin/class-cartlum-admin-settings.php:1161
 msgid "Orders per IP address per day"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1120
+#: includes/admin/class-cartlum-admin-settings.php:1165
 msgid "Stops one device ordering under many numbers. Many mobile customers can share one address, so keep this generous. 0 = no limit."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1123
+#: includes/admin/class-cartlum-admin-settings.php:1168
 #: includes/admin/class-cartlum-admin-today.php:81
 msgid "Cancellation reasons"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1125
+#: includes/admin/class-cartlum-admin-settings.php:1170
 msgid "Pick why an order was cancelled on the order screen; see the reasons, and the cancelled orders still missing one, on Fake Orders."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1128
+#: includes/admin/class-cartlum-admin-settings.php:1173
 msgid "Earlier reason field"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1130
+#: includes/admin/class-cartlum-admin-settings.php:1175
 msgid "If a snippet or plugin saved cancellation reasons before Cartlum, enter the order meta key it used (e.g. _myshop_cancel_reason) and those reasons show in Cartlum too. They must use the same reason codes (no_answer, declined_on_call …). Several keys: separate with commas. Empty = none."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1133
+#: includes/admin/class-cartlum-admin-settings.php:1178
 msgid "Blocked numbers, IP addresses and devices"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1135
+#: includes/admin/class-cartlum-admin-settings.php:1180
 msgid "One per line. Any way of writing a number works (01712345678, +8801712345678). IP addresses can be single (103.4.5.6) or ranges (103.4.5.0/24). Devices are added from an order’s screen, as are numbers and IP addresses."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1138
+#: includes/admin/class-cartlum-admin-settings.php:1183
 msgid "Message to blocked customers"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1140
+#: includes/admin/class-cartlum-admin-settings.php:1185
 msgid "Empty = “We cannot take this order online. Please call us to order.”"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1143
+#: includes/admin/class-cartlum-admin-settings.php:1188
 msgid "“Often cancels” after"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1147
+#: includes/admin/class-cartlum-admin-settings.php:1192
 msgid "Cancelled orders before a number is marked “Often cancels” (when it also cancelled at least as many as it completed). Its new orders get a note to call before shipping."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1150
+#: includes/admin/class-cartlum-admin-settings.php:1195
 #: includes/admin/class-cartlum-admin-today.php:87
 msgid "SMS code for risky orders"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1152
+#: includes/admin/class-cartlum-admin-settings.php:1197
 msgid "Cash-on-delivery customers confirm their number with a code before ordering when the number often cancels, a new number orders a large amount, or the connection already ordered twice today. Everyone else orders as before. Works on classic checkouts (also CartFlows and Cartlum’s), not the block checkout. Needs an SMS gateway."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1155
+#: includes/admin/class-cartlum-admin-settings.php:1200
 msgid "Code for new numbers from"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1159
+#: includes/admin/class-cartlum-admin-settings.php:1204
 msgid "A number with no completed orders yet gets a code when the order is at least this much. 0 = not for this reason."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1162
+#: includes/admin/class-cartlum-admin-settings.php:1207
 msgid "Order code message"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1164
+#: includes/admin/class-cartlum-admin-settings.php:1209
 msgid "Use {code} and {store}. Empty = “{code} is your {store} order code. It expires in 10 minutes.”"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1175
+#: includes/admin/class-cartlum-admin-settings.php:1220
 msgid "Automatic reminder"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1177
+#: includes/admin/class-cartlum-admin-settings.php:1222
 msgid "Send a reminder automatically after a cart is abandoned. It stops as soon as the customer orders, unsubscribes, or you stop it on the cart."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1180
+#: includes/admin/class-cartlum-admin-settings.php:1225
 msgid "Send after (minutes)"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1184
+#: includes/admin/class-cartlum-admin-settings.php:1229
 msgid "Counted from the moment the cart is marked abandoned."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1187
+#: includes/admin/class-cartlum-admin-settings.php:1232
 msgid "Send by"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1191
+#: includes/admin/class-cartlum-admin-settings.php:1236
 msgid "Email (uses the Email tab’s message)"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1195
+#: includes/admin/class-cartlum-admin-settings.php:1240
 #: includes/admin/views/cart.php:149
 msgid "SMS message"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1197
+#: includes/admin/class-cartlum-admin-settings.php:1242
 msgid "Add {coupon} to include a one-time coupon. Without it no coupon is created, which keeps your margin for customers who would have bought anyway."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1200
+#: includes/admin/class-cartlum-admin-settings.php:1245
 msgid "Quiet hours from"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1205
+#: includes/admin/class-cartlum-admin-settings.php:1250
 msgid "Quiet hours until"
 msgstr ""
 
 #. translators: %s: timezone name
-#: includes/admin/class-cartlum-admin-settings.php:1209
+#: includes/admin/class-cartlum-admin-settings.php:1254
 #, php-format
 msgid "No automatic messages in this window; they wait until it ends. Store time zone: %s. Same hour in both = no quiet hours."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1212
+#: includes/admin/class-cartlum-admin-settings.php:1257
 msgid "Daily SMS limit"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1216
+#: includes/admin/class-cartlum-admin-settings.php:1261
 msgid "Most automatic SMS per day. Protects your SMS balance. 0 = no limit."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1219
+#: includes/admin/class-cartlum-admin-settings.php:1264
 msgid "Test mode: send to"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1221
+#: includes/admin/class-cartlum-admin-settings.php:1266
 msgid "While a number is set here, every automatic SMS goes to it instead of the customer — use it to check the flow before going live. Leave empty to send to customers."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1228
+#: includes/admin/class-cartlum-admin-settings.php:1273
 msgid "Gateway"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1230
+#: includes/admin/class-cartlum-admin-settings.php:1275
 msgid "— None —"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1245
-#: includes/admin/class-cartlum-admin-settings.php:1254
+#: includes/admin/class-cartlum-admin-settings.php:1290
+#: includes/admin/class-cartlum-admin-settings.php:1299
 msgid "Default message"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1247
+#: includes/admin/class-cartlum-admin-settings.php:1292
 msgid "Keep it short: one SMS is 160 letters in English, 70 in Bangla and other non-Latin scripts."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1256
+#: includes/admin/class-cartlum-admin-settings.php:1301
 msgid "Opens in WhatsApp for you to send."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1263
+#: includes/admin/class-cartlum-admin-settings.php:1308
 msgid "Design"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1266
+#: includes/admin/class-cartlum-admin-settings.php:1311
 msgid "Cartlum design — logo, product photos and a button"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1267
+#: includes/admin/class-cartlum-admin-settings.php:1312
 msgid "Plain — your WooCommerce email style"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1269
+#: includes/admin/class-cartlum-admin-settings.php:1314
 msgid "The design uses the logo and button colour from the Checkout tab (or your theme’s logo). In the message, a line with only {items} becomes the product list and a line with only {cart_link} becomes the button."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1272
+#: includes/admin/class-cartlum-admin-settings.php:1317
 #: includes/admin/views/cart.php:189
 msgid "Subject"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1276
+#: includes/admin/class-cartlum-admin-settings.php:1321
 #: includes/admin/views/cart.php:191
 msgid "Message"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1278
+#: includes/admin/class-cartlum-admin-settings.php:1323
 msgid "Plain text; links become clickable. An unsubscribe line is added automatically."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1285
+#: includes/admin/class-cartlum-admin-settings.php:1330
 msgid "Discount type"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1288
+#: includes/admin/class-cartlum-admin-settings.php:1333
 msgid "Fixed amount"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1289
+#: includes/admin/class-cartlum-admin-settings.php:1334
 msgid "Percentage"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1290
+#: includes/admin/class-cartlum-admin-settings.php:1335
 msgid "Free delivery"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1292
+#: includes/admin/class-cartlum-admin-settings.php:1337
 msgid "Free delivery: the code makes the delivery charge 0, whatever delivery methods you use. The amount below is then not used."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1295
+#: includes/admin/class-cartlum-admin-settings.php:1340
 msgid "Amount"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1301
+#: includes/admin/class-cartlum-admin-settings.php:1346
 msgid "Valid for (days)"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1307
+#: includes/admin/class-cartlum-admin-settings.php:1352
 msgid "Code prefix"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1309
+#: includes/admin/class-cartlum-admin-settings.php:1354
 msgid "Codes look like PREFIX-7KQ2XP. Each works once, for one cart."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1316
+#: includes/admin/class-cartlum-admin-settings.php:1361
 msgid "Delete carts after (days)"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1320
+#: includes/admin/class-cartlum-admin-settings.php:1365
 msgid "0 keeps them forever."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1323
+#: includes/admin/class-cartlum-admin-settings.php:1368
 msgid "Delete all data on uninstall"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1327
+#: includes/admin/class-cartlum-admin-settings.php:1372
 msgid "Share usage with Cartlum"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1329
+#: includes/admin/class-cartlum-admin-settings.php:1374
 msgid "Once a week, sends cartlum.com your site address, store name, admin email, your WordPress, WooCommerce, PHP and Cartlum versions, and which Cartlum features are switched on. Never customers, orders, carts, messages or keys."
 msgstr ""
 
 #. translators: %d: number of settings
-#: includes/admin/class-cartlum-admin-settings.php:1448
+#: includes/admin/class-cartlum-admin-settings.php:1493
 #, php-format
 msgid "More options (%d)"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1474
+#: includes/admin/class-cartlum-admin-settings.php:1519
 msgid "Insert into the message you are editing"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1481
+#: includes/admin/class-cartlum-admin-settings.php:1526
 #: includes/admin/class-cartlum-admin.php:467
 msgid "You have unsaved changes"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1482
+#: includes/admin/class-cartlum-admin-settings.php:1527
 #: includes/admin/class-cartlum-cancel-reasons.php:271
 msgid "Save"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1501
+#: includes/admin/class-cartlum-admin-settings.php:1546
 #: includes/admin/class-cartlum-admin-setup.php:227
 msgid "Send a test SMS"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1506
+#: includes/admin/class-cartlum-admin-settings.php:1551
 msgid "Send test"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1508
+#: includes/admin/class-cartlum-admin-settings.php:1553
 msgid "Save your settings first — the test uses the saved ones."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1586
+#: includes/admin/class-cartlum-admin-settings.php:1631
 #: includes/admin/class-cartlum-admin.php:472
 msgid "Saved — leave empty to keep"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1621
+#: includes/admin/class-cartlum-admin-settings.php:1666
 msgid "Your session ran out. Reload the page and save again."
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1714
+#: includes/admin/class-cartlum-admin-settings.php:1759
 msgid "Settings saved, but please check:"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-settings.php:1718
+#: includes/admin/class-cartlum-admin-settings.php:1763
 msgid "Settings saved."
 msgstr ""
 
@@ -2751,7 +2820,7 @@ msgstr ""
 #: includes/admin/class-cartlum-admin.php:556
 #: includes/admin/class-cartlum-carts-table.php:146
 #: includes/admin/views/cart.php:45
-#: includes/class-cartlum-restore.php:217
+#: includes/class-cartlum-restore.php:220
 msgid "Unsubscribed"
 msgstr ""
 
@@ -4190,6 +4259,191 @@ msgstr ""
 msgid "this number already got a reminder for another cart in the last 24 hours"
 msgstr ""
 
+#: includes/class-cartlum-gift-ask.php:90
+msgid "Husband"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:91
+msgid "Boyfriend"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:92
+msgid "Dad"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:93
+msgid "Brother"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:94
+msgid "Bestie"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:110
+msgid "I really like this 🥺 Will you buy it for me?"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:111
+msgid "Just look, I’m not saying anything… 👀"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:112
+msgid "This would make a lovely birthday gift 😌"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:113
+msgid "You always ask what I want: this! 💝"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:114
+msgid "Cash on delivery: pay when it arrives 😁"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:229
+#: includes/class-cartlum-gift-ask.php:283
+msgid "Ask for it as a gift"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:230
+#: includes/class-cartlum-gift-ask.php:284
+msgid "Ask someone who loves you to buy it"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:231
+msgid "Ask as a gift"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:232
+msgid "Cash on delivery • Delivery all over the country"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:233
+msgid "Someone has asked you for this as a gift! Cash on delivery: pay when it arrives. At checkout, give the name and address of the person it is for 🎁"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:234
+msgid "💝 You have been asked for a gift!"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:235
+msgid "💝 Gift wish card"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:236
+#: includes/class-cartlum-popup.php:131
+msgid "Close"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:237
+msgid "Preview of the gift wish card"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:238
+msgid "Pick a design"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:239
+msgid "Who are you asking?"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:240
+msgid "No name"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:241
+msgid "What will you say?"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:242
+msgid "✍️ I’ll write my own"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:243
+msgid "Write your message…"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:244
+msgid "I really like this 💝"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:245
+msgid "📤 Share"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:246
+msgid "Send on Messenger"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:247
+msgid "Send on WhatsApp"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:248
+msgid "🔗 Copy link"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:249
+msgid "⬇️ Save picture"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:250
+msgid "If the picture does not save, press and hold it to save it"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:251
+msgid "Message and link copied ✅"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:252
+msgid "If Messenger did not open: the message is copied, paste it in Messenger"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:253
+msgid "💌 I want this gift"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:254
+msgid "Scan to see it 💕"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:255
+msgid "✅ Cash on delivery"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:256
+msgid "💕 Pink"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:257
+msgid "🦋 Dreamy"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:258
+msgid "🌹 Royal"
+msgstr ""
+
+#: includes/class-cartlum-gift-ask.php:406
+msgid "Off. Switch it on below and save: every product page that can be ordered gets the button under Add to cart."
+msgstr ""
+
+#. translators: 1: cards opened, 2: cards shared, 3: visits from cards
+#: includes/class-cartlum-gift-ask.php:413
+#, php-format
+msgid "On. So far: %1$d cards made, %2$d shared, %3$d visits from shared cards."
+msgstr ""
+
+#. translators: 1: number of orders, 2: their total
+#: includes/class-cartlum-gift-ask.php:419
+#, php-format
+msgid "Last 30 days: %1$d order from a card, %2$s."
+msgid_plural "Last 30 days: %1$d orders from a card, %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-cartlum-gift-ask.php:432
+msgid "When you open a product from a gift wish card someone shared with you, we set a cookie named cartlum_gift for 7 days that holds only the product’s number, so we know an order came from a card. The card itself is made on your own phone and is not sent to us."
+msgstr ""
+
 #: includes/class-cartlum-messages.php:22
 msgid "Customer first name"
 msgstr ""
@@ -4473,10 +4727,6 @@ msgstr ""
 msgid "%s is not a valid mobile number."
 msgstr ""
 
-#: includes/class-cartlum-popup.php:131
-msgid "Close"
-msgstr ""
-
 #: includes/class-cartlum-popup.php:134
 msgid "Save your cart?"
 msgstr ""
@@ -4710,11 +4960,11 @@ msgstr ""
 msgid "Some items in your saved cart are no longer available."
 msgstr ""
 
-#: includes/class-cartlum-restore.php:216
+#: includes/class-cartlum-restore.php:219
 msgid "You will not receive any more reminders about this cart."
 msgstr ""
 
-#: includes/class-cartlum-restore.php:221
+#: includes/class-cartlum-restore.php:224
 msgid "Back to the shop"
 msgstr ""
 
@@ -4766,19 +5016,19 @@ msgstr ""
 msgid "We save your details so we can help if your order does not go through."
 msgstr ""
 
-#: includes/class-cartlum-settings.php:167
+#: includes/class-cartlum-settings.php:176
 msgid "Hi {name}, you left something in your cart at {store}. Complete your order here: {cart_link}"
 msgstr ""
 
-#: includes/class-cartlum-settings.php:170
+#: includes/class-cartlum-settings.php:179
 msgid "Hi {name}! This is {store}. You were about to order {items}. Can we help you finish? Your cart is saved here: {cart_link}"
 msgstr ""
 
-#: includes/class-cartlum-settings.php:174
+#: includes/class-cartlum-settings.php:183
 msgid "You left something behind at {store}"
 msgstr ""
 
-#: includes/class-cartlum-settings.php:175
+#: includes/class-cartlum-settings.php:184
 msgid ""
 "Hi {name},\n"
 "\n"
@@ -4792,7 +5042,7 @@ msgid ""
 "{store}"
 msgstr ""
 
-#: includes/class-cartlum-settings.php:187
+#: includes/class-cartlum-settings.php:196
 msgid "Hi {name}, your cart at {store} is saved. Finish your order here: {cart_link}"
 msgstr ""
 
@@ -5053,7 +5303,7 @@ msgstr ""
 msgid "Test event sent. Check your Zapier, Make or Pabbly scenario for it."
 msgstr ""
 
-#: includes/class-cartlum.php:191
+#: includes/class-cartlum.php:193
 msgid "Cartlum needs WooCommerce to be installed and active."
 msgstr ""
 

@@ -4,7 +4,7 @@ Tags: abandoned cart, fake order, cash on delivery, order sms, automation
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.51.0
+Stable tag: 0.52.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -50,9 +50,12 @@ Cartlum is for WooCommerce stores that sell cash on delivery, where customers ch
 * **Order again** (optional): one tap puts an earlier order back in the cart and opens a filled-in checkout, from My Account or from {reorder_link} in an order SMS; returning guests find the checkout filled in from their last order.
 * **Option buttons** (optional): colours and sizes as buttons instead of drop-down lists, with unavailable choices crossed out.
 * **Cart page settings** (optional): choose where Add to cart leads (stay, cart or checkout), skip the cart page, ask for the mobile number on the cart page, and give free delivery from an amount with a "how much more" bar on the cart and checkout.
+* **Gift wish card** (optional): an "Ask for it as a gift" button on product pages makes a cute card with the product, its price and a QR code that shoppers send to someone on Messenger or WhatsApp, asking them to buy it.
 * **Thank-you page**: your message, the order, a video, "follow us" links and your own text after an order, in the order you choose.
 * **Bangla included**, and a "Language for customers" setting to show shoppers Bangla while your admin stays in English.
 * Unsubscribe link in every message, automatic data deletion, and WordPress privacy export/erase support.
+
+Bundled library: qrcode-generator 2.0.4 by Kazuhiko Arase (MIT licence), which draws the QR code on the gift wish card.
 
 == External services ==
 
@@ -123,6 +126,9 @@ It can, for stores that only used CartFlows for a shorter checkout. CartFlows' g
 
 == Changelog ==
 
+= 0.52.0 =
+* Gift wish card (Offers → Gift wish card): an "Ask for it as a gift" button under Add to cart. Shoppers pick a design, who they are asking (husband, boyfriend, dad…) and a line to say, and get a picture card with the product's photo, price and a QR code, ready to share on Messenger or WhatsApp or to save. Whoever opens the link sees a note that someone asked them for this gift, and orders it cash on delivery. The card is made on the shopper's phone; nothing is uploaded. The tab counts cards made and shared, visits from cards and the orders they brought. Off by default.
+
 = 0.51.0 =
 * A saved cart keeps the address the customer typed at checkout. When the reminder link opens in another browser (often the case when the shopper used Facebook's own browser), the checkout is filled in with the name, number, address and district again, instead of only the name and number.
 * The address is shown on the cart's page, in the carts CSV export and in WordPress's personal data export. The suggested privacy policy text says it is saved.
@@ -151,11 +157,4 @@ It can, for stores that only used CartFlows for a shorter checkout. CartFlows' g
 * Fake-order protection with Cartlum Cloud: phone numbers blocked in your Cartlum Cloud business are refused at your checkout too, even when the store's own fake-order protection is off. The customer sees your blocked-order message, or Cartlum Cloud's. The list comes with the 5-minute check, so the checkout never waits for Cartlum Cloud and keeps working when it cannot be reached.
 * Fixed: menu icons in Cartlum's admin showed only their first line (Today, Orders, Incomplete Orders, Customers and others looked broken).
 
-= 0.45.0 =
-* Product video: add a YouTube, Facebook or Vimeo link, or an MP4 file, on a product's edit screen (General tab). It shows as the second picture of the product's photos.
-* Pre-orders: mark a product as shipping from a date, or some days after the order. Its page shows "Pre-order · probable delivery 28–30 Dec" under the price, it can be ordered when out of stock, and it shows "Pre-order" instead of "Out of stock". Set the delivery days inside and outside your district under Checkout → Buy now & buttons.
-* My Account → Track order (with Order tracking on): the customer's orders of the last 30 days on one page, the ones still on their way first.
-* On phones, the My Account menu wraps onto lines instead of scrolling sideways.
-* Phone login: after a refused number, tapping again gives the same answer instead of "code expired".
-* SMS balance alert: when your SMS provider refuses messages because the balance is empty, Cartlum emails the site admin (at most once a day) and shows a red notice in WordPress admin until an SMS goes out again.
-* Cartlum Cloud connector (Cartlum → Cartlum Cloud): connect your store to your Cartlum Cloud business with the code from the Cloud panel. Orders, products and abandoned carts go to the Cloud in the background; statuses, stock, prices, calls and Steadfast tracking set in the Cloud come back to the store, and the Cloud can create and update products.
+Older versions: see changelog.txt in the plugin folder.

@@ -140,6 +140,7 @@ class Cartlum_Privacy {
 					__( 'When you enter your phone number or email address at checkout, we save it, with the name and address you have typed, together with the contents of your cart before you place the order, so that we can help you finish the order if it does not go through. We may contact you by SMS, phone, WhatsApp or email about that cart. Every message has a link to stop further reminders. Saved carts are deleted automatically after a set period.', 'cartlum' )
 					. "\n\n" . __( 'To count how many visitors view, add to cart and buy each product, we set a cookie named cartlum_src that holds only where you came from (for example "facebook") for 30 days. These counts hold no details about you.', 'cartlum' )
 					. Cartlum_Tags::policy_text()
+					. Cartlum_Gift_Ask::policy_text()
 				)
 			)
 		);

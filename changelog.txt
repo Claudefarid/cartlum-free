@@ -1,5 +1,14 @@
 Cartlum changelog (older versions; the newest are in readme.txt)
 
+= 0.45.0 =
+* Product video: add a YouTube, Facebook or Vimeo link, or an MP4 file, on a product's edit screen (General tab). It shows as the second picture of the product's photos.
+* Pre-orders: mark a product as shipping from a date, or some days after the order. Its page shows "Pre-order · probable delivery 28–30 Dec" under the price, it can be ordered when out of stock, and it shows "Pre-order" instead of "Out of stock". Set the delivery days inside and outside your district under Checkout → Buy now & buttons.
+* My Account → Track order (with Order tracking on): the customer's orders of the last 30 days on one page, the ones still on their way first.
+* On phones, the My Account menu wraps onto lines instead of scrolling sideways.
+* Phone login: after a refused number, tapping again gives the same answer instead of "code expired".
+* SMS balance alert: when your SMS provider refuses messages because the balance is empty, Cartlum emails the site admin (at most once a day) and shows a red notice in WordPress admin until an SMS goes out again.
+* Cartlum Cloud connector (Cartlum → Cartlum Cloud): connect your store to your Cartlum Cloud business with the code from the Cloud panel. Orders, products and abandoned carts go to the Cloud in the background; statuses, stock, prices, calls and Steadfast tracking set in the Cloud come back to the store, and the Cloud can create and update products.
+
 = 0.44.0 =
 * New SMS gateway for Bangladesh: Zend SMS (Integrations → SMS). Enter your API key and an approved sender ID.
 * With phone login on, the customer's My Account pages after logging in (menu, orders, addresses, account details) now have Cartlum's look instead of the theme's bare lists. On phones the menu is a row of buttons.

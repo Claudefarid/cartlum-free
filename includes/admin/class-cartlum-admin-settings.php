@@ -46,6 +46,7 @@ class Cartlum_Admin_Settings {
 			'cart'           => __( 'Cart page', 'cartlum' ),
 			'thankyou'       => __( 'Thank-you page', 'cartlum' ),
 			'product'        => __( 'Buy now & buttons', 'cartlum' ),
+			'gift_ask'       => __( 'Gift wish card', 'cartlum' ),
 			'popup'          => __( 'Popup', 'cartlum' ),
 			'account'        => __( 'Customer login', 'cartlum' ),
 			'ai_shop'        => __( 'AI assistants', 'cartlum' ),
@@ -139,10 +140,10 @@ class Cartlum_Admin_Settings {
 				'view'  => '',
 			),
 			// Pro's tools for bigger orders, and for bringing customers back; without Pro, Offers has
-			// only the popups and Loyalty has no tabs and stays out of the menu.
+			// only the gift wish card and the popups, and Loyalty has no tabs and stays out of the menu.
 			'cartlum-offers'       => array(
 				'label' => __( 'Offers', 'cartlum' ),
-				'tabs'  => array( 'bundles', 'qty_offers', 'bump', 'upsells', 'reco', 'popup' ),
+				'tabs'  => array( 'bundles', 'qty_offers', 'bump', 'upsells', 'reco', 'gift_ask', 'popup', 'spin' ),
 				'view'  => '',
 			),
 			'cartlum-loyalty'      => array(
@@ -434,6 +435,7 @@ class Cartlum_Admin_Settings {
 			'automation'     => __( 'Reminders sent by themselves to people who left their cart. They stop as soon as the customer orders.', 'cartlum' ),
 			'texts'          => __( 'What your reminder messages say, by SMS, WhatsApp and email.', 'cartlum' ),
 			'coupons'        => __( 'One-time discount codes you can add to reminders.', 'cartlum' ),
+			'gift_ask'       => __( 'A button on product pages: shoppers make a cute card asking someone to buy them the product, and send it on Messenger or WhatsApp.', 'cartlum' ),
 			'popup'          => __( 'Asks shoppers for their mobile number before they leave, so the cart is saved.', 'cartlum' ),
 			'capture'        => __( 'When a cart counts as abandoned, and how long Cartlum keeps trying.', 'cartlum' ),
 			'orders'         => __( 'Text messages about orders: to your customer, and to your own numbers.', 'cartlum' ),
@@ -733,6 +735,49 @@ class Cartlum_Admin_Settings {
 					);
 				}
 				return $fields;
+			case 'gift_ask':
+				return array(
+					'gift_ask_enabled'  => array(
+						'label' => __( 'Show “Ask for it as a gift”', 'cartlum' ),
+						'type'  => 'checkbox',
+						'help'  => __( 'A button under Add to cart on every product that can be ordered. The shopper picks a design, who they are asking and what to say, and gets a picture card with the product’s photo, price and a QR code. They share it on Messenger or WhatsApp, or save it. Whoever opens the link sees a note that someone asked them for this gift. The card is made on the shopper’s phone; nothing is uploaded. Put the button somewhere else with the shortcode [cartlum_gift_ask] or a link to #cartlum-gift-ask.', 'cartlum' ),
+					),
+					'gift_ask_photo'    => array(
+						'label' => __( 'Also on the product photo', 'cartlum' ),
+						'type'  => 'checkbox',
+						'help'  => __( 'A small “Ask as a gift” pill at the bottom of the main photo.', 'cartlum' ),
+					),
+					'gift_ask_button'   => array(
+						'label' => __( 'Button', 'cartlum' ),
+						'type'  => 'text',
+						'help'  => __( 'Empty = “Ask for it as a gift”', 'cartlum' ),
+					),
+					'gift_ask_sub'      => array(
+						'label' => __( 'Small line under it', 'cartlum' ),
+						'type'  => 'text',
+						'help'  => __( 'Empty = “Ask someone who loves you to buy it”', 'cartlum' ),
+					),
+					'gift_ask_people'   => array(
+						'label' => __( 'Who they can ask', 'cartlum' ),
+						'type'  => 'textarea',
+						'help'  => __( 'One per line, at most 8, each up to 20 characters. Empty = Husband, Boyfriend, Dad, Brother, Bestie. “No name” is always there too.', 'cartlum' ),
+					),
+					'gift_ask_messages' => array(
+						'label' => __( 'Ready lines', 'cartlum' ),
+						'type'  => 'textarea',
+						'help'  => __( 'One per line, at most 8. Shoppers can also write their own. Empty = five lines such as “I really like this 🥺 Will you buy it for me?”', 'cartlum' ),
+					),
+					'gift_ask_footer'   => array(
+						'label' => __( 'Line at the bottom of the card', 'cartlum' ),
+						'type'  => 'text',
+						'help'  => __( 'Under your shop’s address. Empty = “Cash on delivery • Delivery all over the country”', 'cartlum' ),
+					),
+					'gift_ask_banner'   => array(
+						'label' => __( 'Note for whoever gets the card', 'cartlum' ),
+						'type'  => 'textarea',
+						'help'  => __( 'Shown above the product to people who open a shared card. Empty = “Someone has asked you for this as a gift! Cash on delivery: pay when it arrives. At checkout, give the name and address of the person it is for 🎁”', 'cartlum' ),
+					),
+				);
 			case 'popup':
 				return array(
 					'popup_enabled' => array(
