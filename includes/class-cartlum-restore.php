@@ -170,6 +170,28 @@ class Cartlum_Restore {
 		if ( $cart->name && ! $customer->get_billing_first_name() ) {
 			$customer->set_billing_first_name( $cart->name );
 		}
+		// The address typed with the cart, unless this browser already holds one. Shipping too: the
+		// block checkout shows the shipping address first.
+		$address = Cartlum_Carts::address( $cart );
+		if ( ! empty( $address['address_1'] ) ) {
+			foreach ( array( 'billing', 'shipping' ) as $type ) {
+				if ( '' !== (string) $customer->{'get_' . $type . '_address_1'}() ) {
+					continue;
+				}
+				// Country first: the district is read against it.
+				foreach ( array_merge( array( 'country' ), array_diff( Cartlum_Carts::ADDRESS, array( 'country' ) ) ) as $field ) {
+					if ( isset( $address[ $field ] ) ) {
+						$customer->{'set_' . $type . '_' . $field}( $address[ $field ] );
+					}
+				}
+				if ( 'shipping' === $type && $cart->name && ! $customer->get_shipping_first_name() ) {
+					$customer->set_shipping_first_name( $cart->name );
+				}
+				if ( 'shipping' === $type && $cart->phone && ! $customer->get_shipping_phone() ) {
+					$customer->set_shipping_phone( '+' . $cart->phone );
+				}
+			}
+		}
 		$customer->save();
 	}
 

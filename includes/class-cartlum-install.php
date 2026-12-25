@@ -108,6 +108,7 @@ class Cartlum_Install {
 			phone varchar(20) NOT NULL DEFAULT '',
 			email varchar(190) NOT NULL DEFAULT '',
 			name varchar(190) NOT NULL DEFAULT '',
+			address text NULL,
 			cart_contents longtext NOT NULL,
 			cart_total decimal(19,4) NOT NULL DEFAULT 0,
 			currency char(3) NOT NULL DEFAULT '',

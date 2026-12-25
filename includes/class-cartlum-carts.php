@@ -22,6 +22,11 @@ class Cartlum_Carts {
 	const OPEN = array( 'active', 'abandoned' );
 
 	/**
+	 * WooCommerce address fields kept with a cart (column address, JSON).
+	 */
+	const ADDRESS = array( 'address_1', 'address_2', 'city', 'state', 'postcode', 'country' );
+
+	/**
 	 * Current time in UTC, MySQL format. Everything is stored in UTC.
 	 *
 	 * @return string
@@ -174,6 +179,33 @@ class Cartlum_Carts {
 	public static function items( $cart ) {
 		$items = json_decode( (string) $cart->cart_contents, true );
 		return is_array( $items ) ? $items : array();
+	}
+
+	/**
+	 * The address the customer typed at checkout, as WooCommerce's address fields.
+	 *
+	 * @param object $cart Row.
+	 * @return array { address_1, address_2, city, state, postcode, country }, only those typed.
+	 */
+	public static function address( $cart ) {
+		$address = isset( $cart->address ) ? json_decode( (string) $cart->address, true ) : null;
+		return is_array( $address ) ? array_intersect_key( array_map( 'strval', $address ), array_flip( self::ADDRESS ) ) : array();
+	}
+
+	/**
+	 * The address on one line, with the district's name ("House 7, Mirpur, Dhaka").
+	 *
+	 * @param object $cart Row.
+	 * @return string
+	 */
+	public static function address_text( $cart ) {
+		$a = self::address( $cart );
+		if ( ! empty( $a['state'] ) && function_exists( 'WC' ) && WC()->countries ) {
+			$states     = WC()->countries->get_states( isset( $a['country'] ) ? $a['country'] : WC()->countries->get_base_country() );
+			$a['state'] = isset( $states[ $a['state'] ] ) ? html_entity_decode( $states[ $a['state'] ], ENT_QUOTES, 'UTF-8' ) : $a['state'];
+		}
+		unset( $a['country'] );
+		return implode( ', ', array_unique( array_filter( array_map( 'trim', $a ), 'strlen' ) ) );
 	}
 
 	/**

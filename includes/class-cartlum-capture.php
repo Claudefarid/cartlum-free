@@ -76,7 +76,12 @@ class Cartlum_Capture {
 		$first = isset( $_POST['first_name'] ) ? sanitize_text_field( wp_unslash( $_POST['first_name'] ) ) : '';
 		$last  = isset( $_POST['last_name'] ) ? sanitize_text_field( wp_unslash( $_POST['last_name'] ) ) : '';
 		$block = ! empty( $_POST['block'] );
+		$where = array();
+		foreach ( Cartlum_Carts::ADDRESS as $field ) {
+			$where[ $field ] = isset( $_POST[ $field ] ) ? sanitize_text_field( wp_unslash( $_POST[ $field ] ) ) : '';
+		}
 		// phpcs:enable WordPress.Security.NonceVerification.Missing
+		$where = array_filter( $where, 'strlen' );
 
 		$email = is_email( $email ) ? $email : '';
 		if ( '' === $phone && '' === $email ) {
@@ -87,8 +92,10 @@ class Cartlum_Capture {
 			array(
 				'phone'  => $phone,
 				'email'  => $email,
-				'name'   => trim( $first . ' ' . $last ),
-				'source' => $block ? 'block' : 'classic',
+				'name'    => trim( $first . ' ' . $last ),
+				'source'  => $block ? 'block' : 'classic',
+				// Only the country (preselected) is not an address yet.
+				'address' => array_diff_key( $where, array( 'country' => 1 ) ) ? wp_json_encode( $where ) : '',
 			)
 		);
 		wp_send_json_success( array( 'saved' => (bool) $id ) );
@@ -97,7 +104,7 @@ class Cartlum_Capture {
 	/**
 	 * Saves the current WooCommerce cart against this session.
 	 *
-	 * @param array $contact { phone, email, name, source }.
+	 * @param array $contact { phone, email, name, source, address (JSON, see Cartlum_Carts::address()) }.
 	 * @return int Cart id, or 0 when there was nothing to save.
 	 */
 	public static function save( array $contact ) {
@@ -129,7 +136,7 @@ class Cartlum_Capture {
 				'updated_at'  => Cartlum_Carts::now(),
 			)
 		);
-		foreach ( array( 'phone', 'email', 'name', 'source' ) as $field ) {
+		foreach ( array( 'phone', 'email', 'name', 'source', 'address' ) as $field ) {
 			if ( ! empty( $contact[ $field ] ) ) {
 				$data[ $field ] = $contact[ $field ];
 			}

@@ -3,7 +3,8 @@
  *
  * Works on the classic checkout (#billing_phone ...) and the block checkout (#billing-phone,
  * #shipping-phone, #email ...). Sends only when a usable phone or email is present, waits until
- * typing pauses, and never sends the same details twice.
+ * typing pauses, and never sends the same details twice. The address goes with them, so the cart
+ * link fills it in again in another browser (the SMS often opens outside Facebook's own browser).
  */
 ( function () {
 	'use strict';
@@ -17,9 +18,17 @@
 		phone: [ '#billing_phone', '#billing-phone', '#shipping-phone', '#shipping_phone' ],
 		email: [ '#billing_email', '#email', '#billing-email' ],
 		first_name: [ '#billing_first_name', '#billing-first_name', '#shipping-first_name' ],
-		last_name: [ '#billing_last_name', '#billing-last_name', '#shipping-last_name' ]
+		last_name: [ '#billing_last_name', '#billing-last_name', '#shipping-last_name' ],
+		address_1: [ '#billing_address_1', '#shipping-address_1', '#billing-address_1' ],
+		address_2: [ '#billing_address_2', '#shipping-address_2', '#billing-address_2' ],
+		city: [ '#billing_city', '#shipping-city', '#billing-city' ],
+		state: [ '#billing_state', '#shipping-state', '#billing-state' ],
+		postcode: [ '#billing_postcode', '#shipping-postcode', '#billing-postcode' ],
+		country: [ '#billing_country', '#shipping-country', '#billing-country' ]
 	};
-	var ALL = [].concat( FIELDS.phone, FIELDS.email, FIELDS.first_name, FIELDS.last_name ).join( ',' );
+	var ALL = Object.keys( FIELDS ).reduce( function ( list, k ) {
+		return list.concat( FIELDS[ k ] );
+	}, [] ).join( ',' );
 
 	var timer = null;
 	var lastSent = '';
@@ -50,6 +59,12 @@
 			email: value( FIELDS.email ),
 			first_name: value( FIELDS.first_name ),
 			last_name: value( FIELDS.last_name ),
+			address_1: value( FIELDS.address_1 ),
+			address_2: value( FIELDS.address_2 ),
+			city: value( FIELDS.city ),
+			state: value( FIELDS.state ),
+			postcode: value( FIELDS.postcode ),
+			country: value( FIELDS.country ),
 			block: document.querySelector( '.wc-block-checkout' ) ? '1' : ''
 		};
 		// A phone needs at least 8 digits, an email an @ and a dot after it. Anything less is
@@ -116,6 +131,12 @@
 			schedule();
 		}
 	}, true );
+
+	// The classic checkout's district and country boxes (select2) announce a choice through jQuery
+	// only, which the listener above does not hear.
+	if ( window.jQuery ) {
+		window.jQuery( document.body ).on( 'change', ALL, schedule );
+	}
 
 	// Leaving the page mid-typing: send what we have.
 	window.addEventListener( 'pagehide', function () {

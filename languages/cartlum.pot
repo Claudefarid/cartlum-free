@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Cartlum – Cart Recovery, Fake Order Protection & Automation for WooCommerce 0.50.0\n"
+"Project-Id-Version: Cartlum – Cart Recovery, Fake Order Protection & Automation for WooCommerce 0.51.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cartlum\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-24T16:38:03+00:00\n"
+"POT-Creation-Date: 2026-12-25T10:10:38+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: cartlum\n"
@@ -133,7 +133,7 @@ msgid "Test SMS sent."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-actions.php:335
-#: includes/admin/views/cart.php:226
+#: includes/admin/views/cart.php:231
 #: includes/class-cartlum-phone-login.php:427
 #: includes/class-cartlum-phone-login.php:431
 msgid "Cart"
@@ -149,7 +149,7 @@ msgid "Status"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-actions.php:338
-#: includes/admin/views/cart.php:64
+#: includes/admin/views/cart.php:66
 #: includes/class-cartlum-privacy.php:88
 msgid "Name"
 msgstr ""
@@ -162,7 +162,7 @@ msgstr ""
 #: includes/admin/class-cartlum-admin-actions.php:340
 #: includes/admin/class-cartlum-admin-settings.php:58
 #: includes/admin/class-cartlum-admin-settings.php:292
-#: includes/admin/views/cart.php:130
+#: includes/admin/views/cart.php:135
 #: includes/admin/views/dashboard.php:25
 #: includes/class-cartlum-analytics.php:65
 #: includes/class-cartlum-checkout.php:478
@@ -170,43 +170,48 @@ msgid "Email"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-actions.php:341
+#: includes/class-cartlum-privacy.php:92
+msgid "Address"
+msgstr ""
+
+#: includes/admin/class-cartlum-admin-actions.php:342
 #: includes/class-cartlum-ai-shop.php:439
 #: includes/class-cartlum-feeds.php:404
 msgid "Products"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-actions.php:342
+#: includes/admin/class-cartlum-admin-actions.php:343
 #: includes/class-cartlum-messages.php:26
 msgid "Cart total"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-actions.php:343
+#: includes/admin/class-cartlum-admin-actions.php:344
 msgid "Currency"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-actions.php:344
+#: includes/admin/class-cartlum-admin-actions.php:345
 msgid "Source"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-actions.php:345
+#: includes/admin/class-cartlum-admin-actions.php:346
 msgid "Times contacted"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-actions.php:346
+#: includes/admin/class-cartlum-admin-actions.php:347
 msgid "Call outcome"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-actions.php:347
-#: includes/admin/views/cart.php:68
-#: includes/admin/views/cart.php:256
+#: includes/admin/class-cartlum-admin-actions.php:348
+#: includes/admin/views/cart.php:70
+#: includes/admin/views/cart.php:261
 msgid "Coupon"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-actions.php:348
+#: includes/admin/class-cartlum-admin-actions.php:349
 msgid "Order"
 msgstr ""
 
-#: includes/admin/class-cartlum-admin-actions.php:349
+#: includes/admin/class-cartlum-admin-actions.php:350
 msgid "Order total"
 msgstr ""
 
@@ -530,7 +535,7 @@ msgstr ""
 #: includes/admin/class-cartlum-admin-settings.php:290
 #: includes/admin/class-cartlum-admin-settings.php:1190
 #: includes/admin/class-cartlum-admin-setup.php:39
-#: includes/admin/views/cart.php:128
+#: includes/admin/views/cart.php:133
 #: includes/admin/views/dashboard.php:23
 #: includes/class-cartlum-analytics.php:64
 msgid "SMS"
@@ -1722,7 +1727,7 @@ msgid "Empty = “Order on WhatsApp”."
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:871
-#: includes/admin/views/cart.php:164
+#: includes/admin/views/cart.php:169
 msgid "WhatsApp message"
 msgstr ""
 
@@ -2155,7 +2160,7 @@ msgid "Email (uses the Email tab’s message)"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:1195
-#: includes/admin/views/cart.php:144
+#: includes/admin/views/cart.php:149
 msgid "SMS message"
 msgstr ""
 
@@ -2231,12 +2236,12 @@ msgid "The design uses the logo and button colour from the Checkout tab (or your
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:1272
-#: includes/admin/views/cart.php:184
+#: includes/admin/views/cart.php:189
 msgid "Subject"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-settings.php:1276
-#: includes/admin/views/cart.php:186
+#: includes/admin/views/cart.php:191
 msgid "Message"
 msgstr ""
 
@@ -2496,7 +2501,7 @@ msgstr ""
 
 #: includes/admin/class-cartlum-admin-today.php:106
 #: includes/admin/class-cartlum-admin.php:705
-#: includes/admin/views/cart.php:34
+#: includes/admin/views/cart.php:36
 #: includes/admin/views/dashboard.php:27
 #: includes/admin/views/dashboard.php:52
 msgid "AI call"
@@ -2529,9 +2534,9 @@ msgid "No contact yet · %s waiting"
 msgstr ""
 
 #: includes/admin/class-cartlum-admin-today.php:229
-#: includes/admin/views/cart.php:37
-#: includes/admin/views/cart.php:106
-#: includes/admin/views/cart.php:358
+#: includes/admin/views/cart.php:39
+#: includes/admin/views/cart.php:111
+#: includes/admin/views/cart.php:363
 msgid "Call"
 msgstr ""
 
@@ -2745,8 +2750,8 @@ msgstr ""
 
 #: includes/admin/class-cartlum-admin.php:556
 #: includes/admin/class-cartlum-carts-table.php:146
-#: includes/admin/views/cart.php:43
-#: includes/class-cartlum-restore.php:198
+#: includes/admin/views/cart.php:45
+#: includes/class-cartlum-restore.php:217
 msgid "Unsubscribed"
 msgstr ""
 
@@ -2961,8 +2966,8 @@ msgid "Customer"
 msgstr ""
 
 #: includes/admin/class-cartlum-carts-table.php:41
-#: includes/admin/views/cart.php:65
-#: includes/class-cartlum-privacy.php:92
+#: includes/admin/views/cart.php:67
+#: includes/class-cartlum-privacy.php:96
 msgid "Items"
 msgstr ""
 
@@ -2980,12 +2985,12 @@ msgid "Contacted"
 msgstr ""
 
 #: includes/admin/class-cartlum-carts-table.php:46
-#: includes/admin/views/cart.php:125
+#: includes/admin/views/cart.php:130
 msgid "Reach out"
 msgstr ""
 
 #: includes/admin/class-cartlum-carts-table.php:165
-#: includes/admin/views/cart.php:308
+#: includes/admin/views/cart.php:313
 msgid "Mark as lost"
 msgstr ""
 
@@ -3024,264 +3029,264 @@ msgstr ""
 msgid "A cart appears as soon as a customer types a phone number or email on the checkout page — before they place the order."
 msgstr ""
 
-#: includes/admin/views/cart.php:23
+#: includes/admin/views/cart.php:25
 msgid "Cart saved at checkout"
 msgstr ""
 
-#: includes/admin/views/cart.php:24
+#: includes/admin/views/cart.php:26
 msgid "Marked abandoned"
 msgstr ""
 
-#: includes/admin/views/cart.php:25
+#: includes/admin/views/cart.php:27
 #: includes/admin/views/dashboard.php:46
 msgid "SMS sent"
 msgstr ""
 
-#: includes/admin/views/cart.php:26
+#: includes/admin/views/cart.php:28
 msgid "SMS failed"
 msgstr ""
 
-#: includes/admin/views/cart.php:27
+#: includes/admin/views/cart.php:29
 msgid "Automatic SMS (test mode — sent to your test number)"
 msgstr ""
 
-#: includes/admin/views/cart.php:28
+#: includes/admin/views/cart.php:30
 #: includes/admin/views/dashboard.php:47
 msgid "Email sent"
 msgstr ""
 
-#: includes/admin/views/cart.php:29
+#: includes/admin/views/cart.php:31
 msgid "Email failed"
 msgstr ""
 
-#: includes/admin/views/cart.php:30
+#: includes/admin/views/cart.php:32
 #: includes/admin/views/dashboard.php:48
 msgid "WhatsApp opened"
 msgstr ""
 
-#: includes/admin/views/cart.php:31
+#: includes/admin/views/cart.php:33
 #: includes/admin/views/dashboard.php:49
 msgid "WhatsApp sent"
 msgstr ""
 
-#: includes/admin/views/cart.php:32
+#: includes/admin/views/cart.php:34
 msgid "WhatsApp failed"
 msgstr ""
 
-#: includes/admin/views/cart.php:33
+#: includes/admin/views/cart.php:35
 #: includes/admin/views/dashboard.php:51
 msgid "AI call placed"
 msgstr ""
 
-#: includes/admin/views/cart.php:35
+#: includes/admin/views/cart.php:37
 msgid "AI call not answered or failed"
 msgstr ""
 
-#: includes/admin/views/cart.php:36
+#: includes/admin/views/cart.php:38
 msgid "Automatic WhatsApp (test mode — sent to your test number)"
 msgstr ""
 
-#: includes/admin/views/cart.php:38
+#: includes/admin/views/cart.php:40
 msgid "Customer opened the cart link"
 msgstr ""
 
-#: includes/admin/views/cart.php:39
+#: includes/admin/views/cart.php:41
 msgid "Coupon created"
 msgstr ""
 
-#: includes/admin/views/cart.php:40
+#: includes/admin/views/cart.php:42
 msgid "Recovered — order placed"
 msgstr ""
 
-#: includes/admin/views/cart.php:41
+#: includes/admin/views/cart.php:43
 msgid "Ordered (without contact)"
 msgstr ""
 
-#: includes/admin/views/cart.php:42
+#: includes/admin/views/cart.php:44
 msgid "Order cancelled"
 msgstr ""
 
-#: includes/admin/views/cart.php:44
+#: includes/admin/views/cart.php:46
 msgid "Marked lost"
 msgstr ""
 
-#: includes/admin/views/cart.php:45
+#: includes/admin/views/cart.php:47
 msgid "Reopened"
 msgstr ""
 
-#: includes/admin/views/cart.php:46
+#: includes/admin/views/cart.php:48
 msgid "Automatic message skipped"
 msgstr ""
 
-#: includes/admin/views/cart.php:47
+#: includes/admin/views/cart.php:49
 msgid "Automatic messages stopped"
 msgstr ""
 
-#: includes/admin/views/cart.php:48
+#: includes/admin/views/cart.php:50
 msgid "Automatic message delayed"
 msgstr ""
 
-#: includes/admin/views/cart.php:49
+#: includes/admin/views/cart.php:51
 msgid "Sent to webhook"
 msgstr ""
 
-#: includes/admin/views/cart.php:50
+#: includes/admin/views/cart.php:52
 msgid "Webhook failed"
 msgstr ""
 
-#: includes/admin/views/cart.php:66
-#: includes/admin/views/cart.php:243
+#: includes/admin/views/cart.php:68
+#: includes/admin/views/cart.php:248
 #: templates/checkout/form-checkout.php:97
 #: templates/checkout/review-order.php:102
 #: templates/emails/reminder.php:62
 msgid "Total"
 msgstr ""
 
-#: includes/admin/views/cart.php:67
-#: includes/admin/views/cart.php:248
-#: includes/admin/views/cart.php:250
+#: includes/admin/views/cart.php:69
+#: includes/admin/views/cart.php:253
+#: includes/admin/views/cart.php:255
 msgid "Cart link"
 msgstr ""
 
-#: includes/admin/views/cart.php:69
+#: includes/admin/views/cart.php:71
 msgid "Discount"
 msgstr ""
 
-#: includes/admin/views/cart.php:70
+#: includes/admin/views/cart.php:72
 #: includes/class-cartlum-messages.php:23
 msgid "Store name"
 msgstr ""
 
-#: includes/admin/views/cart.php:74
+#: includes/admin/views/cart.php:76
 msgid "Insert"
 msgstr ""
 
-#: includes/admin/views/cart.php:82
+#: includes/admin/views/cart.php:84
 msgid "All carts"
 msgstr ""
 
 #. translators: %s: time ago
-#: includes/admin/views/cart.php:98
+#: includes/admin/views/cart.php:103
 #, php-format
 msgid "saved %s"
 msgstr ""
 
 #. translators: 1: order link, 2: amount
-#: includes/admin/views/cart.php:116
+#: includes/admin/views/cart.php:121
 #, php-format
 msgid "Order %1$s placed — %2$s."
 msgstr ""
 
-#: includes/admin/views/cart.php:120
+#: includes/admin/views/cart.php:125
 msgid "This cart is closed. You can still contact the customer, but it will not change the result."
 msgstr ""
 
-#: includes/admin/views/cart.php:131
+#: includes/admin/views/cart.php:136
 msgid "Log a call"
 msgstr ""
 
-#: includes/admin/views/cart.php:136
-#: includes/admin/views/cart.php:158
-#: includes/admin/views/cart.php:200
+#: includes/admin/views/cart.php:141
+#: includes/admin/views/cart.php:163
+#: includes/admin/views/cart.php:205
 msgid "No phone number on this cart."
 msgstr ""
 
-#: includes/admin/views/cart.php:138
+#: includes/admin/views/cart.php:143
 msgid "No SMS gateway yet."
 msgstr ""
 
-#: includes/admin/views/cart.php:138
+#: includes/admin/views/cart.php:143
 #: includes/admin/views/dashboard.php:112
 msgid "Set up SMS"
 msgstr ""
 
-#: includes/admin/views/cart.php:150
+#: includes/admin/views/cart.php:155
 msgid "Send SMS"
 msgstr ""
 
-#: includes/admin/views/cart.php:169
+#: includes/admin/views/cart.php:174
 msgid "Opens WhatsApp with this message ready — you press Send."
 msgstr ""
 
-#: includes/admin/views/cart.php:170
+#: includes/admin/views/cart.php:175
 msgid "Open in WhatsApp"
 msgstr ""
 
-#: includes/admin/views/cart.php:178
+#: includes/admin/views/cart.php:183
 msgid "No email address on this cart that can receive mail."
 msgstr ""
 
-#: includes/admin/views/cart.php:192
+#: includes/admin/views/cart.php:197
 msgid "Send email"
 msgstr ""
 
-#: includes/admin/views/cart.php:207
+#: includes/admin/views/cart.php:212
 msgid "How did the call go?"
 msgstr ""
 
-#: includes/admin/views/cart.php:212
+#: includes/admin/views/cart.php:217
 msgid "Note"
 msgstr ""
 
-#: includes/admin/views/cart.php:213
+#: includes/admin/views/cart.php:218
 msgid "Note (optional)"
 msgstr ""
 
-#: includes/admin/views/cart.php:216
+#: includes/admin/views/cart.php:221
 msgid "Save call"
 msgstr ""
 
-#: includes/admin/views/cart.php:252
+#: includes/admin/views/cart.php:257
 msgid "Copy"
 msgstr ""
 
-#: includes/admin/views/cart.php:254
+#: includes/admin/views/cart.php:259
 msgid "Refills this cart and opens checkout."
 msgstr ""
 
-#: includes/admin/views/cart.php:262
+#: includes/admin/views/cart.php:267
 msgid "used or expired"
 msgstr ""
 
-#: includes/admin/views/cart.php:270
+#: includes/admin/views/cart.php:275
 msgid "Create one-time coupon"
 msgstr ""
 
-#: includes/admin/views/cart.php:272
+#: includes/admin/views/cart.php:277
 msgid "Or insert “Coupon” in a message — it is created when needed."
 msgstr ""
 
-#: includes/admin/views/cart.php:277
+#: includes/admin/views/cart.php:282
 msgid "Automatic messages"
 msgstr ""
 
-#: includes/admin/views/cart.php:282
+#: includes/admin/views/cart.php:287
 msgid "Stopped for this cart."
 msgstr ""
 
 #. translators: 1: step number, 2: number of steps, 3: date and time
-#: includes/admin/views/cart.php:285
+#: includes/admin/views/cart.php:290
 #, php-format
 msgid "Step %1$d of %2$d is scheduled for %3$s."
 msgstr ""
 
-#: includes/admin/views/cart.php:287
+#: includes/admin/views/cart.php:292
 msgid "All automatic messages have been sent."
 msgstr ""
 
-#: includes/admin/views/cart.php:289
+#: includes/admin/views/cart.php:294
 msgid "Starts when the cart is abandoned."
 msgstr ""
 
-#: includes/admin/views/cart.php:297
+#: includes/admin/views/cart.php:302
 msgid "Stop automatic messages"
 msgstr ""
 
-#: includes/admin/views/cart.php:310
+#: includes/admin/views/cart.php:315
 msgid "Reopen this cart"
 msgstr ""
 
-#: includes/admin/views/cart.php:318
+#: includes/admin/views/cart.php:323
 msgid "History"
 msgstr ""
 
@@ -3702,7 +3707,7 @@ msgid "Saved. The checkout has your number filled in."
 msgstr ""
 
 #. translators: %s: first day of the week, e.g. 12 Oct
-#: includes/class-cartlum-carts.php:374
+#: includes/class-cartlum-carts.php:406
 #, php-format
 msgid "Week of %s"
 msgstr ""
@@ -4516,15 +4521,15 @@ msgstr ""
 msgid "Saved carts"
 msgstr ""
 
-#: includes/class-cartlum-privacy.php:96
+#: includes/class-cartlum-privacy.php:100
 msgid "Saved"
 msgstr ""
 
-#: includes/class-cartlum-privacy.php:136
-msgid "When you enter your phone number or email address at checkout, we save it together with the contents of your cart before you place the order, so that we can help you finish the order if it does not go through. We may contact you by SMS, phone, WhatsApp or email about that cart. Every message has a link to stop further reminders. Saved carts are deleted automatically after a set period."
+#: includes/class-cartlum-privacy.php:140
+msgid "When you enter your phone number or email address at checkout, we save it, with the name and address you have typed, together with the contents of your cart before you place the order, so that we can help you finish the order if it does not go through. We may contact you by SMS, phone, WhatsApp or email about that cart. Every message has a link to stop further reminders. Saved carts are deleted automatically after a set period."
 msgstr ""
 
-#: includes/class-cartlum-privacy.php:137
+#: includes/class-cartlum-privacy.php:141
 msgid "To count how many visitors view, add to cart and buy each product, we set a cookie named cartlum_src that holds only where you came from (for example \"facebook\") for 30 days. These counts hold no details about you."
 msgstr ""
 
@@ -4705,11 +4710,11 @@ msgstr ""
 msgid "Some items in your saved cart are no longer available."
 msgstr ""
 
-#: includes/class-cartlum-restore.php:197
+#: includes/class-cartlum-restore.php:216
 msgid "You will not receive any more reminders about this cart."
 msgstr ""
 
-#: includes/class-cartlum-restore.php:202
+#: includes/class-cartlum-restore.php:221
 msgid "Back to the shop"
 msgstr ""
 

@@ -1,5 +1,11 @@
 Cartlum changelog (older versions; the newest are in readme.txt)
 
+= 0.44.0 =
+* New SMS gateway for Bangladesh: Zend SMS (Integrations → SMS). Enter your API key and an approved sender ID.
+* With phone login on, the customer's My Account pages after logging in (menu, orders, addresses, account details) now have Cartlum's look instead of the theme's bare lists. On phones the menu is a row of buttons.
+
+Older versions: see changelog.txt in the plugin folder.
+
 = 0.43.0 =
 * Offers is a group of its own in the Cartlum menu, with a line for each part: Overview, Bundles, Quantity offers, Order bump, Upsells, Recommendations (Cartlum Pro) and Popup.
 * The Save-cart popup moved from Incomplete Orders to Offers → Popup. Incomplete Orders still has a Save-cart popup tab that opens it there, and old links go to the new place.

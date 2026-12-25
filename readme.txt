@@ -4,7 +4,7 @@ Tags: abandoned cart, fake order, cash on delivery, order sms, automation
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.50.0
+Stable tag: 0.51.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -123,6 +123,10 @@ It can, for stores that only used CartFlows for a shorter checkout. CartFlows' g
 
 == Changelog ==
 
+= 0.51.0 =
+* A saved cart keeps the address the customer typed at checkout. When the reminder link opens in another browser (often the case when the shopper used Facebook's own browser), the checkout is filled in with the name, number, address and district again, instead of only the name and number.
+* The address is shown on the cart's page, in the carts CSV export and in WordPress's personal data export. The suggested privacy policy text says it is saved.
+
 = 0.50.0 =
 * Works with FunnelKit (Funnel Builder): when FunnelKit has a store checkout, the store's checkout page stays Cartlum's checkout instead of sending shoppers to FunnelKit's page. FunnelKit's own funnel checkout pages keep their own checkout, as CartFlows funnel pages already did.
 * Astra: the payment and order button section of Cartlum's checkout is full width again (Astra squeezed it into a narrow bordered column), and the district list shows its arrow.
@@ -155,9 +159,3 @@ It can, for stores that only used CartFlows for a shorter checkout. CartFlows' g
 * Phone login: after a refused number, tapping again gives the same answer instead of "code expired".
 * SMS balance alert: when your SMS provider refuses messages because the balance is empty, Cartlum emails the site admin (at most once a day) and shows a red notice in WordPress admin until an SMS goes out again.
 * Cartlum Cloud connector (Cartlum → Cartlum Cloud): connect your store to your Cartlum Cloud business with the code from the Cloud panel. Orders, products and abandoned carts go to the Cloud in the background; statuses, stock, prices, calls and Steadfast tracking set in the Cloud come back to the store, and the Cloud can create and update products.
-
-= 0.44.0 =
-* New SMS gateway for Bangladesh: Zend SMS (Integrations → SMS). Enter your API key and an approved sender ID.
-* With phone login on, the customer's My Account pages after logging in (menu, orders, addresses, account details) now have Cartlum's look instead of the theme's bare lists. On phones the menu is a row of buttons.
-
-Older versions: see changelog.txt in the plugin folder.

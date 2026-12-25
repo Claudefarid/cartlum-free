@@ -19,6 +19,8 @@ $outcomes  = Cartlum_Admin_Actions::call_outcomes();
 $link      = Cartlum_Restore::link( $cart );
 $cl_name   = '' !== $cart->name ? $cart->name : __( '(no name)', 'cartlum' );
 
+$cl_address = Cartlum_Carts::address_text( $cart );
+
 $event_labels = array(
 	'captured'         => __( 'Cart saved at checkout', 'cartlum' ),
 	'abandoned'        => __( 'Marked abandoned', 'cartlum' ),
@@ -90,6 +92,9 @@ $chips       = function () use ( $chip_labels ) {
 				<?php endif; ?>
 				<?php if ( $cart->email && is_email( $cart->email ) ) : ?>
 					<span><?php echo esc_html( $cart->email ); ?></span>
+				<?php endif; ?>
+				<?php if ( '' !== $cl_address ) : ?>
+					<span data-cartlum-address><?php echo esc_html( $cl_address ); ?></span>
 				<?php endif; ?>
 				<span class="cl-strong"><?php echo wp_kses_post( Cartlum_Admin::money( $cart->cart_total, $cart->currency ) ); ?></span>
 				<span class="cl-muted">
