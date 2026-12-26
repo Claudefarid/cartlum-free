@@ -4,7 +4,7 @@ Tags: abandoned cart, fake order, cash on delivery, order sms, automation
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.52.0
+Stable tag: 0.53.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -125,6 +125,9 @@ It can, for stores that only used CartFlows for a shorter checkout. CartFlows' g
 6. Integrations: every connected service with its status.
 
 == Changelog ==
+
+= 0.53.0 =
+* The Cartlum menu lists each part of 30-Second Checkout on its own line (Easy checkout, Checkout fields, Cart page, Side cart, Thank-you page, Buy now & buttons, Customer login, AI assistants), as Offers already does, so each is one click away.
 
 = 0.52.0 =
 * Gift wish card (Offers → Gift wish card): an "Ask for it as a gift" button under Add to cart. Shoppers pick a design, who they are asking (husband, boyfriend, dad…) and a line to say, and get a picture card with the product's photo, price and a QR code, ready to share on Messenger or WhatsApp or to save. Whoever opens the link sees a note that someone asked them for this gift, and orders it cash on delivery. The card is made on the shopper's phone; nothing is uploaded. The tab counts cards made and shared, visits from cards and the orders they brought. Off by default.

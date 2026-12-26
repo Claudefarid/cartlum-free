@@ -239,6 +239,21 @@ class Cartlum_Admin {
 			'reco'       => '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/>',
 			'popup'      => '<rect x="3" y="5" width="18" height="14" rx="2"/><rect x="7" y="9" width="10" height="6" rx="1"/>',
 		);
+		// Checkout: one line per tab.
+		$checkout_icons = array(
+			'checkout' => $icons['cartlum-checkout'],
+			'fields'   => '<rect x="4" y="4" width="16" height="5" rx="1.5"/><rect x="4" y="13" width="16" height="5" rx="1.5"/>',
+			'cart'     => $icons['cartlum-carts'],
+			'sidecart' => '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M14 4v16"/>',
+			'thankyou' => '<circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/>',
+			'product'  => '<rect x="4" y="9" width="16" height="6" rx="3"/><path d="M9 12h6"/>',
+			'account'  => '<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>',
+			'ai_shop'  => $icons['cartlum-ai'],
+		);
+		$tab_icons = array(
+			'cartlum-offers'   => $offer_icons,
+			'cartlum-checkout' => $checkout_icons,
+		);
 		$items = array(
 			'cartlum' => array(
 				'label' => __( 'Today', 'cartlum' ),
@@ -250,8 +265,8 @@ class Cartlum_Admin {
 			if ( ! $section['tabs'] && '' === $section['view'] ) {
 				continue;
 			}
-			if ( 'cartlum-offers' === $slug ) {
-				// Offers is a group of its own: each of its tabs is a line in the menu.
+			if ( isset( $tab_icons[ $slug ] ) ) {
+				// Offers and Checkout are groups of their own: each of their tabs is a line in the menu.
 				$links = '' !== $section['view'] ? array( '' => $section['view'] ) : array();
 				foreach ( $section['tabs'] as $tab ) {
 					$links[ $tab ] = $all_tabs[ $tab ];
@@ -259,7 +274,7 @@ class Cartlum_Admin {
 				foreach ( $links as $tab => $label ) {
 					$items[ '' === $tab ? $slug : $slug . '/' . $tab ] = array(
 						'label' => wp_strip_all_tags( $label ),
-						'icon'  => $offer_icons[ $tab ] ?? $icons[ $slug ],
+						'icon'  => $tab_icons[ $slug ][ $tab ] ?? $icons[ $slug ],
 						'url'   => self::url( $slug, '' !== $tab ? array( 'tab' => $tab ) : array() ),
 						'page'  => $slug,
 						'tab'   => $tab,
