@@ -1121,6 +1121,10 @@ class Cartlum_Cloud {
 				'content'       => array_values( (array) ( $done['content'] ?? array() ) ),
 			),
 		);
+		$marketing = self::marketing( $state );
+		if ( $marketing ) {
+			$args['marketing'] = $marketing;
+		}
 		for ( $round = 0; $round < 5; $round++ ) {
 			$res = self::call( 'shop_woo_sync', $args );
 			if ( is_wp_error( $res ) ) {
@@ -1155,11 +1159,50 @@ class Cartlum_Cloud {
 		}
 		self::save_state(
 			array(
-				'sync_done'  => $args['done'],
-				'synced_at'  => time(),
-				'sync_error' => '',
+				'sync_done'    => $args['done'],
+				'synced_at'    => time(),
+				'sync_error'   => '',
+				'marketing_at' => $marketing ? time() : (int) ( $state['marketing_at'] ?? 0 ),
 			)
 		);
+	}
+
+	/**
+	 * What the store's marketing did so far, for the Cloud's Store funnel page: sent with the sync once an hour.
+	 * Counts are totals since the store started counting; the Cloud keeps one a day and works out a period from them.
+	 * Pro adds its own through the cartlum_cloud_marketing filter.
+	 *
+	 * @param array $state Connection state.
+	 * @return array Feature => numbers; empty when it is not time yet.
+	 */
+	private static function marketing( array $state ) {
+		if ( time() - (int) ( $state['marketing_at'] ?? 0 ) < HOUR_IN_SECONDS ) {
+			return array();
+		}
+		global $wpdb;
+		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- once an hour.
+		$popup = $wpdb->get_row( $wpdb->prepare( "SELECT COUNT(*) AS n, COALESCE(SUM(status IN ('recovered','converted')), 0) AS ordered FROM %i WHERE source = 'popup'", Cartlum_Install::table( 'carts' ) ) );
+		$gift  = Cartlum_Gift_Ask::stats();
+		$rows  = array(
+			'popup' => array(
+				'on'      => 'yes' === Cartlum_Settings::get( 'popup_enabled' ),
+				'numbers' => $popup ? (int) $popup->n : 0,
+				'ordered' => $popup ? (int) $popup->ordered : 0,
+			),
+			'gift'  => array(
+				'on'         => Cartlum_Gift_Ask::enabled(),
+				'opened'     => $gift['opened'],
+				'shared'     => $gift['shared'],
+				'visits'     => $gift['visits'],
+				'orders_30d' => Cartlum_Gift_Ask::enabled() || $gift['visits'] ? Cartlum_Gift_Ask::orders()['count'] : 0,
+			),
+		);
+		/**
+		 * Marketing numbers sent to Cartlum Cloud once an hour.
+		 *
+		 * @param array $rows Feature => { on, counts… }.
+		 */
+		return (array) apply_filters( 'cartlum_cloud_marketing', $rows );
 	}
 
 	/**
