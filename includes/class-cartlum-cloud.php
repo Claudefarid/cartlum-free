@@ -304,6 +304,8 @@ class Cartlum_Cloud {
 			'paid_minor'     => $paid ? self::minor( $order->get_total() ) : '0',
 			'paid_via'       => $paid ? (string) $order->get_payment_method_title() : '',
 			'src'            => Cartlum_Analytics::order_source( $order ),
+			// The ad campaign from WooCommerce's order attribution: the Cloud's order analysis shares that campaign's ad spend by its orders.
+			'campaign'       => mb_substr( trim( (string) $order->get_meta( '_wc_order_attribution_utm_campaign' ) ), 0, 150 ),
 			'lines'          => $lines,
 		);
 	}

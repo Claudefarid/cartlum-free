@@ -4,7 +4,7 @@ Tags: abandoned cart, fake order, cash on delivery, order sms, automation
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.54.0
+Stable tag: 0.54.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -125,6 +125,9 @@ It can, for stores that only used CartFlows for a shorter checkout. CartFlows' g
 6. Integrations: every connected service with its status.
 
 == Changelog ==
+
+= 0.54.1 =
+* Cartlum Cloud: each order sent to the Cloud also carries its ad campaign (from WooCommerce's order attribution), so the Cloud's order analysis can share each campaign's ad spend by its orders.
 
 = 0.54.0 =
 * Cartlum Cloud: once an hour the store also sends its marketing numbers to the Cloud, where Reports → Store funnel shows them: the save-cart popup (numbers saved, orders from them) and the gift wish card (cards made and shared, visits, orders). Only totals are sent, no shopper's details.
